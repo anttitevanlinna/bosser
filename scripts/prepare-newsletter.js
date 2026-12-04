@@ -106,6 +106,7 @@ class NewsletterPreparer {
         // Create article page for site
         this.createArticlePage(articleData);
         
+        require('child_process').execFileSync('node', [path.join(__dirname, 'build-articles-archive.js')], { stdio: 'inherit' });
         console.log(`✅ Newsletter prepared successfully!`);
         console.log(`📁 Article saved: ${articlePath}`);
         console.log(`🌐 Review at: https://bosser.consulting/articles/${slug}.html`);
