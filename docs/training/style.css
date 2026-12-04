@@ -1995,11 +1995,9 @@ html { scroll-behavior: smooth; }
     }
 }
 
-/* Finnish note above the footer */
-.fi-note { padding: 0 0 48px; }
-.fi-note details { max-width: 640px; border-top: 1px solid var(--border); padding-top: 20px; }
-.fi-note summary { cursor: pointer; color: var(--accent); font-weight: 600; list-style: none; }
-.fi-note summary::-webkit-details-marker { display: none; }
-.fi-note summary::after { content: " +"; }
-.fi-note details[open] summary::after { content: " \2212"; }
-.fi-note p { color: var(--text-secondary); margin: 12px 0 0; line-height: 1.6; }
+/* Finnish note in the footer */
+footer .fi-note { margin: 0 0 12px; }
+footer .fi-note summary { display: inline-block; cursor: pointer; list-style: none; color: var(--text-muted); font-size: 0.75rem; opacity: 0.6; text-decoration: underline; text-underline-offset: 3px; }
+footer .fi-note summary::-webkit-details-marker { display: none; }
+footer .fi-note summary:hover, footer .fi-note[open] summary { opacity: 1; color: var(--text-secondary); }
+footer .fi-note p { max-width: 560px; margin: 12px auto 20px; color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; opacity: 1; }
