@@ -172,6 +172,13 @@ class NewsletterPreparer {
         
         // Article page template matching current site structure
         const readingTime = parseInt(estimateReadingTime(articleData.content_html), 10);
+        // Search/share description: the article's own opening sentences, max ~155 chars
+        const plain = String(articleData.content_html || '').replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+        const cut = plain.slice(0, 156);
+        const lastStop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+        const metaDescription = (plain.length <= 155 ? plain : lastStop > 80 ? cut.slice(0, lastStop + 1) : cut.replace(/\s+\S*$/, '') + '…')
+            .replace(/&/g, '&amp;').replace(/"/g, '&quot;') || articleData.title;
+        const ogImage = `https://bosser.consulting/og/${articleData.slug}.png`; // run: node scripts/generate-og-images.js
         const articleHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -179,20 +186,25 @@ class NewsletterPreparer {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${articleData.title} - Bosser</title>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="eb766906-49ac-4f5c-941c-b107cf0e7c4f"></script>
-    <meta name="description" content="${articleData.title.substring(0, 150)}...">
+    <meta name="description" content="${metaDescription}">
     <link rel="stylesheet" href="../styles.css">
     <link rel="canonical" href="https://bosser.consulting/articles/${articleData.slug}.html">
     
     <!-- Open Graph -->
     <meta property="og:title" content="${articleData.title}">
-    <meta property="og:description" content="${articleData.title.substring(0, 150)}...">
+    <meta property="og:description" content="${metaDescription}">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://bosser.consulting/articles/${articleData.slug}.html">
+    <meta property="og:image" content="${ogImage}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Bosser">
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${articleData.title}">
-    <meta name="twitter:description" content="${articleData.title.substring(0, 150)}...">
+    <meta name="twitter:description" content="${metaDescription}">
+    <meta name="twitter:image" content="${ogImage}">
     <link rel="stylesheet" href="../site.css">
 </head>
 <body>
