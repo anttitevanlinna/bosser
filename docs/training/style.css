@@ -1994,3 +1994,10 @@ html { scroll-behavior: smooth; }
         color: #999;
     }
 }
+
+/* Finnish note in the footer */
+footer .fi-note { margin: 0 0 12px; }
+footer .fi-note summary { display: inline-block; cursor: pointer; list-style: none; color: var(--text-muted); font-size: 0.75rem; opacity: 0.6; text-decoration: underline; text-underline-offset: 3px; }
+footer .fi-note summary::-webkit-details-marker { display: none; }
+footer .fi-note summary:hover, footer .fi-note[open] summary { opacity: 1; color: var(--text-secondary); }
+footer .fi-note p { max-width: 560px; margin: 12px auto 20px; color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; opacity: 1; }

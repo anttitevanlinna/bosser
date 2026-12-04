@@ -4,31 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bosser | Make it happen. Then scale.</title>
-    <meta name="description" content="Get your people building with agents. Put them to work on real outcomes. Scale what works. Agents 101 and Agentic Engineering 101 with Antti Tevanlinna.">
+    <meta name="description" content="Get your people building with agents. Put them to work on real outcomes. Scale what works. Agents 101 and Agentic Engineering 101 with Antti Tevanlinna, Helsinki.">
     <link rel="icon" href="training/favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Bosser | Make it happen. Then scale.">
-    <meta property="og:description" content="Get your people building with agents. Put them to work on real outcomes. Scale what works.">
+    <meta property="og:description" content="Get your people building with agents. Put them to work on real outcomes. Scale what works. Antti Tevanlinna, Helsinki.">
     <meta property="og:url" content="https://bosser.consulting/">
+    <meta property="og:image" content="https://bosser.consulting/og/bosser.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Bosser">
+    <meta property="og:locale" content="en_FI">
+    <meta name="twitter:image" content="https://bosser.consulting/og/bosser.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="keywords" content="tekoälykoulutus, tekoälyagentit, agenttikoulutus, tekoälykonsultointi, tekoälymuutos, Helsinki, Suomi, AI agent training Finland">
+    <meta name="geo.region" content="FI-18">
+    <meta name="geo.placename" content="Helsinki">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Bosser",
+        "@type": "ProfessionalService",
+        "@id": "https://bosser.consulting/#org",
+        "name": "Bosser Oy",
+        "alternateName": "Bosser",
         "url": "https://bosser.consulting/",
+        "image": "https://bosser.consulting/og/bosser.png",
+        "email": "antti@bosser.consulting",
         "description": "AI agent competence and transformation for organizations. Training, change advisory, and continuous platform intelligence.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Helsinki",
+            "addressCountry": "FI"
+        },
+        "areaServed": [
+            {
+                "@type": "City",
+                "name": "Helsinki"
+            },
+            {
+                "@type": "Country",
+                "name": "Finland"
+            },
+            "Nordic countries"
+        ],
+        "sameAs": [
+            "https://www.linkedin.com/in/anttitevanlinna/",
+            "https://www.linkedin.com/newsletters/7117916803816693760/"
+        ],
         "founder": {
             "@type": "Person",
             "name": "Antti Tevanlinna",
             "jobTitle": "AI Transformation Lead",
             "url": "https://www.linkedin.com/in/anttitevanlinna/",
+            "workLocation": {
+                "@type": "City",
+                "name": "Helsinki"
+            },
             "worksFor": [
-                { "@type": "Organization", "name": "Bosser" },
-                { "@type": "Organization", "name": "WithSecure" }
+                {
+                    "@type": "Organization",
+                    "name": "Bosser"
+                },
+                {
+                    "@type": "Organization",
+                    "name": "WithSecure"
+                }
             ]
         },
-        "knowsAbout": ["AI agents", "AI transformation", "agentic coding", "organizational change", "Claude Code"],
-        "areaServed": "Nordic countries"
+        "knowsAbout": [
+            "AI agents",
+            "AI transformation",
+            "agentic coding",
+            "organizational change",
+            "Claude Code",
+            "tekoälykoulutus",
+            "tekoälyagentit",
+            "agenttikoulutus",
+            "tekoälyagenttikoulutus",
+            "tekoälykonsultointi",
+            "tekoälymuutos",
+            "agenttinen ohjelmistokehitys",
+            "Claude Code -koulutus",
+            "generatiivinen tekoäly",
+            "yrityskoulutus"
+        ],
+        "keywords": "tekoälykoulutus, tekoälyagentit, agenttikoulutus, tekoälyagenttikoulutus, tekoälykonsultointi, tekoälymuutos, Helsinki, Suomi"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Bosser",
+        "url": "https://bosser.consulting/",
+        "inLanguage": "en",
+        "publisher": {
+            "@id": "https://bosser.consulting/#org"
+        }
     }
     </script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="eb766906-49ac-4f5c-941c-b107cf0e7c4f"></script>
@@ -1351,9 +1423,17 @@
     </section>
 
     <section class="experience" id="experience" style="position: relative; overflow: hidden; min-height: 600px;">
-        <video class="guide-video" autoplay muted playsinline>
-            <source src="./video/conference-clip.mp4" type="video/mp4">
-        </video>
+        <video class="guide-video" muted playsinline preload="none" data-src="./video/conference-clip.mp4"></video>
+        <script>
+        (function () {
+            var v = document.querySelector('.guide-video');
+            if (!v || !('IntersectionObserver' in window)) { if (v) { v.src = v.dataset.src; v.play(); } return; }
+            new IntersectionObserver(function (entries, io) {
+                if (!entries[0].isIntersecting) return;
+                io.disconnect(); v.src = v.dataset.src; v.play().catch(function () {});
+            }, { rootMargin: '400px' }).observe(v);
+        })();
+        </script>
         <div class="container">
             <div style="max-width: 640px;">
                 <h2 class="profile-title">Antti Tevanlinna</h2>
