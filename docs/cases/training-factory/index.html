@@ -126,6 +126,7 @@
             <p>There is quite little to defend here. What I have settled on is quite traditional guardrailing and traditional ways of developing AI systems. The scale is just much larger.</p>
             <p>The majority of the control is encoded into more than 400 rules on what a good training looks like. The material never refers to a classroom. There is no pep talk for students. Pretty much all pep talk sounds cheesy.</p>
             <p>The model might create it on the first go. Another model comes in, flags it, and it gets removed or corrected, whichever is the right solution.</p>
+            <p>I learned why the second model is needed the hard way. A banned word leaked through four parallel agents that all had the rule loaded. A closing paragraph contradicted the opening one, and four AI instances verified it without noticing. A rule in context is not a rule in the output.</p>
         </section>
         <figure class="paper-figure">
         <svg viewBox="0 0 1200 560" role="img" aria-label="How rules and checks work together. More than 400 rules feed two models. One writes with the rules in view. Another reads the text with the same rules. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check is owed again." style="display:block;width:100%;height:auto;background:#efe6d2;border:1px solid #c5b68d;border-radius:7px;">
@@ -174,6 +175,7 @@
         </figure>
         <section class="case-story">
 
+            <p>Then you sample again. You sample to learn what your system does not yet catch right.</p>
             <p>LLM output is gray and mediocre by default. A bit too wordy. The core message gets lost in the sentences. So you find the differentiated, novel, core claim. You amplify that and dampen the rest.</p>
             <p>That is differentiation. That is being yourself. That is using AI to really do high value work.</p>
             <p>The work is not going away. It transforms.</p>
