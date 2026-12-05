@@ -83,3 +83,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## The damaged module and the measures (2026-12-05)
 
 "1. Actually: the model figured that out. But I remeber that maybe I flagged that results and what looks on the surface don't match. It is a great example of how the measurement system itself has gone though so many updates until it starts to really calibrate right"
+
+## The 2 December card (2026-12-05)
+
+"2. The 120 words was so mechanistic. It was not the right solution. The right solution was to really use for instance 3-5 short lines. Or something even more descriptive: 3-5 short sentences. A great example where model can find issues. But still: model misses the common sense in that case"
+
+"or should I say: default solution != really excellent solution"

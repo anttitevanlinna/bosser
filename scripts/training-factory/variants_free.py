@@ -13,7 +13,7 @@ import sys
 
 ROOT = "/home/user/bosser"
 A102 = os.environ.get("AGENTS102", "/home/user/anttitevanlinna/agents-102/curriculum")
-PAGE = os.path.join(ROOT, "docs/cases/training-factory/index.html")
+PAGE = os.path.join(ROOT, "drafts/variants/tf-M.html")  # page shell with all four figures
 
 
 def article(slug):
@@ -204,6 +204,7 @@ P["f_triage"] = join(cut("auto", "I still haven't seen anybody", "simple email t
 P["f_job"] = join(P["good"], P["job"])
 P["f_you"] = cut("m6", "The loop caught what the subagents missed.", "You will catch what I missed.")
 
+LEDE = "In 2025 I wrote that you certainly can’t trust the genie. In April 2026 I started on the lion tamer."
 V = {}
 V["free"] = [
     "#“Did you do it right?”", "f_ask", "f_walls", "jan", "g1", "g2", "f_tamer", "f_aim", "f_scale", "f_rules1",
@@ -223,7 +224,7 @@ def build(name, keys, setname):
     head = s[:s.index("            <h1>")].replace(" — ", " | ")
     foot = s[s.index('    <footer class="cur-footer">'):]
     out = ['            <h1>AI can be controlled.</h1>',
-           '            <p class="case-lede">In 2025 I wrote that you certainly can’t trust the genie. In April 2026 I started on the lion tamer.</p>',
+           '            <p class="case-lede">' + LEDE + '</p>',
            '            <p class="case-byline">Antti Tevanlinna</p>', '        </header>']
     opened = False
 
@@ -278,11 +279,55 @@ V["free2"] = [
     "#A rule in context is not a rule in the output", "f_force", "f_rules2", "@2", "f_layers",
     "#Then we need somebody to do something about the situation", "x_endstate", "x_judge", "f_steer", "f_card", "f_core",
     "#I don’t read full documents", "f_read", "x_precise", "f_testers", "f_agent", "changes", "@4",
-    "#How far the lion tamer gets", "f_witness", "still", "f_job",
+    "#What I still do that the factory cannot", "w_his", "still", "f_job",
     "!Having a system of being eventually in control", "differ", "f_you",
 ]
+
+
+# --- set 9: the two cases in his own words (2026-12-05 answers), numbers as filler
+P["m_num"] = F("In the autumn simulated students rated each module from 1 to 7. Module 7 was damaged on purpose. The original scored 4.3. The damaged copy scored 4.4.")
+P["m_his"] = cut("talk", "the model figured that out.", "really calibrate right").replace("the model figured", "The model figured").replace("remeber", "remember").replace("flagged that results", "flagged that the results").replace("has gone though", "has gone through") + "."
+P["m_now"] = F("Now the students get one question: “What is the one idea they should not miss?” In Module 1, 75% state the idea. With the idea taken out, 4%.")
+P["c_num"] = F("On 2 December the replies to students ran 390 to 470 words. The factory proposed: “in under 120 words”. It worked.")
+P["c_his"] = cut("talk", "The 120 words was so mechanistic.", "common sense in that case").replace("where model can", "where the model can").replace("But still: model misses", "But still: the model misses") + "."
+P["c_default"] = cut("talk", "default solution != really excellent solution", "default solution != really excellent solution").replace("default solution != really", "Default solution is not really") + "."
+P["c_card"] = F("I wrote on the card: “lines is easier to grasp for students. I would like to avoid those magic numbers. The point is actually to maximize signal for student. Not about the word counts directly.”")
+P["x_sims"] = P["f_sims"] if "f_sims" in P else P["sims"]
+V["9c"] = [
+    "#You certainly can’t trust the genie", "walls", "jan", "g1", "g2", "g3",
+    "#A rule in context is not a rule in the output", "x_date", "x_word", "sims", "x_closer", "loaded", "force",
+    "#So where does the control live?", "rules", "@2", "eyes",
+    "#Results and what looks on the surface don’t match", "m_num", "m_his", "m_now", "@3",
+    "#The model misses the common sense", "c_num", "c_his", "c_default", "c_card", "x_endstate", "core", "second", "comment",
+    "#You sample to learn what the system does not yet catch", "testers", "thousand", "trick", "changes", "@4",
+    "#What I still do that the factory cannot", "w_his", "still",
+    "!Having a system of being eventually in control", "resp", "differ", "interactive",
+]
+V["9d"] = [
+    "#“Did you do it right?”", "f_ask", "f_walls", "jan", "g1", "g2", "g3", "aim",
+    "#The rule was loaded into context", "f_rules1", "f_intro", "x_date", "x_word", "sims", "x_closer", "loaded",
+    "#A rule in context is not a rule in the output", "force", "f_rules2", "@2", "eyes",
+    "#Results and what looks on the surface don’t match", "m_num", "m_his", "m_now", "@3",
+    "#The model misses the common sense", "c_num", "c_his", "c_default", "c_card", "core",
+    "#I don’t read full documents", "f_read", "f_testers", "f_agent", "changes", "@4",
+    "#What I still do that the factory cannot", "w_his", "still",
+    "!Having a system of being eventually in control", "resp", "differ",
+]
+V["9e"] = [
+    "#You certainly can’t trust the genie", "walls", "g1", "g2", "g3",
+    "#A rule in context is not a rule in the output", "x_date", "x_word", "sims", "x_closer", "loaded", "force", "rules", "@2",
+    "#Results and what looks on the surface don’t match", "eyes", "m_num", "m_his", "m_now", "@3",
+    "#The model misses the common sense", "c_num", "c_his", "c_default", "c_card", "x_endstate", "core", "comment",
+    "#What I still do that the factory cannot", "thousand", "trick", "changes", "w_his", "still",
+    "!Having a system of being eventually in control", "resp", "differ", "interactive",
+]
+
+
+P["w_his"] = cut("talk", "trainings from factory trained to 200 at my customers.", "one of my other customers.").replace("trainings from factory", "Trainings from the factory").replace("Also: factory", "Also: the factory")
 
 if __name__ == "__main__":
     import sys as _s
     for n in (_s.argv[1:] or ["free"]):
-        print(build(n, V[n], "s8" if n != "free" else "s6"))
+        if n.startswith("9"):
+            LEDE = P["aim"]
+        print(build(n, V[n], "s6" if n == "free" else ("s8" if n == "free2" else "s9")))

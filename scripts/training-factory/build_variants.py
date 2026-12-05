@@ -13,7 +13,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 A102 = os.environ.get("AGENTS102", "/home/user/anttitevanlinna/agents-102/curriculum")
-PAGE = os.path.join(ROOT, "docs/cases/training-factory/index.html")
+PAGE = os.path.join(ROOT, "drafts/variants/tf-M.html")  # page shell with all four figures
 
 
 def article(slug):
