@@ -222,6 +222,8 @@ def build(name, keys, setname):
     s = open(PAGE).read()
     figs = {int(re.search(r"FIGURE (\d)", x).group(1)): x
             for x in re.findall(r'        <figure class="paper-figure">.*?</figure>\n', s, re.S)}
+    for x in re.findall(r'        <figure class="paper-figure">.*?</figure>\n', open(os.path.join(ROOT, 'drafts/variants/tf-E.html')).read(), re.S):
+        figs.setdefault(int(re.search(r'FIGURE (\d)', x).group(1)), x)
     head = s[:s.index("            <h1>")].replace(" — ", " | ")
     foot = s[s.index('    <footer class="cur-footer">'):]
     out = ['            <h1>AI can be controlled.</h1>',
@@ -354,10 +356,54 @@ V["final1"] = [
     "!Then we need somebody to do something about the situation", "good", "z_2025", "still",
 ]
 
+
+# --- Antti's spine (2026-12-05): 1 intro, AI can't be controlled; 2 anatomy of the factory;
+# --- 3 calibration; 4 the genesis story; 5 the human-LLM duality
+P["s_cant"] = join(P["g1"], cut("evals", "The AI is the genie.", "can't trust the genie."))
+P["s_made"] = join(cut("talk", "trainings from factory trained to 200 at my customers.", "one of my other customers.").replace("trainings from", "Trainings from"))
+P["s_line"] = join(F("The factory can"), cut("talk", "create a full training from training strategy all the way to polished and tested and ready to publish training.", "ready to publish training."),
+                   cut("talk", "Each training has a strategy that reminds the LLM of the real storyline.", "real storyline."))
+P["s_where"] = join(cut("talk", "So where does the control live?", "So where does the control live?"), P["rules"])
+P["s_goals"] = cut("talk", "All of it is spelled out as learning goals", "creating trainings.")
+P["s_trad"] = cut("talk", "what I have settled on is actually quite traditional", "that traditionally has been.").replace("what I", "What I").replace("Of course, the scale is just like much larger", "The scale is just much larger")
+P["s_training"] = join(cut("talk", "And using a factory is an act of training.", "And using a factory is an act of training.").replace("And using", "Using"),
+                       cut("talk", "It's very similar to AI post-training", "AI post-training") + ".",
+                       cut("talk", "you have to sample what it does", "you have to sample what it does").replace("you have to sample", "You have to sample") + ".",
+                       cut("talk", "you have to judge basically, like, is this", "outputs that I really need?").replace("you have to judge basically, like, is this", "You have to judge: is this"),
+                       cut("talk", "the more information you can pack into your feedback", "what you really need.").replace("the more", "The more"))
+P["s_measure"] = join(F("In the autumn simulated students rated each module from 1 to 7. Module 7 was damaged on purpose. The original scored 4.3. The damaged copy scored 4.4."),
+                      cut("talk", "the model figured that out.", "on the surface don't match.").replace("the model figured", "The model figured").replace("remeber", "remember"))
+P["s_cal"] = cut("talk", "It is a great example of how the measurement system itself", "really calibrate right").replace("has gone though", "has gone through") + "."
+P["s_scale"] = cut("talk", "Like an AI system could maybe write an email", "2 days of training.").replace("Like an", "An").replace("kind of answer", "answer").replace("not like create", "not create")
+P["s_aim"] = join(F("I started in April"), cut("talk", "with the specific aim of actually making", "AI can be controlled.").replace("of actually making", "of making"))
+P["s_force"] = join(F("Afterwards I compared two sessions side by side."), cut("m6", "That comparison found rules", "worse than no rule."))
+P["s_dual"] = join(cut("evals", "In my imagination", "the duality of AI."), P["g3"])
+P["s_common"] = join(cut("talk", "A great example where model can find issues.", "common sense in that case").replace("where model", "where the model").replace("But still: model", "But still: the model") + ".",
+                     cut("talk", "default solution != really excellent solution", "default solution != really excellent solution").replace("default solution != really", "Default solution is not really") + ".")
+P["s_card"] = join(P["c_num"], cut("talk", "The 120 words was so mechanistic.", "3-5 short sentences."), P["c_card"])
+V["spine1"] = [
+    "#AI can’t be controlled", "walls", "jan", "s_cant", "resp", "s_aim", "s_scale", "s_made",
+    "#The anatomy of the factory", "s_line", "@1", "s_where", "@2", "layers", "s_goals", "s_trad",
+    "#Calibration", "core", "s_training", "@4", "s_measure", "m_now", "s_cal", "@3", "trick", "changes",
+    "#The genesis story", "z_intro", "x_word", "z_closer", "sims", "loaded", "s_force",
+    "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "good", "differ", "still",
+]
+
+
+V["spine2"] = [
+    "#AI can’t be controlled", "walls", "jan", "s_cant", "s_aim", "s_scale", "s_made",
+    "#The anatomy of the factory", "s_line", "@1", "s_where", "@2", "layers",
+    "#Calibration", "core", "s_training", "@4", "s_measure", "m_now", "s_cal", "@3", "changes",
+    "#The genesis story", "z_intro", "x_word", "z_closer", "sims", "s_force",
+    "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "still",
+]
+
 if __name__ == "__main__":
     import sys as _s
     for n in (_s.argv[1:] or ["free"]):
-        if n.startswith("9") or n.startswith("final"):
+        if n.startswith("9") or n.startswith("final") or n.startswith("spine"):
             LEDE = P["aim"]
             NOTE_FULL = n.startswith("final")
+            if n.startswith("spine"):
+                LEDE = "This is how a training factory works."
         print(build(n, V[n], "s6" if n == "free" else ("s8" if n == "free2" else "s9")))

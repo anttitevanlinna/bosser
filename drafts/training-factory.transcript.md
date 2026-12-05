@@ -97,3 +97,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "make it into artifact. much better for commenting"
 
 "I think we actually need a "strategy" for LLM and me for this. I can see it is actually quite OK for prose writing. But this is not prose that I'm after. I'm actually more inclined toward almost like lecture. "This is how a training factory works". Now you are so much into combining few articles that there is no "spine". Not what I call a red yarn. The backbone. Each training has a strategy that reminds the LLM of the real storyline."
+
+## The spine (2026-12-05)
+
+"I will give you the possible spine. 1. intro ai can't be controlled 2. anatony of the factory (as drawn as factory) 3. calibration 4. the genesis story. 5. the human-LLM duality"
+
+"The point of view and dimensions really like really being on point. Really tight writing. One really has to make each sentence count."
