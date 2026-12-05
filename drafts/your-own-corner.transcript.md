@@ -15,3 +15,13 @@ I have a hunch that this thread knows the answer too. The answer is of course en
 ---
 
 Related to both of these threads, one thing I haven't said yet is that my site copy is quite okay. Like, it's like there's only so much that I can put on my front page. Then I have my articles, but still I am so feeling that the site should prove that there is a viewpoint and there's depth to the thinking, that whoever should work with my company and my consultancy gets to work with somebody with depth.
+
+---
+
+(In reply to a judges' finding: the page never says why encoded local knowledge is not the built-in human knowledge that the bitter lesson says will lose.)
+
+2. The question is of course does the bitter lesson work all the way. Should I know? Should you (the reader) know? It like a person getting old. Not everything is anymore possilbe as strength wanes. Yet, we find a way to carry on. I'm sorry for taking the philosophical stance when I could just say that future is unknown. The actionable stance is: strategy has always been choice and knowing your core. You have to work on your core with the Ai. Teach your AI to amplify your core. You notice the fluff automates.
+
+---
+
+you can tell both threads that looks like they have work to do. All my material is available for sampling.
