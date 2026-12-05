@@ -60,7 +60,7 @@ f1=frame(560,'The factory line. Five steps from left to right: strategy, titles,
 
 # ---------- Figure 2: write then check
 b=''
-b+=box(80,168,230,96,'THE RULES',['400+ of them','what a good training looks like'],col=TEAL)
+b+=box(80,168,230,96,'THE RULES',['300+ of them','what a good training looks like'],col=TEAL)
 b+=box(430,128,230,76,'A MODEL WRITES',['with the rules in view'],col=TEAL)
 b+=box(430,232,230,76,'ANOTHER MODEL READS',['with the same rules in view'],col=RUST)
 b+=path('M310 196 H370 V166 H427')+path('M310 236 H370 V270 H427',RUST)
@@ -83,7 +83,7 @@ b+=mono(806,383,'THE TEXT MOVES · THE STAMP GOES STALE · THE CHECK IS OWED AGA
 b+=f'<rect x="80" y="424" width="1058" height="56" rx="6" fill="none" stroke="#cbbd98" stroke-width="1"/>'
 b+=mono(104,448,'TWO OF THE RULES',9,RED,ls=2.5,weight=400,anchor='start')
 b+=t(104,468,'The material never refers to a classroom.',SER,15,INK,'start',style='italic')+t(470,468,'There is no pep talk for students.',SER,15,INK,'start',style='italic')
-f2=frame(560,'How rules and checks work together. More than 400 rules feed two models. One writes with the rules in view. Another reads the text with the same rules. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check is owed again.','WRITE, THEN CHECK','The rule is checked after the writing','one model writes · another one reads','A rule in context is not a rule in the output.','FIGURE 2',b)
+f2=frame(560,'How rules and checks work together. More than 300 rules feed two models. One writes with the rules in view. Another reads the text with the same rules. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check is owed again.','WRITE, THEN CHECK','The rule is checked after the writing','one model writes · another one reads','A rule in context is not a rule in the output.','FIGURE 2',b)
 
 # ---------- Figure 3: levels + damage test
 b=''
