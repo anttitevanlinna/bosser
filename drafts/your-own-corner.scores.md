@@ -116,7 +116,7 @@ This is the best version at 90% original, and it is about ten points under the b
 
 ### What the rounds say about the method
 
-- Order and selection are worth about 4 points of narrative and 6 of stance. Twenty-eight judges on nine 90% variants stayed inside 66 to 72 on narrative.
+- Order and selection are worth about 4 points of narrative and 6 of stance. Across nine 90% variants and 27 judges, every narrative median sits between 66 and 70.
 - The 69% control still leads narrative by 5. Its joins were Claude's sentences. At 90% original the joins have to be his.
 - Sentences from the slides are the ones the voice guard flags most ("A prediction is not a measurement", "Agents make the slow step cheap"). His articles, messages and the signed lecture story pass.
 
