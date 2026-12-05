@@ -52,6 +52,20 @@ I believe both threads are drafting by using my text. That will keep writing liv
 
 Note: sentences can be sliced and diced too.
 
+transcript material and messages OK too
+
+(Said in the factory paper's thread, 2026-12-05 15:00, relayed here.) also I had way too little context to really comment. But back to question: is 85 with 90% my text impossible?
+
+(In this thread, 2026-12-05 15:07.) Remember: you have plenty of material to use. Remember: you will get grounded, subagent may unlock fresh thinking with less context
+
+(Said in the factory paper's thread, 2026-12-05 15:32, about the 2 December reply-length call, relayed here.) 2. The 120 words was so mechanistic. It was not the right solution. The right solution was to really use for instance 3-5 short lines. Or something even more descriptive: 3-5 short sentences. A great example where model can find issues. But still: model misses the common sense in that case
+
+or should I say: default solution != really excellent solution
+
+(In this thread, 2026-12-05 15:35.) actually: I start to feel it is time to really have a read. Converge to what you see as optimal in few passes. I'll sample and give you feedback from actual read.
+
+(Said in the factory paper's thread, 2026-12-05 15:43, relayed here as applying to both papers.) make it into artifact. much better for commenting
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

@@ -98,7 +98,7 @@ Base: the line-first order. All four fill the three steps from his own material 
 
 ## 2026-12-05, the combined version
 
-`drafts/your-own-corner.md`: the best of both sets, 92% original, 1,674 words. The decision story comes before "strategy has always been choice", the evidence that the fluff automates moves up to where the line is first crossed, the 500-people pattern is the local evidence, and the close retires and adds.
+`drafts/your-own-corner.variants/c1-combined.md`: the best of both sets, 92% original, 1,674 words. The decision story comes before "strategy has always been choice", the evidence that the fluff automates moves up to where the line is first crossed, the 500-people pattern is the local evidence, and the close retires and adds.
 
 | | Original | Frame | Narrative | Point of view | Stance | Depth |
 |---|---|---|---|---|---|---|
@@ -121,3 +121,51 @@ This is the best version at 90% original, and it is about ten points under the b
 - Sentences from the slides are the ones the voice guard flags most ("A prediction is not a measurement", "Agents make the slow step cheap"). His articles, messages and the signed lecture story pass.
 
 Full judge reports: project files, `your-own-corner/judges/set2/` and `your-own-corner/judges/c1/`.
+
+## 2026-12-05, set 3: three fresh writers with little context
+
+Antti: "Remember: you have plenty of material to use. Remember: you will get grounded, subagent may unlock fresh thinking with less context". Three writers got only his words (transcript, 31 published articles, quotes) and the 90% rule. They saw no earlier draft, no scores and no judge reports. One judge read one text, three judges per text.
+
+| Variant | Original | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|---|
+| w2, two bets | 93% | 75 | 74 | 84 | 78 | 73 |
+| w3, local moves | 98% | 80 | 72 | 78 | 82 | 71 |
+| w1, core and disclaimer | 98% | 72 | 62 | 73 | 68 | 66 |
+
+- The fresh writers land on the same plateau as the earlier sets. Less context did not lift the numbers by itself.
+- It did find two things the earlier sets missed. All three opened on his own stake without being told ("I'm a consultant so I'm dead as business", "Current best-in-class agentic coding tools easily surpass my peak performance in my career"). And w2 found the turn in his own training: Mollick's two views (define the outcome and let the agent find its path, or map the unwritten work first), which answers "which of the two are my rules?" from his material.
+
+## 2026-12-05, version D, the converged version for his read
+
+Antti: "it is time to really have a read. Converge to what you see as optimal in few passes. I'll sample and give you feedback from actual read." Version D takes the opening of the fresh writers, the turn on Mollick's two views, his signed value-stream story as "I have tried the map", the rubric exchange as the one instance of "my quality", the 500-people pattern as his own run, and his football and bitter-lesson messages as the close. Scored copy: `drafts/your-own-corner.variants/d1-converged.md`.
+
+| | Original | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|---|
+| Version D, median of three | 91% | 80 | 77 | 86 | 81 | 82 |
+| Judges one by one | | 80, 80, 82 | 77, 75, 78 | 86, 86, 87 | 78, 82, 81 | 80, 84, 82 |
+| Combined C1 | 92% | 78 | 72 | 85 | 76 | 76 |
+| Control, first assembly | 69% | 75 | 77 | 84 | 78 | 78 |
+
+The best version so far at any share of his text, and the first where the three judges agree within four points on every dimension. Narrative, at 77, is the furthest from the bar.
+
+All three judges named the same three gaps:
+
+1. At "So which of the two are my rules?" the reader cannot tell what has little to defend and what is "something else". "There is actually quite little to defend here." has no referent.
+2. "And my quality can be wrong" is followed by a run in which nothing of his was wrong beforehand.
+3. The undecided proposal shows urgency fading. The reader has to build the step from there to "the local knowledge is not a map".
+
+Still flagged by the voice guard: "The actionable stance is: strategy has always been choice and knowing your core." and "Teach your AI to amplify your core." (both his own messages, kept), and the slide lines "Choosing the outcome, placing the bet, reading the signal even when it says no." and "The weights hold the written record."
+
+### Pass 4, after the scoring, not scored
+
+`drafts/your-own-corner.md` and the doc. Three small fixes for the three gaps, 90.9% original by the tool:
+
+1. Joins of Claude's at the hinge: "Take the method first.", "They are not a map of how the work flows.", "and every one of them is a choice", and after the story "So the map was the cheap part."
+2. His own text from *Rebranding: Agentic Strategy* after the run: "The curiosity was always there before. The practical "how" was the gap." and "Digital, agile, cloud: a leader could govern from above. We just knew better a priori. Of course we did not. We just felt like we did."
+3. The close now says "the local knowledge is not the map".
+
+Open for Antti's read: "What would change my mind" and "That sells less of my training" are slide lines moved into his first person. What the run showed him he had wrong is still told with a general line of his, not a specific one.
+
+The share tool is an upper bound. Its corpus held three model-generated drafts (removed), and Claude's bracketed notes inside the transcript count as his. The sentences that are Claude's are listed by hand and set in italics in the doc.
+
+Full judge reports: project files, `your-own-corner/judges/set3/` and `your-own-corner/judges/d1/`.
