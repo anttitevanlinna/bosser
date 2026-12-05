@@ -25,3 +25,9 @@ Related to both of these threads, one thing I haven't said yet is that my site c
 ---
 
 you can tell both threads that looks like they have work to do. All my material is available for sampling.
+
+---
+
+(In reply to: "You notice the fluff automates." What did you watch automate, and what stayed?)
+
+What I still do that factory cannot: I challenge the model. The model tries to find intersting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality. But quality again does not come out of thin air. It is "my quality"
