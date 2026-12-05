@@ -45,7 +45,7 @@ for i,(x,(ti,li)) in enumerate(zip(xs,steps)):
     if i<4: b+=path(f'M{x+w} {y+h/2} H{xs[i+1]-3}')
 # brackets
 b+=path('M60 292 V300 H370 L374 306 L378 300 H688 V292',MUTE,1.4,arrow=False)
-b+=mono(374,326,'DECIDE, THEN WRITE',10.5,DIM,ls=2.5,weight=400)+t(374,342,'no body text before the titles tell the story',size=10.5,fill=MUTE)
+b+=mono(374,326,'DECIDE, THEN WRITE',10.5,DIM,ls=2.5,weight=400)+t(374,342,'strategy and titles come first',size=10.5,fill=MUTE)
 b+=path('M726 292 V300 H925 L929 306 L933 300 H1132 V292',MUTE,1.4,arrow=False)
 b+=mono(880,326,'CHECK, THEN SHIP',10.5,DIM,ls=2.5,weight=400)+t(880,342,'another model reads what the first one wrote',size=10.5,fill=MUTE)
 # room + return
