@@ -259,5 +259,30 @@ def build(name, keys, setname):
     return path
 
 
+
+# --- free2: fixes from his own Module 6 text for what judges of set 7 flagged
+P["x_date"] = cut("m6", "One session. 2026-04-24.", "One session. 2026-04-24.")
+P["x_word"] = P["word"].replace(", four separate violations across four independent LLM instances", "")
+P["x_closer"] = join(cut("m6", "The closing lecture ended", "You know how to encode.\""),
+                     cut("m6", "Exactly the framing I said", "we would cut.").replace(", a few paragraphs above,", ""),
+                     cut("m6", "Four LLM instances wrote and verified", "pull the fang from it.\""),
+                     cut("m6", "We cut. The contradiction was plain", "had just produced it."))
+P["x_endstate"] = join(F("In the same session,"), cut("m6", "The first recommended framing was about trust.", "It was also wrong."),
+                       cut("m6", "I cut the credibility framing and said", "Struggle is universal."),
+                       cut("m6", "The real story was one reframe away", "on its own."))
+P["x_judge"] = cut("auto", "\"Is this output any good\" is a taste judgement.", "any real scaling.")
+P["x_precise"] = F("The volume of text is not the problem for me. Agents write a lot. Still the final output can be fully precise.")
+V["free2"] = [
+    "#“Did you do it right?”", "f_ask", "f_walls", "jan", "g1", "g2", "f_tamer", "f_aim", "f_rules1",
+    "#The rule was loaded into context", "f_intro", "x_date", "x_word", "f_sims", "x_closer", "f_turn",
+    "#A rule in context is not a rule in the output", "f_force", "f_rules2", "@2", "f_layers",
+    "#Then we need somebody to do something about the situation", "x_endstate", "x_judge", "f_steer", "f_card", "f_core",
+    "#I don’t read full documents", "f_read", "x_precise", "f_testers", "f_agent", "changes", "@4",
+    "#How far the lion tamer gets", "f_witness", "still", "f_job",
+    "!Having a system of being eventually in control", "differ", "f_you",
+]
+
 if __name__ == "__main__":
-    print(build("free", V["free"], "s6"))
+    import sys as _s
+    for n in (_s.argv[1:] or ["free"]):
+        print(build(n, V[n], "s8" if n != "free" else "s6"))
