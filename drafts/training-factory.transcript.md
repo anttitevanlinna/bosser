@@ -89,3 +89,11 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "2. The 120 words was so mechanistic. It was not the right solution. The right solution was to really use for instance 3-5 short lines. Or something even more descriptive: 3-5 short sentences. A great example where model can find issues. But still: model misses the common sense in that case"
 
 "or should I say: default solution != really excellent solution"
+
+## After the first read: a strategy, a lecture, a spine (2026-12-05)
+
+"actually: I start to feel it is time to really have a read. Converge to what you see as optimal in few passes. I'll sample and give you feedback from actual read."
+
+"make it into artifact. much better for commenting"
+
+"I think we actually need a "strategy" for LLM and me for this. I can see it is actually quite OK for prose writing. But this is not prose that I'm after. I'm actually more inclined toward almost like lecture. "This is how a training factory works". Now you are so much into combining few articles that there is no "spine". Not what I call a red yarn. The backbone. Each training has a strategy that reminds the LLM of the real storyline."
