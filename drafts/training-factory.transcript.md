@@ -153,3 +153,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "jumping to conclusions? slow down. I'll give you hint: wall of text at start. Wall of text at middle. Means nothing to latch on to. Maybe a bit gray start too"
 
 "also: the red yarn is really to develop a concept bit by bit. What is the concept that we develop?"
+
+(On Claude's guess that the concept is the factory as "an instrument for quality":)
+
+"right concept. Right word for me now. Not the right word for reader. Factory is the learning factory that creates quality. Hmm. not that. It has to be for everyday reader.... your take?"
