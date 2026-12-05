@@ -79,3 +79,45 @@ Also: "The answer is of course encoding the local knowledge..." is one long sent
 - One name for what stays above the line: distinct, precise and creative, the three axes of The Next Hard Thing.
 
 Full judge reports: project files, `your-own-corner/judges/set1/` (the key from label to variant is in `key.json`).
+
+## 2026-12-05, set 2: four ways to fill the missing steps
+
+Base: the line-first order. All four fill the three steps from his own material (slides, the site, The Next Hard Thing, the value-stream lecture). Three fresh blind judges per text.
+
+| Variant | Original | Words | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|---|---|
+| Steps filled | 92% | 1,741 | 72 | 70 | 83 | 75 | 73 |
+| Steps filled, organised as three axes (distinct, precise, creative) | 92% | 1,967 | 70 | 66 | 82 | 73 | 67 |
+| Steps filled, plus "start with customers, before agents" | 92% | 1,859 | 75 | 68 | 82 | 78 | 75 |
+| Steps filled, without the rubric exchange | 95% | 1,702 | 74 | 68 | 80 | 75 | 72 |
+
+- Stance rose 5 to 8 points over set 1. The decision story now stands under "deciding didn't get cheap", and "That sells less of my training. It is still where to start." is a position with a cost.
+- The three axes hurt. Judges read them as a second paper next to the line.
+- The rubric exchange is within noise either way. It stays, as the one instance of "my quality".
+- Narrative did not move.
+
+## 2026-12-05, the combined version
+
+`drafts/your-own-corner.md`: the best of both sets, 92% original, 1,674 words. The decision story comes before "strategy has always been choice", the evidence that the fluff automates moves up to where the line is first crossed, the 500-people pattern is the local evidence, and the close retires and adds.
+
+| | Original | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|---|
+| Combined version, median of three | 92% | 78 | 72 | 85 | 76 | 76 |
+| Best 90% variant of set 1 | 91% | 76 | 68 | 84 | 70 | 75 |
+| Control, first assembly | 69% | 75 | 77 | 84 | 78 | 78 |
+
+This is the best version at 90% original, and it is about ten points under the bar on four of five dimensions.
+
+### What 33 judges across the three rounds keep missing, and only Antti can supply
+
+1. **What in the corner lasts through a model release.** The paper says "the answer is of course encoding the local knowledge", then "Those too", then "gets better only when somebody writes it down". Judges cannot tell whether to keep writing things down. Claude's join, "The rules were never the core. The activities are.", did not settle it: all three judges of the combined version read it as one more contradiction.
+2. **Why the decision never came.** "The leadership had not done the analysis" and "the human principle" name a cause without showing it. Every judge who read the story asks, in all three rounds.
+3. **Who is getting old.** "It is like a person getting old" sits at the turn, and judges cannot tell what ages: the company, the person, or the encoded knowledge.
+
+### What the rounds say about the method
+
+- Order and selection are worth about 4 points of narrative and 6 of stance. Twenty-eight judges on nine 90% variants stayed inside 66 to 72 on narrative.
+- The 69% control still leads narrative by 5. Its joins were Claude's sentences. At 90% original the joins have to be his.
+- Sentences from the slides are the ones the voice guard flags most ("A prediction is not a measurement", "Agents make the slow step cheap"). His articles, messages and the signed lecture story pass.
+
+Full judge reports: project files, `your-own-corner/judges/set2/` and `your-own-corner/judges/c1/`.
