@@ -2,6 +2,13 @@
 
 A proposed order, made only of Antti's existing sentences. Source in brackets. Not a draft.
 
+## What the rubric asks of this spine (bar: 85 to 90 on frame, narrative, point of view, stance, depth)
+- Open on Antti's own failure, before any answer. Still missing: his lived moment where the model's well-read average was wrong for a specific customer or case. Beat 0, his words to come.
+- Close by returning to that opening failure, not on encouragement. Beat 6 below changes once beat 0 exists.
+- Three ideas carry the piece and each returns with a changed meaning: "local" (a repo, then a company's customers, then a target that moves), "the average" (what the model gives, then what every competitor has, then what your own old encoding becomes), "corner" (a place, then an encoding, then a learning rate).
+- The position against his own commercial interest is already his: "Today's right procedure, your gates and workflow, yours or the agent's, is superseded too." What he sells expires with the next model.
+- Frame names where it breaks: beat 5.
+
 ## 1. The model has read the field
 - "The weights hold the written record... More of the field than you will read in a career." [AE101 M5, What packaging is]
 - "Ask for best practice and that is what answers: a well-read average of what other people published." [same]
