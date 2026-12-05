@@ -45,7 +45,7 @@ for i,(x,(ti,li)) in enumerate(zip(xs,steps)):
     if i<4: b+=path(f'M{x+w} {y+h/2} H{xs[i+1]-3}')
 # brackets
 b+=path('M60 292 V300 H370 L374 306 L378 300 H688 V292',MUTE,1.4,arrow=False)
-b+=mono(374,326,'DECIDE, THEN WRITE',10.5,DIM,ls=2.5,weight=400)+t(374,342,'nothing is written before the story holds',size=10.5,fill=MUTE)
+b+=mono(374,326,'DECIDE, THEN WRITE',10.5,DIM,ls=2.5,weight=400)+t(374,342,'no body text before the titles tell the story',size=10.5,fill=MUTE)
 b+=path('M726 292 V300 H925 L929 306 L933 300 H1132 V292',MUTE,1.4,arrow=False)
 b+=mono(880,326,'CHECK, THEN SHIP',10.5,DIM,ls=2.5,weight=400)+t(880,342,'another model reads what the first one wrote',size=10.5,fill=MUTE)
 # room + return
@@ -56,7 +56,7 @@ b+=path('M950 427 H704',RUST,2.2)
 b+=mono(827,417,'WHAT WENT WRONG',9,RUST,ls=1.2,weight=400,halo=True)
 b+=path('M420 427 H152 V277',TEAL,2.2)
 b+=mono(286,417,'THE NEXT RUN STARTS BETTER',9,TEAL,ls=1.2,weight=400,halo=True)
-f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','Decide first. Write from one library. Check before anything is called done.','FIGURE 1',b)
+f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','The line as it runs today.','FIGURE 1',b)
 
 # ---------- Figure 2: write then check
 b=''
@@ -131,7 +131,7 @@ b+=path('M160 388 H110 Q104 388 104 382 V271',TEAL,2.2)
 b+=mono(92,330,'THE NEXT RUN',9,TEAL,ls=1.2,weight=400,rot=-90,halo=True)
 b+=f'<rect x="80" y="452" width="1058" height="34" rx="6" fill="none" stroke="#cbbd98" stroke-width="1"/>'
 b+=mono(609,474,'FIND THE CORE CLAIM  ·  AMPLIFY IT  ·  DAMPEN THE REST',10.5,DIM,ls=3,weight=400)
-f4=frame(570,'Using a factory as a training loop. The factory creates material. You sample a part of it and judge whether it is the outcome you really need. If it looks like you, it is done. If not yet, your feedback is encoded as taste, choices and will, which shape the next run.','AN ACT OF TRAINING','You sample. You judge. The factory learns.','the work is not going away · it transforms','Differentiation doesn’t come out of thin air.','FIGURE 4',b)
+f4=frame(570,'Using a factory as a training loop. The factory creates material. You sample a part of it and judge whether it is the outcome you really need. If it looks like you, it is done. If not yet, your feedback is encoded as taste, choices and will, which shape the next run.','AN ACT OF TRAINING','You sample. You judge. The factory learns.','sample · judge · encode','Differentiation doesn’t come out of thin air.','FIGURE 4',b)
 
 import sys
 for i,f in enumerate([f1,f2,f3,f4],1): open(f'/tmp/training-factory-figs/fig{i}.html','w').write(f)
