@@ -74,6 +74,20 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-05 16:56.) skip judging this round. I'll read once you have it.
 
+(In this thread, 2026-12-05 17:21, about the first hero picture, a ring of five stations.) the picture is "nothing" to me. There is no visual point in that. It is just parroting what other pictures have done. What is the red year and picture in your words?
+
+(In this thread, 2026-12-05 17:25.) how about a metaphor from the red/blue ocean? A jazz from there?
+
+(In this thread, 2026-12-05 17:28.) Seth godin says you have to go to the edges. I'm feeling like the flat-earther or medieval sailor who has to dare to sail beyond the known waters.
+
+(In this thread, 2026-12-05 17:29.) at the edges there are both sea monsters but also loopholes new worlds
+
+(In this thread, 2026-12-05 17:29.) I imagine seeing from the top
+
+(Said in the factory paper's thread, 2026-12-05 17:32, relayed here.) having had this session. It is clear to me, it takes rounds of wrong for me to know what I really want. I pretty much never spell out the right concept and right quality at start of true creation session
+
+(Said in the factory paper's thread, 2026-12-05 17:33, relayed here.) So: the generation and quality is bounded by my leanring first. Then factory encodes that and makes it into an instrument for quality.
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

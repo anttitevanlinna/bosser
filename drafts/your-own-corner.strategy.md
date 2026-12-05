@@ -4,11 +4,33 @@ Status: the loop is approved by Antti (2026-12-05 16:56: "good"). The five parts
 
 ## The loop (approved)
 
-"I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again. 'You have to keep moving.'" Antti: "good. You could even make a hero picture of that after writing the next version. (pic in SVG like the other thread)". Picture: `drafts/your-own-corner.loop.svg`, generator `scripts/papers/figure_corner_loop.py`.
+"I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again. 'You have to keep moving.'" Antti: "good. You could even make a hero picture of that after writing the next version. (pic in SVG like the other thread)".
 
 This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every check loads it first. Order of work follows `agents-102/curriculum/story-craft.md`: strategy first, then the headings alone until they tell the story read cold, then the bodies, then judges.
 
 Why this file exists (Antti, 2026-12-05, after reading version D): "Feedback. Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn. Then tell me that level of this in 5 bulletpoints."
+
+## The hero picture (in progress, his metaphor)
+
+The first picture, a ring of five stations, was rejected (Antti, 17:21): "the picture is "nothing" to me. There is no visual point in that. It is just parroting what other pictures have done." A ring of boxes makes no claim with its space. A picture for him has to say the point before the labels are read.
+
+The metaphor is his, built in four messages (17:25 to 17:29): "how about a metaphor from the red/blue ocean?" / "Seth godin says you have to go to the edges. I'm feeling like the flat-earther or medieval sailor who has to dare to sail beyond the known waters." / "at the edges there are both sea monsters but also loopholes new worlds" / "I imagine seeing from the top".
+
+How the loop sits in it (Claude's mapping, shown to him, not yet confirmed):
+
+| The loop | On the chart |
+|---|---|
+| the model | the cartographer: it holds the map of all known waters, the same map for every competitor (red water, everybody on the same charted route) |
+| I choose and encode what is mine | one ship leaves the route, on a heading |
+| the model amplifies it | (not drawn yet) |
+| the customers judge it | soundings along the ship's track: "Only the customers can really judge what is value and what is phantasy." |
+| the next model moves the line | the rim of the map is redrawn further out with every model |
+| and I choose again | the ship is past the rim, in the only blue water; "a heading, not a place" (Claude's words) |
+| past the edge | blank paper: "until the run, there is nothing to document"; a sea monster (phantasy) and a new world (value) |
+
+Two sketches, shown to him 17:41: `drafts/your-own-corner.disc.svg` (generator `scripts/papers/figure_corner_disc.py`): the known world as a round map seen from the top, earlier rims as rings inside it, the next model's rim as a dashed ring outside. `drafts/your-own-corner.map.svg` (generator `scripts/papers/figure_corner_map.py`): the same idea as a flat chart with the edge on the right. Title on both: "The model holds the map. Your corner is past its edge." Subtitle is his sentence about the edges. Bottom line: "You have to keep moving."
+
+The text does not use the metaphor yet. It goes into the text only if he asks, and then by re-pointing his own lines, never by adding sentences.
 
 ## How his strategies and yarns work (read 2026-12-05)
 
