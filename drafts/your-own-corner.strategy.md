@@ -36,6 +36,8 @@ The loop: I choose and encode what is mine, the model amplifies it, the customer
 
 In version D: the first runs through the first half and returns at the end. The second is named only in the title and near the end. The third is present but never pointed at itself: "plausible" sits in the value-stream story ("a plausible proposal") and again in the customers part ("it creates plausible solutions"), and nothing connects the two.
 
+A second split, considered and not sent: the line ("Draw a line at what you can do": what you choose), the average against my quality (the standard you judge by), evidence from outside (where the standard learns). In that split the bitter lesson is not a yarn. It is the disturbance that turns each of the three, the way yarn-theory keeps disturbances and the setpoint apart from the yarns. It needs the whiteboard line from *Focus and Renewal* back in the opening, which version D dropped for "I'm a consultant so I'm dead as business".
+
 ## The spine (proposal, five parts)
 
 | | Part | What the model takes | What remains |
