@@ -46,8 +46,8 @@ AN = (542, 152)
 b += f'<path d="M{judges[0][0]+2} {judges[0][1]-11} C{judges[0][0]+2} 168 636 {AN[1]} {AN[0]+17} {AN[1]}" fill="none" stroke="{RUST}" stroke-width="3.6" marker-end="url(#a-rust)"/>'
 b += f'<path d="M{AN[0]-14} {AN[1]} C446 {AN[1]} {hub[0]} 176 {hub[0]} {hub[1]-49}" fill="none" stroke="{RUST}" stroke-width="3.6" marker-end="url(#a-rust)"/>'
 b += f'<circle cx="{AN[0]}" cy="{AN[1]}" r="13" fill="{INK}"/>'
-b += mono(AN[0], AN[1] - 22, 'ANTTI', 10, INK, ls=2)
-b += t(AN[0], AN[1] + 30, 'samples, makes the calls', size=10.5, fill=DIM, halo=True)
+b += mono(AN[0], AN[1] - 22, 'ME', 10, INK, ls=2)
+b += t(AN[0], AN[1] + 30, 'I sample, I make the calls', size=10.5, fill=DIM, halo=True)
 b += mono(666, 150, 'WHAT WAS FOUND', 9.5, RUST, ls=1.6, anchor='start', halo=True)
 b += mono(428, 150, 'WRITTEN BACK', 9.5, RUST, ls=1.6, anchor='end', halo=True)
 b += t(428, 166, 'one improvement every session', size=10.5, fill=DIM, anchor='end', halo=True)
@@ -85,7 +85,7 @@ for y, s in ((240, None), (290, '200 people trained'), (340, None), (390, 'a sec
         b += t(1050, y + 4, s, size=11, fill=INK, anchor='start')
 b += mono(992, 480, 'ONLY THEN', 9.5, MUTE, ls=2, weight=400)
 
-fk = frame(700, 'Prototype K. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 300, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through Antti, who samples and makes the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: 200 people trained and a second factory.',
+fk = frame(700, 'Prototype K. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 300, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through me, I sample and make the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: 200 people trained and a second factory.',
            'THE ANATOMY OF THE FACTORY · PROTO K', 'Strategy in. A graph of loops. Scale out.', 'the loop inside a node finds its own way · the control lives on the edges · two loops feed back, one of them through me',
            'A factory to create quality, insight and amplification. From that follows scale only.', 'PROTO K', b)
 out = '        ' + fk.replace('\n', '\n        ') + '\n'
