@@ -123,3 +123,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "yes. now I digging. but add clearer feedback loop (one could be enough). Also flywheel picture strategy, flywheel, scale is clearer in -> graph -> scale concept. So put the two together."
 
 "good good. This is getting closer to "anatomy" of the factory. I would place "module library" where stuff corverges. Below picture: "LLM self-correction". Or similar. Kind of same style as feedback which runs via me. .... then your take: are we on right trajectory?"
+
+"ok. Start working with Opus subagents. I think you know the spine now. Let subagents work, you orchestrate and get it as far as you can with 3 gen + 3 judge rounds."
+
+"also: the old storyline was not going to rise to the heitght. have no mercy"
