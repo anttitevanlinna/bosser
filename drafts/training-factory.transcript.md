@@ -151,3 +151,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (After Claude guessed headings, opening order and "nothing to sample", and started a rebuild:)
 
 "jumping to conclusions? slow down. I'll give you hint: wall of text at start. Wall of text at middle. Means nothing to latch on to. Maybe a bit gray start too"
+
+"also: the red yarn is really to develop a concept bit by bit. What is the concept that we develop?"
