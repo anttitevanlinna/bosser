@@ -227,6 +227,9 @@ def build(name, keys, setname):
     _f1 = os.path.join(ROOT, 'scripts/training-factory/figures/fig1.html')
     if os.path.exists(_f1):
         figs[1] = open(_f1).read()
+    _fg = os.path.join(ROOT, 'scripts/training-factory/figures/proto-g.html')
+    if os.path.exists(_fg):
+        figs[7] = open(_fg).read()  # the signal: placed in a later section (Antti: 'G is also great for later sections')
     head = s[:s.index("            <h1>")].replace(" — ", " | ")
     foot = s[s.index('    <footer class="cur-footer">'):]
     out = ['            <h1>AI can be controlled.</h1>',
@@ -398,7 +401,7 @@ V["spine2"] = [
     "#The anatomy of the factory", "s_line", "@1", "s_where", "@2", "layers",
     "#Calibration", "core", "s_training", "@4", "s_measure", "m_now", "s_cal", "@3", "changes",
     "#The genesis story", "z_intro", "x_word", "z_closer", "sims", "s_force",
-    "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "still",
+    "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "@7", "still",
 ]
 
 if __name__ == "__main__":
