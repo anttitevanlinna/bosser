@@ -77,3 +77,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "I'll note here: this is classic example of how LLM really needs steering. Can you see how your default is fighting against you?"
 
 "yes. I know also I'm giving you a hard task. Even your attention is divided. You are just on the verge of not being able to execute all requirements at the time."
+
+"ok. make notes for yourself. then plan how to overcome the challenge. You have tokens to use. continue trying."
+
+## The damaged module and the measures (2026-12-05)
+
+"1. Actually: the model figured that out. But I remeber that maybe I flagged that results and what looks on the surface don't match. It is a great example of how the measurement system itself has gone though so many updates until it starts to really calibrate right"
