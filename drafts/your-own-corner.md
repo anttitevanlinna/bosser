@@ -20,7 +20,7 @@ So once problem solving becomes easy enough, even for business problems, then we
 
 ## Go learn our company
 
-The first answer is the local knowledge. Nobody's model will work for your domain fully out of the box. You have to do the hours in teaching your agent your world. Sure: you can tell your agent: go learn our company. But the effective current way is that you teach your agent by curating the right context.
+What remains, first, is the local knowledge. Nobody's model will work for your domain fully out of the box. You have to do the hours in teaching your agent your world. Sure: you can tell your agent: go learn our company. But the effective current way is that you teach your agent by curating the right context.
 
 I have done my hours. My training factory can create a full training from training strategy all the way to polished and tested and ready to publish training. The majority of the control has been encoded into more than 300 rules on what a good training looks like mechanically. There are rules like that the material never refers to a classroom, or that there is no pep talk for students, which is sounding cheesy. The model might create them on the first go, but still another model comes in, flags it, and it gets removed or corrected.
 
@@ -32,9 +32,7 @@ Encoded local knowledge is built-in human knowledge. My more than 300 rules too?
 
 Ethan Mollick's *The Bitter Lesson versus The Garbage Can* sets two views side by side. In the first, you define the outcome, give the agent examples and feedback, and the agent finds its own path. In the second, a company gets its real work done through unwritten habits and workarounds, and an agent needs those mapped first.
 
-## I have tried the map
-
-At the start of 2026 I set out to redesign a whole value stream with agents. We picked the slice that takes a company's flagship product to its millions of customers. Many teams touch it.
+I have tried the map. At the start of 2026 I set out to redesign a whole value stream with agents. We picked the slice that takes a company's flagship product to its millions of customers. Many teams touch it.
 
 We built a multi-agent system for the work. About fifteen people across those teams mapped their own part and uploaded their own documents. A central agent pulled it all into one map of how the work flows today. We left with a plausible proposal and the analysis to decide on it.
 
@@ -42,9 +40,9 @@ We had chosen this topic with the senior leadership before we started. By the de
 
 The analysis was ready. The decision never came. The leadership had not done the analysis. People they trusted had. Companies, even when they go agentic, work first and foremost on the human principle. Today, at least. Who knows about the future.
 
-So the map was the cheap part. Analysis is getting cheap, the way building did. Choosing the outcome, placing the bet, reading the signal even when it says no. None of those got cheaper.
+So a plausible proposal was the cheap part. Analysis is getting cheap, the way building did. What remains is choosing: the outcome, the bet, the signal even when it says no.
 
-## What a good training looks like
+## It is "my quality"
 
 So which of the two are my rules?
 
@@ -55,8 +53,6 @@ The rules are something else. They are not a map of how the work flows. They say
 Maybe the core learning is that the core activity is encoding your own taste and your own choices and your own will, encoding that, calibrating that, making that available for the model to easily take on, and then that is the stepping stone for actually getting the model to work for you as the quality controller as well.
 
 Differentiation doesn't come out of thin air. Alignment and calibration with style doesn't come out of thin air. And using a factory is an act of training. There's an amount of human input that needs to come in, and that is probably more golden than what the model thinks. But then all the human input that comes in actually gets multiplied by the model.
-
-## It is "my quality"
 
 What I still do that factory cannot: I challenge the model. The model tries to find interesting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality.
 
@@ -78,15 +74,13 @@ Digital, agile, cloud: a leader could govern from above. We just knew better a p
 
 Without customer contact, agents build your guesses faster. Agents build them in days, and the team ships them before any customer can say a guess was wrong. So a team that does not talk with its customers every week should start there, before agents. Book the interviews, sit in on support calls, read what customers did last month. That sells less of my training. It is still where to start.
 
-## My own corner
+## You have to keep moving
 
-So I am back at the first answer, and the local knowledge is not the map. It is my quality, and the evidence. The answer is of course encoding the local knowledge and making that available very efficiently for the model to compound on that and to amplify on that with evidence that it actually works on the market. That is the corner. A competitor could not claim it.
+So what remains is still the local knowledge, and it is not the map. It is my quality, and the evidence. The answer is of course encoding the local knowledge and making that available very efficiently for the model to compound on that and to amplify on that with evidence that it actually works on the market. That is the corner. A competitor could not claim it.
+
+I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again.
 
 I have my own differentiation and my own corner that I want to defend in all my public work. But I've played football for my whole youth. You cannot stay in the same good spot all the time. The defence would always come and mark you. So, you have to keep moving. Procedure has to be ever-evolving.
-
-## Does the bitter lesson work all the way?
-
-What would change my mind: agents that start deciding well, choosing the outcome and reading a no as clearly as a yes. Then the question of what each of us is for opens again.
 
 The question is of course does the bitter lesson work all the way. Should I know? Should you (the reader) know? It is like a person getting old. Not everything is anymore possible as strength wanes. Yet, we find a way to carry on. I'm sorry for taking the philosophical stance when I could just say that future is unknown.
 
