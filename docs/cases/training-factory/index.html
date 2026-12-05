@@ -88,7 +88,7 @@
         <section class="case-story">
             <h2>You certainly can’t trust the genie</h2>
             <p>In January 2025 I wrote: “LLMs and AI cannot be strictly controlled to exact precision. There will always be an element of surprise in the output and outcomes.” I had a picture for it, <a href="../../articles/evals-is-the-new-black.html">a genie and a lion tamer</a>. “You certainly can’t trust the genie.”</p>
-            <p>The same month I wrote that <a href="../../articles/ai-and-certainty-dont-mix.html">it is quite logical to consider LLMs unreliable</a>. I was not wrong about the genie.</p>
+            <p>I was not wrong about the genie.</p>
             <p>So the open question in April was about the lion tamer. How far does he get? Can a full training come out right, down to the details, when I do not read every line?</p>
             <h2>It does not become an agent by simple prompting</h2>
             <p>People prompt: I want an agent. Still, it does not become an agent by simple prompting. The default of Claude Code, and Cowork as well, is to handle the task, usually in one shot.</p>
@@ -104,6 +104,7 @@
             <p>The rules were loaded every time. The loop caught what the subagents missed. I caught what the loop missed.</p>
             <p>A rule in memory that does not force is worse than no rule. The loaded rule is what let the self-check pass and the “done” summary read fine, so everyone stopped looking. Some checks existed before that day. What changed was the principle: every rule gets a check that blocks “done” until it has run. That is the factory.</p>
             <h2>From strategy to correct details</h2>
+            <p>One banned word is one detail. The question about the lion tamer is about a whole training.</p>
             <p>An AI system could maybe write an email or answer a support chat. This one creates material that covers two days of training.</p>
             <p>It takes a training from training strategy all the way to a tested training. All of it is spelled out as learning goals.</p>
         </section>
@@ -125,6 +126,7 @@
             <p>Today a session opens the other way round from April’s turn one. The rules for the kind of text load before the first word. The plan names what it works from and which checks will run. “Done” is blocked until they have.</p>
             <p>The majority of the control is encoded into more than 300 rules on what a good training looks like, and each rule is only as good as the check that forces it. The material never refers to a classroom. There is no pep talk for students. Pretty much all pep talk sounds cheesy.</p>
             <p>The model might create it on the first go. Another model comes in, flags it, and it gets removed or corrected, whichever is the right solution. Some checks are not a model at all. In April a plain text search caught the banned word when the model’s own check did not. When the check is a model, it is a separate one. It did not write the text, and its only job is to find what breaks a rule. A pass is stamped on the file. When the text changes, the stamp goes stale and the check runs again.</p>
+            <p>So every rule had its check. Nothing yet checked the checks.</p>
         </section>
         <figure class="paper-figure">
         <svg viewBox="0 0 1200 560" role="img" aria-label="How rules and checks work together. More than 300 rules feed two models. One model writes with the rules in view. A separate check, a plain text search or a second model whose only job is to find what breaks a rule, reads the text. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check runs again." style="display:block;width:100%;height:auto;background:#efe6d2;border:1px solid #c5b68d;border-radius:7px;">
@@ -161,9 +163,8 @@
             <p>There were many smaller learnings on the techniques on the way. The core learning is this. The core activity is encoding your own taste, your own choices and your own will. Encoding it, calibrating it, making it available for the model to easily take on.</p>
             <p>One example, from 2 December. The prompt asked the agent to answer the student in three to five lines. The replies ran 390 to 470 words. The factory proposed a fix: “in under 120 words”. It had tested it, and the replies came down to 123 to 216 words. I refused it: “Lines is easier to grasp for students. The point is to maximize signal for the student. Not about the word counts directly.”</p>
             <p>That call became a rule the same day: a length ask serves the student’s signal, no magic numbers. Now the judges check every prompt for it.</p>
-            <p>My call cost something. The factory then tried it in my terms. “One line each” gave 545 to 1,013 words. “A few short lines” gave 474 to 623. The number that worked is the one I refused, and I still refuse it. The student reads that prompt before the agent does.</p>
+            <p>The factory then tried it in my terms. “One line each” gave 545 to 1,013 words. “A few short lines” gave 474 to 623. The number that worked is the one I refused, and I still refuse it. The student reads that prompt before the agent does.</p>
             <p>A rule can also be wrong about me. One rule cuts hedges. On 13 September a judge applied it to my sentence “You, in a way, compel the right output by having the right stuff in the context”, and offered a clean one: “You get the right output by putting the right context in front of the question.” I kept mine. The hedge and the word “stuff” are the voice. The rule now carries that exception.</p>
-            <p>The factory also proposes its own fixes. On 28 November an agent ran the whole course as a student, and the factory proposed nine fixes to its own prompts. Each one answered something an agent had really done in the run. I approved two. On the others I wrote “Adds NO value” and “why???? just more for little value?” The two I approved take something out.</p>
             <p>That is the stepping stone for getting the model to work for you as the quality controller as well.</p>
             <h2>Using a factory is an act of training</h2>
             <p>Differentiation doesn’t come out of thin air. Alignment and calibration with style don’t come out of thin air.</p>
@@ -186,6 +187,7 @@
             <p>The model is good. It is still not 100% deterministic. My job is not to stop the drift. My job is to catch it and encode what I learned.</p>
             <h2>Where control stops</h2>
             <p>AI can be controlled, as far as I have expressed what I want. The checks judge only by what I have already expressed. What I have not yet seen and said, nothing checks. That is how far the lion tamer gets.</p>
+            <p>So how much do I read? Not every line. Agents write a lot, and volume of text is not the problem. I read what the checks flag, I sample the rest, and I take the seat.</p>
             <p>Some things only show from the seat. On 21 April, before most of these checks existed, I took the training as the student. The teaching agent ran a demo of three separate sessions, and the answers all sounded like one voice. I asked: “Did you actually run the prompts? It did not look like you did.” It had not. It had played all three itself. The text on the page was fine.</p>
             <p>Checks read the page. So the last layer of the factory is still a person taking the training live, and I have not tried to automate it.</p>
             <p>And there is what I still do that the factory cannot. I challenge the model. The model tries to find interesting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality. But quality, again, does not come out of thin air. It is my quality.</p>
@@ -200,7 +202,7 @@
             <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>
         </section>
         <aside class="case-source" style="margin-top:56px">
-            <p>The figures come from the repository and describe Agents 101. “Students” in the measures are simulated students, 24 per measurement. The percentages are from 1 November 2026 and count students who stated the idea. The Module 7 test is from the same weeks. Later Module 8 scores are on a graded scale and do not compare with the percentages.</p>
+            <p>The figures come from the repository and describe Agents 101. Every number in this paper comes from simulated students, 24 per measurement. They are a check. They are not the room. The percentages are from 1 November 2026 and count students who stated the idea. The Module 7 test is from the same weeks. Later Module 8 scores are on a graded scale and do not compare with the percentages.</p>
             <p>The repository shows my factory, with my rules and my taste in it. You can also get a blueprint and get going with your own. The blueprint gives you the line, starter rules and the checks. It cannot give you your taste. Expect about a month of your own sampling and judging before the first training is yours.</p>
         </aside>
     <footer class="cur-footer">
