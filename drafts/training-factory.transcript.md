@@ -143,3 +143,11 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "having had this session. It is clear to me, it takes rounds of wrong for me to know what I really want. I pretty much never spell out the right concept and right quality at start of true creation session"
 
 "So: the generation and quality is bounded by my leanring first. Then factory encodes that and makes it into an instrument for quality."
+
+## On the round-three page (2026-12-05, 19:47)
+
+"ok. much better for frame and spine. I did not bother to read the text. You are the coordinator and orchestrator. Can you guess what is not inviting me to read the full?"
+
+(After Claude guessed headings, opening order and "nothing to sample", and started a rebuild:)
+
+"jumping to conclusions? slow down. I'll give you hint: wall of text at start. Wall of text at middle. Means nothing to latch on to. Maybe a bit gray start too"
