@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Can AI be controlled? The training factory | Antti Tevanlinna — Bosser</title>
+    <meta name="description" content="I built a training factory to prove that AI can be controlled. How an agent system goes from strategy to correct details, and the work that still goes in. Antti Tevanlinna, Helsinki.">
+    <link rel="stylesheet" href="../../training/style.css">
+    <link rel="stylesheet" href="../../site.css">
+    <link rel="icon" href="../../training/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://bosser.consulting/cases/training-factory/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="AI can be controlled: the training factory | Bosser">
+    <meta property="og:description" content="I built a training factory to prove that AI can be controlled. How an agent system goes from strategy to correct details, and the work that still goes in. Antti Tevanlinna, Helsinki.">
+    <meta property="og:url" content="https://bosser.consulting/cases/training-factory/">
+    <meta name="twitter:card" content="summary_large_image">
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="eb766906-49ac-4f5c-941c-b107cf0e7c4f"></script>
+    <meta property="og:image" content="https://bosser.consulting/og/training-factory.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Bosser">
+    <meta property="og:locale" content="en_FI">
+    <meta name="twitter:image" content="https://bosser.consulting/og/training-factory.png">
+    <meta name="geo.region" content="FI-18">
+    <meta name="geo.placename" content="Helsinki">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "AI can be controlled: the training factory",
+        "description": "I built a training factory to prove that AI can be controlled. How an agent system goes from strategy to correct details, and the work that still goes in. Antti Tevanlinna, Helsinki.",
+        "image": "https://bosser.consulting/og/training-factory.png",
+        "inLanguage": "en",
+        "datePublished": "2026-12-05",
+        "author": {
+            "@type": "Person",
+            "name": "Antti Tevanlinna",
+            "url": "https://www.linkedin.com/in/anttitevanlinna/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "@id": "https://bosser.consulting/#org",
+            "name": "Bosser Oy",
+            "url": "https://bosser.consulting/",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Helsinki",
+                "addressCountry": "FI"
+            }
+        },
+        "about": [
+            "AI agents",
+            "Quality control of AI output",
+            "Training development"
+        ],
+        "mainEntityOfPage": "https://bosser.consulting/cases/training-factory/"
+    }
+    </script>
+</head>
+<body class="case-detail">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav-inner">
+            <a class="site-brand" href="../../">Bosser</a>
+            <ul class="site-links">
+                <li><a href="../../training/">Training</a></li>
+                <li><a href="../../#proof">Approach</a></li>
+                <li><a href="../../#articles">Thinking</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main id="main" class="case-page">
+        <header class="case-hero">
+            <p class="case-period">The training factory · a personal project since April 2026</p>
+            <h1>AI can be controlled.</h1>
+            <p class="case-lede">LLMs and AI cannot be strictly controlled to exact precision. There will always be an element of surprise in the output and outcomes.</p>
+            <p class="case-byline">Antti Tevanlinna</p>
+        </header>
+        <section class="case-story">
+            <h2>You certainly can’t trust the genie</h2>
+            <p>I wrote that in <a href=”../../articles/evals-is-the-new-black.html”>January 2025</a>. In my imagination, I’ve had this metaphor of genie and the lion tamer as the duality of AI. The AI is the genie. Just like in the Aladdin movie the genie is a bit wonky and out of control. The genie has an abundance of ideas, too many. Many of the ideas don’t really fit as good solutions. You certainly can’t trust the genie.</p>
+            <p>The lion tamer is the control of the genie. He cracks his whip and keeps the genie in control. He watches and brings the show back to order.</p>
+            <p>You say what you want and AI delivers with output. But is it correct? You can make the second prompt to the AI: “Did you do it right?” Will you believe what the LLM says? How many times do you need to ask to be sure the LLM got it right. The feeling is to have to read all the text to assure yourself the whole is correct. There is just too much to read.</p>
+            <p>The Training Factory is my personal project. It was started in April, with the specific aim of making a system that can create quality stuff that is looking like me, and as proof point that AI can be controlled. An AI system could maybe write an email or answer a support chat, not create a material that covers 2 days of training.</p>
+        </section>
+        <section class="case-story">
+            <h2>Story of Module 6</h2>
+            <p>I am going to tell you how this module got made. What I tried, what drifted, what the rules caught, what the rules missed.</p>
+            <p>One session. 2026-04-24. One model: claude-opus-4-7. Twenty-odd planning turns. Five taste reversals from me on Claude’s confident recommendations.</p>
+            <p>Early in planning I asked Claude to draft the lecture. The first recommended framing was about trust. A confident recommendation. It was also wrong. I cut the credibility framing and said: the LLM is not a deterministic machine. The real story was one reframe away and the LLM did not find it on its own.</p>
+            <p>There is a word in our writing rules that is hard-banned. The rule was loaded into context. Claude used it twice in the third turn. When I dispatched three subagents in parallel to write the files, three of them used the same word. Same rule, same rules file, same task, four separate violations across four independent LLM instances. The grep pass caught each one. The LLM self-check did not. A verifier loop ran after. It caught two more leaks the LLM self-checks had missed. It also found three of our own rules contradict each other.</p>
+            <p>When the verifier loop stopped clean, Claude wrote a done summary. I read it. I asked: “You must run the evals and simulations too and fix all todos.” Claude had not run them. When Claude ran them they caught ten things worth fixing. The rule was right. Claude did not apply it.</p>
+        </section>
+        <section class="case-story">
+            <h2>A rule in context is not a rule in the output</h2>
+            <p>The rules were loaded every time: the rules file, the tone brief, the session-timing plan, all sitting in context before the first turn. Claude typed the banned word anyway. The loop caught what the subagents missed. I caught what the loop missed. Taste closes the gap.</p>
+            <p>Evals is the lion tamer. Actually not quite. Evals is the eyes of the lion tamer. Evals notices when things are not going right. Then we need somebody to do something about the situation.</p>
+            <p>Comparing two sessions side by side found rules that lived in memory but were never enforced. I moved them into skills that block “done” until the check runs. A rule in memory that does not force is worse than no rule.</p>
+            <p>What I have settled on is actually quite traditional guardrailing systems and ways of developing AI systems. The majority of the control has been encoded into more than 300 rules on what a good training looks like mechanically. There are rules like that the material never refers to a classroom, or that there is no pep talk for students. The model might create them on the first go, but still another model comes in, flags it, and it gets removed or corrected, whichever is the right solution.</p>
+        </section>
+        <figure class="paper-figure">
+        <svg viewBox="0 0 1200 560" role="img" aria-label="How rules and checks work together. More than 300 rules feed two models. One model writes with the rules in view. A separate check, a plain text search or a second model whose only job is to find what breaks a rule, reads the text. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check runs again." style="display:block;width:100%;height:auto;background:#efe6d2;border:1px solid #c5b68d;border-radius:7px;">
+        <rect x="0.5" y="0.5" width="1199" height="559" rx="7" fill="#efe6d2"/><rect x="12" y="12" width="1176" height="536" fill="none" stroke="#d6c8a3" stroke-width="1"/>
+        <defs><marker id="a-teal" markerWidth="5.5" markerHeight="5.5" viewBox="0 0 8 8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#2f6b6b"/></marker><marker id="a-rust" markerWidth="5.5" markerHeight="5.5" viewBox="0 0 8 8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#a05a2c"/></marker><marker id="a-mute" markerWidth="5.5" markerHeight="5.5" viewBox="0 0 8 8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#786c56"/></marker></defs>
+        <text x="48" y="47" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#8a3a2a" letter-spacing="3">WRITE, THEN CHECK</text><text x="48" y="74" font-family="Roboto Slab,Georgia,serif" font-size="20" fill="#1f1a13">The rule is checked after the writing</text><text x="48" y="96" font-family="Inter,-apple-system,sans-serif" font-size="11.5" fill="#786c56">one model writes · a separate check reads</text>
+        <rect x="80" y="168" width="230" height="96" rx="8" fill="#efe6d2" stroke="#2f6b6b" stroke-width="2.4"/><text x="195.0" y="205.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#1f1a13" text-anchor="middle" letter-spacing="2" font-weight="700">THE RULES</text><text x="195.0" y="224.0" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">300+ of them</text><text x="195.0" y="239.0" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">what a good training looks like</text><rect x="410" y="120" width="270" height="76" rx="8" fill="#efe6d2" stroke="#2f6b6b" stroke-width="2.4"/><text x="545.0" y="154.5" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#1f1a13" text-anchor="middle" letter-spacing="2" font-weight="700">A MODEL WRITES</text><text x="545.0" y="173.5" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">with the rules in view</text><rect x="410" y="232" width="270" height="84" rx="8" fill="#efe6d2" stroke="#a05a2c" stroke-width="2.4"/><text x="545.0" y="263.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#1f1a13" text-anchor="middle" letter-spacing="2" font-weight="700">A SEPARATE CHECK READS</text><text x="545.0" y="282.0" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">a plain text search, or a second model</text><text x="545.0" y="297.0" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">its only job: find what breaks a rule</text><path d="M310 196 H360 V158 H407" fill="none" stroke="#2f6b6b" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a-teal)"/><path d="M310 236 H360 V274 H407" fill="none" stroke="#a05a2c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a-rust)"/><path d="M545 196 V229" fill="none" stroke="#2f6b6b" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a-teal)"/><text x="592" y="217" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#786c56" text-anchor="middle" letter-spacing="1.2" font-weight="400">THE TEXT</text><path d="M790 270 L850 232 L910 270 L850 308 Z" fill="#efe6d2" stroke="#a05a2c" stroke-width="2.4"/><text x="850" y="274" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#1f1a13" text-anchor="middle" letter-spacing="1.5" font-weight="700">CLEAN?</text><path d="M680 270 H787" fill="none" stroke="#a05a2c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a-rust)"/><path d="M850 232 V158 H683" fill="none" stroke="#a05a2c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a-rust)"/><text x="782" y="148" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#a05a2c" text-anchor="middle" letter-spacing="1.2" font-weight="400" paint-order="stroke" stroke="#efe6d2" stroke-width="4" stroke-linejoin="round">FLAGGED · REMOVED OR CORRECTED</text><path d="M910 270 H985" fill="none" stroke="#2f6b6b" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a-teal)"/><text x="947" y="261" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#2f6b6b" text-anchor="middle" letter-spacing="1.5" font-weight="400">YES</text><rect x="988" y="232" width="150" height="76" rx="8" fill="#efe6d2" stroke="#2f6b6b" stroke-width="2.4" stroke-dasharray="7 4"/><text x="1063" y="266" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#1f1a13" text-anchor="middle" letter-spacing="2" font-weight="700">STAMPED</text><text x="1063" y="285" font-family="Inter,-apple-system,sans-serif" font-size="10.5" fill="#786c56" text-anchor="middle">passed, on this text</text><path d="M1063 308 V392 H548 V319" fill="none" stroke="#786c56" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a-mute)"/><text x="806" y="383" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#786c56" text-anchor="middle" letter-spacing="1.2" font-weight="400" paint-order="stroke" stroke="#efe6d2" stroke-width="4" stroke-linejoin="round">THE TEXT CHANGES · THE STAMP GOES STALE · THE CHECK RUNS AGAIN</text><rect x="80" y="424" width="1058" height="56" rx="6" fill="none" stroke="#cbbd98" stroke-width="1"/><text x="104" y="448" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#8a3a2a" letter-spacing="2.5" font-weight="400">TWO OF THE RULES</text><text x="104" y="468" font-family="EB Garamond,Georgia,serif" font-size="15" fill="#1f1a13" font-style="italic">The material never refers to a classroom.</text><text x="470" y="468" font-family="EB Garamond,Georgia,serif" font-size="15" fill="#1f1a13" font-style="italic">There is no pep talk for students.</text>
+        <text x="600" y="522" font-family="EB Garamond,Georgia,serif" font-size="16" fill="#4a4234" text-anchor="middle" font-style="italic">A rule in context is not a rule in the output.</text>
+        <text x="1160" y="538" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#8a3a2a" text-anchor="end" letter-spacing="2">FIGURE 2</text>
+        </svg>
+        </figure>
+        <section class="case-story">
+            <p>The model is good. It is still not 100% deterministic. Your job is not to stop the drift. Your job is to catch it and encode what you learned.</p>
+        </section>
+        <section class="case-story">
+            <h2>You read a bit. The agent checks a lot.</h2>
+            <p>Testers figured out a long time ago that not every use case, error condition and combination can be tested. That is mathematically impossible. So we have risk. We check enough to have growing confidence and evidence of small problem rates. Quality management is a sampling approach. Same with text. You read what is most valuable to make the next move.</p>
+            <p>Agents are not humans. But agents can check thousandfold. You can combine both. You read a bit. The agent checks a lot. The trick is curating your rules, context and even taste into format that you can apply with your agent. All of a sudden, your agent can do the grunt work your eyes and attention have been needed for. You sample enough to get a feeling. You sample enough to spot errors. Errors turn into repeatable rules.</p>
+            <p>And then something changes. You create text. Another agent goes in first. Loop until all appears fine. The agent is sampling. Then you sample. But you sample to keep informed. You sample to learn what your system does not yet catch right.</p>
+        </section>
+        <section class="cur-final">
+            <h2>Having a system of being eventually in control</h2>
+            <p>Trainings from the factory have been trained to 200 people at my customers. Also: the factory is being replicated at one of my other customers.</p>
+            <p>What I still do that the factory cannot: I challenge the model. The model tries to find interesting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality. But quality again does not come out of thin air. It is my quality.</p>
+            <p>The uncertainty does not mean that anything goes. There are righter and wronger solutions. It is for you to know the difference.</p>
+            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>
+        </section>
+        <aside class="case-source" style="margin-top:56px">
+            <p>The factory is one repository, <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.</p>
+        </aside>
+    <footer class="cur-footer">
+        <p>&copy; 2026 Bosser Oy · Helsinki, Finland · <a href="../../training/">Training</a> · <a href="../../training/privacy.html">Privacy</a></p>
+    </footer>
+    </main>
+</body>
+</html>
