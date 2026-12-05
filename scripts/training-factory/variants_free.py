@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Assemble paper variants from Antti's own text.
+
+Every passage is cut out of a source file at build time (never retyped), so the
+text is his as is. Fillers are the short strings marked F(...). Variants are
+lists of keys. Output: drafts/variants/<set>-<name>.html, built on the page
+shell and figures of docs/cases/training-factory/index.html.
+"""
+import html
+import os
+import re
+import sys
+
+ROOT = "/home/user/bosser"
+A102 = os.environ.get("AGENTS102", "/home/user/anttitevanlinna/agents-102/curriculum")
+PAGE = os.path.join(ROOT, "docs/cases/training-factory/index.html")
+
+
+def article(slug):
+    s = open(os.path.join(ROOT, "docs/articles", slug + ".html"), errors="ignore").read()
+    m = re.search(r"<article.*?</article>", s, re.S) or re.search(r"<main.*?</main>", s, re.S)
+    t = re.sub(r"</(p|h\d|li|blockquote)>", "\n", m.group(0))
+    t = html.unescape(re.sub(r"<[^>]+>", "", t))
+    return re.sub(r"\s+", " ", t)
+
+
+def flat(path):
+    return re.sub(r"\s+", " ", open(path, errors="ignore").read())
+
+
+SRC = {
+    "evals": article("evals-is-the-new-black"),
+    "steer": article("steering-without-reading-all-text"),
+    "auto": article("autonomous-agents-not-the-place-to-start"),
+    "stop": article("stop-chatting-build-a-system"),
+    "m6": flat(os.path.join(A102, "lectures/story-of-module-6.md")),
+    "talk": flat(os.path.join(ROOT, "drafts/training-factory.transcript.md")),
+    "ceil": article("the-ceiling"),
+}
+
+
+def cut(src, start, end):
+    t = SRC[src]
+    i = t.find(start)
+    assert i >= 0, (src, start)
+    j = t.find(end, i)
+    assert j >= 0, (src, end)
+    out = t[i:j + len(end)]
+    out = out.replace("*", "").replace("`", "").replace(" - ", ", ").replace("Ai ", "AI ")
+    return out.strip()
+
+
+def F(text):
+    return text
+
+
+def join(*parts):
+    return " ".join(parts)
+
+
+P = {}
+# --- the reader's before, in his written words (Steering Without Reading All Text)
+P["walls"] = join(cut("steer", "The problem many have with", "LLMs just are verbose."),
+                  cut("steer", "The feeling is to have to read", "the whole is correct."),
+                  cut("steer", "There is just too much to read.", "There is just too much to read."))
+# --- January 2025
+P["jan"] = F('In January 2025 I <a href="../../articles/evals-is-the-new-black.html">wrote this</a>.')
+P["g1"] = cut("evals", "LLMs and AI cannot be strictly", "output and outcomes.")
+P["g2"] = cut("evals", "In my imagination", "can't trust the genie.")
+P["g3"] = cut("evals", "The lion tamer is the control", "back to order.")
+P["eyes"] = cut("evals", "Evals is the lion tamer.", "about the situation.")
+P["resp"] = cut("evals", "AI can generate anything", "what is right and wrong.")
+P["differ"] = cut("evals", "The uncertainty does not mean", "to know the difference.")
+P["effort"] = cut("evals", "Not knowing beforehand is OK.", "is not OK.")
+# --- the aim
+P["aim"] = join(F("I started in April"), cut("talk", "with the specific aim of actually making", "AI can be controlled.").replace("of actually making", "of making"))
+P["scale"] = join(cut("talk", "what I have settled on is actually quite traditional", "ways of developing AI systems.").replace("what I", "What I"),
+                  cut("talk", "Like an AI system could maybe write an email", "2 days of training.").replace("Like an", "An").replace("kind of answer", "answer").replace("not like create", "not create"))
+P["task"] = F("So how far does the lion tamer get?")
+# --- 24 April, his Module 6 story
+P["brief"] = cut("auto", "Your agent brief becomes a wishlist", "like a minefield.")
+P["numbers"] = join(cut("m6", "One session. 2026-04-24.", "One session. 2026-04-24."),
+                    cut("m6", "Twenty-odd planning turns.", "self-checks had missed."))
+P["word"] = cut("m6", "There is a word in our writing rules", "The LLM self-check did not.").replace("to write the M6 files", "to write the files")
+P["closer"] = join(cut("m6", "The closing lecture ended", "You know how to encode.\""),
+                   cut("m6", "Four LLM instances wrote and verified", "named it in one pass"), ".",
+                   cut("m6", "The contradiction was plain", "had just produced it.")).replace(" .", ".")
+P["sims"] = join(cut("m6", "When the verifier loop stopped clean", "Claude had not run them."),
+                 cut("m6", "When Claude ran them", "ten things worth fixing.").replace(" (three personas, a judge pass, source-verify, a capability check)", ""))
+P["endstate"] = join(cut("m6", "The first recommended framing was about trust.", "The first recommended framing was about trust."),
+                     cut("m6", "A confident recommendation. It was also wrong.", "A confident recommendation. It was also wrong."),
+                     cut("m6", "The real story was one reframe away", "on its own."))
+P["loaded"] = join(cut("m6", "The rules were loaded every time", "before the first turn."),
+                   cut("m6", "Claude typed the banned word anyway.", "Claude typed the banned word anyway."))
+P["force"] = join(cut("m6", "That comparison found rules", "worse than no rule.").replace("That comparison found", "Comparing two sessions side by side found"))
+P["good"] = cut("m6", "The model is good. It is still not 100% deterministic.", "The model is good. It is still not 100% deterministic.")
+P["job"] = cut("m6", "Your job is not to stop the drift.", "encode what you learned.")
+P["tastegap"] = cut("m6", "Taste closes the gap.", "Taste closes the gap.")
+# --- where the control lives (spoken)
+P["rules"] = join(cut("talk", "the majority of the control has been encoded", "what a good training looks like mechanically.").replace("the majority", "The majority").replace("400 plus", "more than 300"),
+                  cut("talk", "There are rules like that the material never refers", "whichever is the right solution.").replace(", which is sounding cheesy", "").replace("So those are just kind of stricken.", "So those are just stricken."))
+P["layers"] = join(cut("talk", "And there are many layers.", "And there are many layers."),
+                   cut("talk", "There's an eval system for rules.", "eval system for learnings."),
+                   cut("talk", "There's an eval system for point of view, framing", "our own way of looking at the world.").replace("and actually it's an eval system basically for", "for"),
+                   cut("talk", "There's a system that actually drives the full end-to-end training as a student", "the effects that I'm looking for.").replace("that actually drives", "that drives").replace("so I can actually measure", "so I can measure"))
+P["thousand"] = cut("steer", "Agents are not humans.", "The agent checks a lot.")
+# --- taste
+P["core"] = cut("talk", "the core activity is encoding your own taste", "quality controller as well.").replace("the core activity", "The core activity").replace("for actually getting", "for getting")
+P["steering"] = cut("auto", "It turns out: you can create", "from your steering.")
+P["second"] = cut("stop", "The first order of business for the agent", "whatever is being created.")
+P["comment"] = cut("stop", "Each comment is a potential source", "the rules and the taste.")
+P["trick"] = cut("steer", "The trick is curating your rules", "Errors turn into repeatable rules.")
+P["card"] = join(F("On 2 December the factory proposed a fix to a prompt: “in under 120 words”. I wrote on the card:"),
+                 F("“lines is easier to grasp for students. I would like to avoid those magic numbers. The point is actually to maximize signal for student. Not about the word counts directly.”"))
+# --- sampling
+P["testers"] = join(cut("steer", "Testers figured out a long time ago", "highest value findings."),
+                    cut("steer", "Quality management is a sampling approach.", "make the next move."))
+P["changes"] = cut("steer", "And then something changes.", "does not yet catch right.")
+P["steerend"] = cut("steer", "You can steer throughout without reading and spot-fixing.", "You can steer throughout without reading and spot-fixing.")
+P["training"] = join(cut("talk", "Differentiation doesn't come out of thin air.", "Differentiation doesn't come out of thin air."),
+                     cut("talk", "And using a factory is an act of training.", "And using a factory is an act of training.").replace("And using", "Using"),
+                     cut("talk", "you have to sample what it does", "outputs that I really need?").replace("you have to sample", "You have to sample").replace("you have to judge basically, like, is this", "You have to judge: is this"),
+                     cut("talk", "the more information you can pack into your feedback", "what you really need.").replace("the more", "The more"))
+# --- outside witness and today
+P["witness"] = F("Trainings from the factory have been trained to 200 people at my customers. Also: the factory is being replicated at one of my other customers.")
+P["today1"] = F("I made this paper with Claude too. My rule for it was in its notes: build from my sentences. The first version was a quarter my text.")
+P["today2"] = join(cut("talk", "this is classic example of how LLM really needs steering.", "this is classic example of how LLM really needs steering.").replace("this is classic", "This is a classic").replace("how LLM", "how an LLM"),
+                   cut("talk", "this here is an example of the hard", "Passable won't do.").replace("this here", "This here").replace("the hard to work find to find", "the hard work to find"))
+P["still"] = cut("talk", "What I still do that factory cannot", "\"my quality\"").replace("that factory", "that the factory").replace("intersting", "interesting").replace("It is \"my quality\"", "It is my quality.").replace("cannot:", "cannot:")
+P["measure"] = F("In the autumn the eyes did not notice. Simulated students rated a module from 1 to 7. Module 7 was damaged on purpose. The original scored 4.3. The damaged copy scored 4.4. So now the page gets damaged first, to see if the eyes notice.")
+P["interactive"] = cut("auto", "Interactive work is how you accumulate the control.", "Interactive work is how you accumulate the control.")
+P["deming"] = cut("stop", "Highly valid with the probabilistic nature", "Build a system.")
+P["note"] = F('The factory is one repository, <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.')
+
+# ---------------------------------------------------------------- free variant
+def fx(t, *pairs):
+    for a, b in pairs:
+        assert a in t, a
+        t = t.replace(a, b)
+    return t
+
+
+P["f_ask"] = fx(cut("ceil", "You say what you want and Ai delivers", "You see the problem."),
+                ("the Ai:", "the AI:"), ("LLM got it right.", "LLM got it right?"))
+P["f_walls"] = join(cut("steer", "The feeling is to have to read", "the whole is correct."),
+                    cut("steer", "There is just too much to read.", "There is just too much to read."))
+P["f_tamer"] = join(P["g3"], P["eyes"])
+P["f_aim"] = join(F("The Training Factory is my personal project."), P["aim"],
+                  F("It"), cut("talk", "can create a full training from training strategy", "ready to publish training."))
+P["f_scale"] = join(fx(cut("talk", "Like an AI system could maybe write an email", "2 days of training."),
+                       ("Like an", "An"), ("kind of answer", "answer"), ("not like create", "not create")),
+                    cut("ceil", "The more you create, the more difficult", "your system works right."))
+P["f_rules1"] = fx(cut("talk", "So where does the control live? Well, the majority of the control has been encoded", "looks like mechanically."),
+                   ("400 plus", "more than 300"))
+P["f_intro"] = join(fx(cut("m6", "I am going to tell you how this module got made.", "got made."), ("this module", "one module")),
+                    cut("m6", "The actual session. What I tried", "what the rules missed."))
+P["f_numbers"] = join(cut("m6", "One session. 2026-04-24.", "One session. 2026-04-24."),
+                      cut("m6", "Twenty-odd planning turns.", "contradict each other."))
+P["f_closer"] = join(cut("m6", "The closing lecture ended", "You know how to encode.\""),
+                     cut("m6", "Four LLM instances wrote and verified", "had just produced it."))
+P["f_sims"] = join(cut("m6", "When the verifier loop stopped clean", "Claude had not run them."),
+                   fx(cut("m6", "When Claude ran them", "Claude did not apply it."),
+                      (" (three personas, a judge pass, source-verify, a capability check)", "")))
+P["f_turn"] = join(cut("m6", "The rules were loaded every time", "before the first turn."),
+                   cut("m6", "Claude typed the banned word anyway.", "Claude typed the banned word anyway."))
+P["f_force"] = fx(cut("m6", "comparing the two sessions side by side.", "worse than no rule."),
+                  ("comparing the two", "Afterwards I compared two"))
+P["f_rules2"] = fx(cut("talk", "There are rules like that the material never refers", "whichever is the right solution."),
+                   (", which is sounding cheesy", ""), ("So those are just kind of stricken.", "So those are just stricken."))
+P["f_trad"] = join(cut("talk", "There is actually quite little to defend here.", "There is actually quite little to defend here."),
+                   fx(cut("talk", "what I have settled on is actually quite traditional", "ways of developing AI systems."), ("what I", "What I")))
+P["f_layers"] = join(cut("talk", "And there are many layers.", "And there are many layers."),
+                     fx(cut("talk", "There's a system that actually drives the full end-to-end training as a student", "the effects that I'm looking for."),
+                        ("that actually drives", "that drives"), ("so I can actually measure", "so I can measure")))
+P["f_endstate"] = join(F("In the same session,"),
+                       fx(cut("m6", "Early in planning I asked Claude to draft the lecture", "draft the lecture"), ("Early", "early"), ("lecture", "lecture.")),
+                       cut("m6", "The first recommended framing was about trust.", "It was also wrong."),
+                       cut("m6", "I cut the credibility framing", "Struggle is universal."),
+                       cut("m6", "Our read: much is caused", "on its own."))
+P["f_tastejudge"] = join(P["tastegap"], cut("auto", "\"Is this output any good\" is a taste judgement.", "any real scaling."))
+P["f_steer"] = join(P["steering"], P["comment"])
+P["f_card"] = join(F("The factory proposed a fix to a prompt: “in under 120 words”. I wrote on the card:"),
+                   F("“lines is easier to grasp for students.” Then: “the point is actually to maximize signal for student. Not about the word counts directly.”"),
+                   F("That is a rule now."))
+P["f_core"] = join(P["core"],
+                   fx(cut("talk", "There's an eval system for point of view, framing", "our own way of looking at the world."),
+                      ("and actually it's an eval system basically for", "for")))
+P["f_read"] = cut("steer", "I read to steer on high level.", "But I don't read all.")
+P["f_testers"] = join(cut("steer", "Testers figured out a long time ago", "mathematically impossible."),
+                      cut("steer", "But how do testers conclude", "make the next move."))
+P["f_agent"] = join(P["thousand"], P["trick"])
+P["f_training"] = join(cut("talk", "And using a factory is an act of training.", "And using a factory is an act of training."),
+                       fx(cut("talk", "It's very similar to AI post-training in the sense that you have to sample it, you have to sample what it does", "outputs that I really need?"),
+                          ("you have to sample it, you have to sample what it does", "you have to sample what it does"),
+                          ("you have to judge basically, like, is this", "you have to judge: is this")),
+                       fx(cut("talk", "the stronger words you use", "what you really need."), ("the stronger", "The stronger")))
+P["f_witness"] = F("Trainings from the factory have been trained to 200 people at my customers. Also: the factory is being replicated at one of my other customers.")
+P["f_domain"] = join(F("The same goes for"), cut("talk", "whoever is interested in applying AI to the max", "crunch through everything."),
+                     cut("auto", "Nobody's model will work for your domain", "teaching your agent your world."),
+                     fx(cut("talk", "the work is not going away.", "the work is not going away."), ("the work", "The work")))
+P["f_triage"] = join(cut("auto", "I still haven't seen anybody", "simple email triage."),
+                     cut("auto", "Interactive work is how you accumulate the control. How much", "accumulate the control."),
+                     cut("auto", "Once you have the control and real steering", "automation is a guess."))
+P["f_job"] = join(P["good"], P["job"])
+P["f_you"] = cut("m6", "The loop caught what the subagents missed.", "You will catch what I missed.")
+
+V = {}
+V["free"] = [
+    "#“Did you do it right?”", "f_ask", "f_walls", "jan", "g1", "g2", "f_tamer", "f_aim", "f_scale", "f_rules1",
+    "#The rule was loaded into context", "f_intro", "f_numbers", "word", "f_sims", "f_closer", "f_turn",
+    "#A rule in context is not a rule in the output", "f_force", "f_rules2", "@2", "f_layers", "f_trad",
+    "#Then we need somebody to do something about the situation", "f_endstate", "f_tastejudge", "f_steer", "f_card", "f_core",
+    "#I don’t read full documents", "f_read", "f_testers", "f_agent", "changes", "@4", "f_training",
+    "#The work is not going away", "f_witness", "f_domain", "still",
+    "!Having a system of being eventually in control", "f_triage", "f_job", "f_you",
+]
+
+
+def build(name, keys, setname):
+    s = open(PAGE).read()
+    figs = {int(re.search(r"FIGURE (\d)", x).group(1)): x
+            for x in re.findall(r'        <figure class="paper-figure">.*?</figure>\n', s, re.S)}
+    head = s[:s.index("            <h1>")].replace(" — ", " | ")
+    foot = s[s.index('    <footer class="cur-footer">'):]
+    out = ['            <h1>AI can be controlled.</h1>',
+           '            <p class="case-lede">In 2025 I wrote that you certainly can’t trust the genie. In April 2026 I started on the lion tamer.</p>',
+           '            <p class="case-byline">Antti Tevanlinna</p>', '        </header>']
+    opened = False
+
+    def close():
+        nonlocal opened
+        if opened:
+            out.append('        </section>')
+            opened = False
+
+    def open_(cls="case-story"):
+        nonlocal opened
+        if not opened:
+            out.append(f'        <section class="{cls}">')
+            opened = True
+
+    for k in keys:
+        if k.startswith("#") or k.startswith("!"):
+            close()
+            open_("cur-final" if k.startswith("!") else "case-story")
+            out.append(f'            <h2>{k[1:]}</h2>')
+        elif k.startswith("@"):
+            close()
+            out.append(figs[int(k[1:])].rstrip("\n"))
+        else:
+            open_()
+            text = P[k].replace("'", "’").replace(' "', ' “').replace('" ', '” ').replace('."', '.”').replace('"', '”')
+            out.append(f'            <p>{text}</p>')
+    out.append('            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>')
+    close()
+    out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>' + P["note"] + '</p>\n        </aside>')
+    path = os.path.join(ROOT, "drafts/variants", f"{setname}-{name}.html")
+    open(path, "w").write(head + "\n".join(out) + "\n" + foot)
+    return path
+
+
+if __name__ == "__main__":
+    print(build("free", V["free"], "s6"))
