@@ -93,6 +93,7 @@
             <h2>The class of agents that changed coding</h2>
             <p>Coding has transformed over the last two years. That changed with Claude Code, Codex, Cursor and a few others.</p>
             <p>The same class of agents will create the business agents revolution, bit by bit. Many don’t see it yet. It is clearly the winner class over the next two years.</p>
+            <p>The reason is the flywheel. This class of agents builds the next agent, and the context that makes the one after that easier to build.</p>
             <p>The factory is built on that class. It is one repository, and it is <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.</p>
             <h2>From strategy to correct details</h2>
             <p>An AI system could maybe write an email or answer a support chat. This one creates material that covers two days of training.</p>
@@ -122,11 +123,17 @@
                 <li><h3>The whole training, as a student.</h3>
                     <p>The system drives the full training end to end as a student. I can measure and simulate the effects I am looking for.</p></li>
             </ol>
+            <h2>A rule in context is not a rule in the output</h2>
+            <p>One session, 24 April 2026. I was making a module with the agent, and it went sideways.</p>
+            <p>There is a word in our writing rules that is hard-banned. The rule was loaded into context. Claude used it twice in the third turn. When I dispatched three subagents in parallel, they used the same word. Same rule, same rules file, same task, four separate violations across four independent LLM instances. A plain text search caught each one. The LLM self-check did not.</p>
+            <p>The closing lecture ended with exactly the framing I had said, a few paragraphs above, we would cut. Four LLM instances wrote and verified that closer. None caught the contradiction. A simulated senior engineer read it once and named it: “direct violation of what this opener promised to avoid.”</p>
+            <p>And I shipped a paraphrase as a quote. Close enough in meaning that Claude did not notice the drift. A source check caught it in one read.</p>
+            <p>The rules were loaded every time. The loop caught what the subagents missed. I caught what the loop missed.</p>
+            <p>A rule in memory that does not force is worse than no rule. So I moved the rules into checks that block “done” until the check has run. That is the factory.</p>
             <h2>Where the control lives</h2>
             <p>There is quite little to defend here. What I have settled on is quite traditional guardrailing and traditional ways of developing AI systems. The scale is just much larger.</p>
             <p>The majority of the control is encoded into more than 400 rules on what a good training looks like. The material never refers to a classroom. There is no pep talk for students. Pretty much all pep talk sounds cheesy.</p>
             <p>The model might create it on the first go. Another model comes in, flags it, and it gets removed or corrected, whichever is the right solution.</p>
-            <p>I learned why the second model is needed the hard way. A banned word leaked through four parallel agents that all had the rule loaded. A closing paragraph contradicted the opening one, and four AI instances verified it without noticing. A rule in context is not a rule in the output.</p>
         </section>
         <figure class="paper-figure">
         <svg viewBox="0 0 1200 560" role="img" aria-label="How rules and checks work together. More than 400 rules feed two models. One writes with the rules in view. Another reads the text with the same rules. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check is owed again." style="display:block;width:100%;height:auto;background:#efe6d2;border:1px solid #c5b68d;border-radius:7px;">
@@ -176,6 +183,7 @@
         <section class="case-story">
 
             <p>Then you sample again. You sample to learn what your system does not yet catch right.</p>
+            <p>The model is good. It is still not 100% deterministic. Your job is not to stop the drift. Your job is to catch it and encode what you learned.</p>
             <p>LLM output is gray and mediocre by default. A bit too wordy. The core message gets lost in the sentences. So you find the differentiated, novel, core claim. You amplify that and dampen the rest.</p>
             <p>That is differentiation. That is being yourself. That is using AI to really do high value work.</p>
             <p>The work is not going away. It transforms.</p>
