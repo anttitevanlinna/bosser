@@ -41,3 +41,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## Appearance
 
 > Then for the appearance of the article. So I am kind of feeling like 6 pages, something that can be read in 20 minutes, 15 minutes, at least if you don't really kind of like go deep, but just browse and get to the mood of it. But out of the 5 pages, I think like 2 pages worth should be pictures, SVGs, similar to what I have on the handbooks, and really kind of lay it out on similar level as I lay it out for students for the mechanics and techniques, like for instance evals and how the rules and evals work together. That would be an example of what I could possibly put in the picture. But don't take what I suggested, but you figure those out. I am kind of looking forward to 4 really good quality SVG based like hero style pictures that then give the paper the technical readability and credibility that this is good stuff.
+
+## What the site should prove
+
+> Related to both of these threads, one thing I haven't said yet is that my site copy is quite okay. Like, it's like there's only so much that I can put on my front page. Then I have my articles, but still I am so feeling that the site should prove that there is a viewpoint and there's depth to the thinking, that whoever should work with my company and my consultancy gets to work with somebody with depth.
