@@ -89,3 +89,21 @@ Red yarn rule: "It is not to add sentences. IT IS TO ALIGN on common theme."
 "this is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window ... this is at the heart of what I'm doing for the LLM with the factory."
 
 Earlier versions of this file (the line-of-stations form, the "So where does the control live?" yarn) are in git history and are superseded.
+
+## The layer between strategy and sentences: focal points (2026-12-05 evening)
+
+Antti: "the red yarn is really to develop a concept bit by bit." "I predict the strategy is kind of there. Now the real focal points according to that. Then sentences can fall in."
+
+The concept the yarn develops (confirmed): the factory as an instrument for quality. "Instrument" is a working word; the reader's word is taste. His sentence: "By creating a factory that encodes and guardrails to my taste, I created a training factory in the end."
+
+Focal points, one per section: the thing the eye latches on to, and the bit of the concept it hands over. PROPOSED by Claude from round two, not yet confirmed by him.
+
+| Section | Bit of the concept | Focal point |
+|---|---|---|
+| 1 Way in | The model does not hold my taste | The conveyor-belt drawing of 5 December, struck out; "You don't really understand how the factory works." |
+| 2 Anatomy | Taste is encoded and guarded | Figure 1, the hero picture |
+| 3 Calibration | The check has to be able to see good | 4.3 against 4.4 (picture: two measures) |
+| 4 Genesis | In context is not in the output | One banned word, four LLM instances; who caught what: the grep, the persona reader, me |
+| 5 Duality | I learn my taste through rounds of wrong | 390 to 470 words, "under 120 words", "3-5 short lines"; close on "I created a training factory in the end." |
+
+Order of work from now on (the mini-factory): strategy, then focal points approved by him, then sentences built around each focal point from his text, then the share check, then a latch check (is each section's focal point on its first screen), judges last.

@@ -1,48 +1,82 @@
 #!/usr/bin/env python3
-"""Turn a writer's fragment (article with h1, lede p, h2, p, figure markers as comments) into the paper page.
-Usage: page_from_fragment.py drafts/variants/g3-c.fragment.html  -> drafts/variants/g3-c.html
-Markers: <!-- [FIGURE 1] --> = the graph (figures/fig1.html), <!-- [SIGNAL] --> = the signal (figures/proto-g.html)."""
+"""Turn a writer's fragment into the paper page.
+Usage: page_from_fragment.py drafts/variants/NAME.fragment.html  -> drafts/variants/NAME.html
+
+Fragment vocabulary (inside <article>):
+  <h1>title</h1>, first <p> = lede, <h2>section heading</h2>, <p>paragraph</p>,
+  <p class="latch">one standalone line the eye can catch</p>, <blockquote>a quote set apart</blockquote>,
+  <ul><li>short item</li></ul>,
+  figure markers on their own line: <!-- [FIGURE 1] --> the graph, <!-- [SIGNAL] --> the signal figure,
+  <!-- [PIC name] --> a small picture from figures/pic-<name>.html (a labelled placeholder if not drawn yet)."""
 import os, re, sys
 ROOT = "/home/user/bosser"
+FIGS = os.path.join(ROOT, "scripts/training-factory/figures")
 shell = open(os.path.join(ROOT, "drafts/variants/tf-M.html")).read()
 head = shell[:shell.index("            <h1>")].replace(" — ", " | ")
 head = head.replace("Can AI be controlled? The training factory |", "This is how a training factory works |").replace("AI can be controlled: the training factory |", "This is how a training factory works |")
+STYLE = """    <style>
+    .case-story p.latch { font-size: 1.5rem; line-height: 1.3; font-weight: 600; color: #fff; border-left: 3px solid #ff6b35; padding-left: 18px; margin: 30px 0; max-width: 680px; }
+    .case-story blockquote { font-size: 1.25rem; line-height: 1.45; font-style: italic; color: #e6e6e6; border-left: 3px solid #555; padding-left: 18px; margin: 26px 0; max-width: 680px; }
+    .case-story ul { margin: 0 0 24px 1.3em; padding: 0; max-width: 680px; list-style: disc; }
+    .case-story ul li::marker { color: #ff6b35; }
+    .case-story ul li { margin: 0 0 8px; line-height: 1.6; color: #b3b3b3; }
+    .paper-figure.small { max-width: 700px; margin: 8px auto 36px; }
+    .paper-figure.small svg { min-width: 0; }
+    .case-close { text-align: left; margin: 48px 0 0; }
+    </style>
+"""
+head = head.replace("</head>", STYLE + "</head>", 1)
 foot = shell[shell.index('    <footer class="cur-footer">'):]
-FIG = {"FIGURE 1": open(os.path.join(ROOT, "scripts/training-factory/figures/fig1.html")).read().rstrip("\n"),
-       "SIGNAL": open(os.path.join(ROOT, "scripts/training-factory/figures/proto-g.html")).read().rstrip("\n")}
+
+
+def fig(marker):
+    if marker == "FIGURE 1":
+        return open(os.path.join(FIGS, "fig1.html")).read().rstrip("\n")
+    if marker == "SIGNAL":
+        return open(os.path.join(FIGS, "proto-g.html")).read().rstrip("\n")
+    name = marker.split(" ", 1)[1].strip() if " " in marker else "s1"
+    p = os.path.join(FIGS, f"pic-{name}.html")
+    if os.path.exists(p):
+        return open(p).read().rstrip("\n")
+    return f'        <figure class="paper-figure small"><div style="border:1px dashed #666;padding:28px;color:#888;font-family:monospace">[picture: {name}]</div></figure>'
 
 
 def typo(text):
     text = text.replace("'", "’")
-    text = re.sub(r'(^|[\s(])"', r'\1“', text)
+    text = re.sub(r'(^|[\s(>])"', r'\1“', text)
     return text.replace('"', '”')
 
 
 src = open(sys.argv[1]).read()
 h1 = re.search(r"<h1>(.*?)</h1>", src).group(1)
 body = src[src.index("</h1>") + 5:src.index("</article>")]
-items = re.findall(r"<(h2|p)>(.*?)</\1>|<!-- \[(.*?)\] -->", body, re.S)
-lede = items[0][1]
-h2s = [i for i, it in enumerate(items) if it[0] == "h2"]
+items = re.findall(r'<(h2|p|blockquote|ul)( class="[a-z]+")?>(.*?)</\1>|<!-- \[(.*?)\] -->', body, re.S)
+lede = items[0][2]
 out = [f"            <h1>{typo(h1)}</h1>", f'            <p class="case-lede">{typo(lede)}</p>',
        '            <p class="case-byline">Antti Tevanlinna</p>', "        </header>"]
 opened = False
-for i, (tag, text, marker) in enumerate(items[1:], 1):
+for tag, cls, text, marker in items[1:]:
     if marker:
         if opened:
             out.append("        </section>"); opened = False
-        out.append(FIG[marker])
-    elif tag == "h2":
+        out.append(fig(marker))
+        continue
+    if tag == "h2":
         if opened:
             out.append("        </section>")
-        out.append(f'        <section class="{"cur-final" if i == h2s[-1] else "case-story"}">'); opened = True
+        out.append('        <section class="case-story">'); opened = True
         out.append(f"            <h2>{typo(text)}</h2>")
+        continue
+    if not opened:
+        out.append('        <section class="case-story">'); opened = True
+    if tag == "ul":
+        lis = re.findall(r"<li>(.*?)</li>", text, re.S)
+        out.append("            <ul>\n" + "\n".join(f"                <li>{typo(li.strip())}</li>" for li in lis) + "\n            </ul>")
     else:
-        if not opened:
-            out.append('        <section class="case-story">'); opened = True
-        out.append(f"            <p>{typo(text)}</p>")
-out.append('            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>')
-out.append("        </section>")
+        out.append(f"            <{tag}{cls}>{typo(text.strip())}</{tag}>")
+if opened:
+    out.append("        </section>")
+out.append('        <section class="case-story case-close">\n            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>\n        </section>')
 out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>The factory is one repository, <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.</p>\n        </aside>')
 path = sys.argv[1].replace(".fragment.html", ".html")
 open(path, "w").write(head + "\n".join(out) + "\n" + foot)

@@ -159,3 +159,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "right concept. Right word for me now. Not the right word for reader. Factory is the learning factory that creates quality. Hmm. not that. It has to be for everyday reader.... your take?"
 
 "By creating a factory that encodes and guardrails to my taste, I created a training factory in the end."
+
+"ok. two things in two subagent rounds. 1) fix section 1 - even add some pic? make it 30-50% shorter and punchier so we gt to the hero pic. 2) free hands for other improvements. I will check and steer again."
+
+"while those work: can you foresee the trajectory?"
+
+"making a mini-factory here would be nice. Yep. I predict the strategy is kind of there. Now the real focal points according to that. Then sentences can fall in."
