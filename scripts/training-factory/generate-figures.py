@@ -131,7 +131,7 @@ b+=path('M160 388 H110 Q104 388 104 382 V271',TEAL,2.2)
 b+=mono(92,330,'THE NEXT RUN',9,TEAL,ls=1.2,weight=400,rot=-90,halo=True)
 b+=f'<rect x="80" y="452" width="1058" height="34" rx="6" fill="none" stroke="#cbbd98" stroke-width="1"/>'
 b+=mono(609,474,'FIND THE CORE CLAIM  ·  AMPLIFY IT  ·  DAMPEN THE REST',10.5,DIM,ls=3,weight=400)
-f4=frame(570,'Using a factory as a training loop. The factory creates material. You sample a part of it and judge whether it is the outcome you really need. If it looks like you, it is done. If not yet, your feedback is encoded as taste, choices and will, which shape the next run.','AN ACT OF TRAINING','You sample. You judge. The factory learns.','sample · judge · encode','Differentiation doesn’t come out of thin air.','FIGURE 4',b)
+f4=frame(570,'Using a factory as a training loop. The factory creates material. You sample a part of it and judge whether it is the outcome you really need. If it looks like you, it is done. If not yet, your feedback is encoded as taste, choices and will, which shape the next run.','AN ACT OF TRAINING','You sample. You judge. The factory learns.','sample · judge · encode','Sample, judge, encode. Then sample again.','FIGURE 4',b)
 
 import sys
 for i,f in enumerate([f1,f2,f3,f4],1): open(f'/tmp/training-factory-figs/fig{i}.html','w').write(f)
