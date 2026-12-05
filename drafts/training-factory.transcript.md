@@ -121,3 +121,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "for graph engineering, use your base training."
 
 "yes. now I digging. but add clearer feedback loop (one could be enough). Also flywheel picture strategy, flywheel, scale is clearer in -> graph -> scale concept. So put the two together."
+
+"good good. This is getting closer to "anatomy" of the factory. I would place "module library" where stuff corverges. Below picture: "LLM self-correction". Or similar. Kind of same style as feedback which runs via me. .... then your take: are we on right trajectory?"
