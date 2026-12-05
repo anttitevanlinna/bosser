@@ -141,9 +141,9 @@ The rubric was tested before it was trusted. Six fresh judges, three on the vers
 
 What the run says about the rubric:
 
-- **The device pull is gone.** All three version 1 judges asked for the author's own failure or a position against his interest in their smallest moves, and their reports mention failure or scar 7 to 10 times each. The three version 2 reports mention neither, and every smallest move names what the reader does not get.
+- **The device pull is gone.** All three version 1 judges asked in their smallest moves for a first-person episode from the author, two of them as his own failure or as a position against his interest, and their reports mention failure or scar 7 to 10 times each. The three version 2 reports mention neither, and every smallest move names what the reader does not get.
 - **Narrative moved, 10 to 18 points up on all three texts.** A turn no longer has to be a failure to count.
-- **Point of view barely moved.** Both versions rank the texts the same way: the article where a person is on the page working, then the other article, then the spine. The low numbers there did not come from the failure anchor.
+- **Point of view moved 4 to 6 points, in both directions.** Both versions rank the texts the same way: the article where a person is on the page working, then the other article, then the spine. The low numbers there did not come from the failure anchor.
 - **Version 2 judges spread wider:** up to 9 points on one cell, against 4 on version 1. Read medians, never one judge.
 - **The two published articles sit between 46 and 74 on version 2.** The 85 to 90 bar is above a newsletter issue on every dimension.
 
