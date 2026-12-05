@@ -34,3 +34,48 @@ Also noted by two or more: the turn is reported, since "The answer is of course"
 - "If the answer to 'could a competitor claim this?' is ever yes, the memory is growing but not compounding" reads as a test from practice.
 
 Full judge reports: project files, `your-own-corner/judges/`.
+
+## 2026-12-05, round 1: the first assembly
+
+What was scored: `drafts/your-own-corner.md` at commit 12beec7, about 1,550 words, 69% Antti's own text as is. Three judges on rubric version 2, with "Steering Without Reading All Text" read in the same context as an anchor.
+
+| | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|
+| First assembly, median | 71 | 74 | 80 | 75 | 72 |
+| Anchor article, median | 74 | 68 | 67 | 65 | 67 |
+
+## 2026-12-05, set 1: five orders of the same material, plus the control
+
+Antti's rule from this point: 90% original text as is, fillers and small fixes for the rest, sentences can be sliced, transcripts and messages count. The five variants are rebuilt from his sentences under that rule and differ in order and length. The control is the first assembly. Three fresh blind judges per text, one text per judge, no anchor. Original share is measured by `scripts/papers/original_share.py`.
+
+| Variant | Original | Words | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|---|---|
+| Control (first assembly) | 69% | 1,554 | 75 | 77 | 84 | 78 | 78 |
+| Line first (whiteboard opens) | 91% | 1,504 | 76 | 68 | 84 | 70 | 75 |
+| Kick first (rubric exchange opens) | 91% | 1,508 | 76 | 68 | 82 | 70 | 74 |
+| Passage first | 91% | 1,480 | 73 | 68 | 84 | 70 | 72 |
+| Workshop first | 91% | 1,493 | 72 | 67 | 83 | 72 | 72 |
+| Short (about 700 words) | 90% | 708 | 70 | 66 | 76 | 66 | 67 |
+
+Noise between runs is about 3 points, so:
+
+- The order does not matter. The four long variants are within noise of each other on every dimension.
+- Short loses on every dimension. The paper needs its length.
+- The control wins narrative by 9 and stance by 8. Its joins, written by Claude, carried the argument. At 90% as is the pieces are his, and the steps between them are missing.
+
+### What the fifteen judges of the 90% variants agree the reader does not get
+
+1. How the stalled value-stream proposal shows that "the missing evidence is local". The story is about a decision that never came, not about missing evidence. Named by all 12 judges who read it.
+2. Why choosing and "my quality" survive the bitter lesson when the 300 rules do not. "Those too" is followed by "Teach your AI to amplify your core", and the step between them is the ageing image alone. Named by all 15, and by all 3 judges of the control.
+3. What the 200+ trained people and "Doing the work IS the strategy" have to do with the line. The close carries a second thesis, and it contradicts "strategy has always been choice". Named by 9 of the 12 who read it.
+
+Also: "The answer is of course encoding the local knowledge..." is one long sentence that most judges could not parse, and it arrives before a question. "Yours to define" and "only the customers can judge" read as a contradiction in the short version, where the guess in between was cut.
+
+### Where the material for those three steps already is
+
+- The decision that never came is a case of deciding, not of evidence: "Building got cheap, deciding didn't" (slide `the-outcome-loop`), "Every other step is a decision ... None of those got cheaper."
+- The step after "Those too": "Retire what the next model outgrows, add what it needs" (lecture `the-gate-is-a-claim`), and from The Next Hard Thing: "The LLM progression will keep solving the creation and composition. I learn that too, but I don't regard that as the main quest."
+- What is local in a company: "the interviews you ran, the tickets your customers filed, your own analytics, the calls you made and why" (slide `generic-becomes-yours`), and the 200+ pattern as a measurement of his own: "Not from an assessment. From people trying to do real things."
+- One name for what stays above the line: distinct, precise and creative, the three axes of The Next Hard Thing.
+
+Full judge reports: project files, `your-own-corner/judges/set1/` (the key from label to variant is in `key.json`).
