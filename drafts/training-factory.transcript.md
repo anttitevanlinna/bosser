@@ -45,3 +45,11 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## What the site should prove
 
 > Related to both of these threads, one thing I haven't said yet is that my site copy is quite okay. Like, it's like there's only so much that I can put on my front page. Then I have my articles, but still I am so feeling that the site should prove that there is a viewpoint and there's depth to the thinking, that whoever should work with my company and my consultancy gets to work with somebody with depth.
+
+## What he still does that the factory cannot (2026-12-05, said in the corner thread)
+
+"What I still do that factory cannot: I challenge the model. The model tries to find intersting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality. But quality again does not come out of thin air. It is "my quality""
+
+## Go to sample his material (2026-12-05)
+
+"you can tell both threads that looks like they have work to do. All my material is available for sampling."
