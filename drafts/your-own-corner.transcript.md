@@ -31,3 +31,27 @@ you can tell both threads that looks like they have work to do. All my material 
 (In reply to: "You notice the fluff automates." What did you watch automate, and what stayed?)
 
 What I still do that factory cannot: I challenge the model. The model tries to find intersting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality. But quality again does not come out of thin air. It is "my quality"
+
+---
+
+## Antti's other messages on 2026-12-05, about the rubric and the method (verbatim)
+
+is that a rubrik requirement or your thinking?
+
+hmm. that is kind of weird and not the first time I encounter this. Saying something that specific as dimension requirement is a smell to me
+
+correct. I set now effort to extra. Fix the rubrik to be more general based on material you have available. Re-score. show me the numbers for this article
+
+I'm expecting to hit something like 85-90 on all dimensions before publication.
+
+both these threads could benefit from local running. Also: have one of the threads find the 1-100 rubrik for training frame, point of view etc. I think that applies to these style articles too
+
+hint: I suppose you really need a set-based approach where you try out many variations
+
+I believe both threads are drafting by using my text. That will keep writing lively. Goal: 90% original text "90% as is". Fillers and small fixes for the 10% OK.
+
+Note: sentences can be sliced and diced too.
+
+## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
+
+Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.
