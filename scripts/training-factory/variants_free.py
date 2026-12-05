@@ -224,6 +224,9 @@ def build(name, keys, setname):
             for x in re.findall(r'        <figure class="paper-figure">.*?</figure>\n', s, re.S)}
     for x in re.findall(r'        <figure class="paper-figure">.*?</figure>\n', open(os.path.join(ROOT, 'drafts/variants/tf-E.html')).read(), re.S):
         figs.setdefault(int(re.search(r'FIGURE (\d)', x).group(1)), x)
+    _f1 = os.path.join(ROOT, 'scripts/training-factory/figures/fig1.html')
+    if os.path.exists(_f1):
+        figs[1] = open(_f1).read()
     head = s[:s.index("            <h1>")].replace(" — ", " | ")
     foot = s[s.index('    <footer class="cur-footer">'):]
     out = ['            <h1>AI can be controlled.</h1>',
