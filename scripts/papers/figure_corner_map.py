@@ -99,11 +99,20 @@ b += f'<path d="{track}" fill="none" stroke="{RED}" stroke-width="1.8" stroke-da
 for x, y, n in ((EDGE+20, 436, 12), (NEXT-50, 426, 9), (NEXT+30, 412, 17)):
     b += t(x, y, str(n), SER, 10.5, RED, style='italic')
 b += t(EDGE+70, 480, 'soundings · only the customers can really judge', size=10.5, fill=RED, anchor='middle', style='italic', halo=True)
-hull = f'M{SX-30} {SY} Q{SX} {SY+16} {SX+32} {SY-2} L{SX+24} {SY+10} Q{SX} {SY+20} {SX-24} {SY+8} Z'
-b += f'<path d="{hull}" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>'
-b += f'<path d="M{SX} {SY+2} V{SY-52}" stroke="{INK}" stroke-width="1.6"/>'
-b += f'<path d="M{SX-18} {SY-40} Q{SX-4} {SY-36} {SX+18} {SY-40} Q{SX+24} {SY-24} {SX+18} {SY-8} Q{SX-4} {SY-12} {SX-18} {SY-8} Q{SX-12} {SY-24} {SX-18} {SY-40} Z" fill="{BG}" stroke="{INK}" stroke-width="1.4"/>'
-b += f'<path d="M{SX} {SY-52} l14 4 l-14 4" fill="{RED}"/>'
+# seen from the top: a hull heading out, its wake opening behind it
+ang = math.radians(-8)
+def R(x, y):
+    return SX + x*math.cos(ang) - y*math.sin(ang), SY + x*math.sin(ang) + y*math.cos(ang)
+pts = [R(34, 0), R(16, -11), R(-22, -10), R(-28, 0), R(-22, 10), R(16, 11)]
+(bx, by), (p1x, p1y), (p2x, p2y), (sx_, sy_), (p4x, p4y), (p5x, p5y) = pts
+b += f'<path d="M{bx:.1f} {by:.1f} Q{p1x:.1f} {p1y:.1f} {p2x:.1f} {p2y:.1f} L{sx_:.1f} {sy_:.1f} L{p4x:.1f} {p4y:.1f} Q{p5x:.1f} {p5y:.1f} {bx:.1f} {by:.1f} Z" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>'
+for k in (1, 2, 3):   # wake
+    ax, ay = R(-30, 0); w1x, w1y = R(-30 - 34*k, -12*k - 4); w2x, w2y = R(-30 - 34*k, 12*k + 4)
+    b += f'<path d="M{w1x:.1f} {w1y:.1f} L{ax:.1f} {ay:.1f} L{w2x:.1f} {w2y:.1f}" fill="none" stroke="{TEAL}" stroke-width="1" opacity="{0.55 - 0.13*k:.2f}"/>'
+yx1, yy1 = R(4, -20); yx2, yy2 = R(4, 20); cx_, cy_ = R(10, 0)
+b += f'<path d="M{yx1:.1f} {yy1:.1f} Q{cx_:.1f} {cy_:.1f} {yx2:.1f} {yy2:.1f}" fill="none" stroke="{INK}" stroke-width="2.2" stroke-linecap="round"/>'   # the yard, seen from above
+mx_, my_ = R(4, 0)
+b += f'<circle cx="{mx_:.1f}" cy="{my_:.1f}" r="2.6" fill="{INK}"/>'
 b += mono(SX+10, SY+42, 'YOUR OWN CORNER', 10.5, RED, ls=2.4, halo=True)
 b += t(SX+10, SY+58, 'a heading, not a place', size=11, fill=RED, style='italic', halo=True)
 
@@ -115,16 +124,19 @@ b += mono(1158, 336, 'NEW WORLDS', 9.5, TEAL, ls=2, anchor='end', halo=True)
 b += t(1158, 352, 'loopholes', size=11, fill=TEAL, anchor='end', style='italic', halo=True)
 
 # ---- sea monsters
-MX, MY = 1012, 540
-b += f'<path d="M{MX-110} {MY+6} q12 -6 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" fill="none" stroke="{TEAL}" stroke-width="1.2" opacity="0.7"/>'
-for i, (hx, hh) in enumerate(((MX-84, 22), (MX-46, 30), (MX-6, 24))):
-    b += f'<path d="M{hx-16} {MY+6} C{hx-14} {MY-hh} {hx+14} {MY-hh} {hx+16} {MY+6}" fill="#d9cba7" stroke="{INK}" stroke-width="1.6"/>'
-    b += f'<path d="M{hx-4} {MY-hh+5} l4 -8 l4 8" fill="{RED}" stroke="{INK}" stroke-width="0.8"/>'
-b += f'<path d="M{MX+14} {MY+6} C{MX+18} {MY-26} {MX+30} {MY-44} {MX+52} {MY-42} C{MX+66} {MY-40} {MX+70} {MY-28} {MX+60} {MY-24} C{MX+50} {MY-22} {MX+44} {MY-20} {MX+36} {MY+6} Z" fill="#d9cba7" stroke="{INK}" stroke-width="1.6"/>'
-b += f'<circle cx="{MX+54}" cy="{MY-35}" r="2.4" fill="{INK}"/>'
-b += f'<path d="M{MX+64} {MY-27} l12 3 l-10 4" fill="none" stroke="{RED}" stroke-width="1.4"/>'
-b += mono(MX-30, MY+32, 'SEA MONSTERS', 9.5, INK, ls=2, halo=True)
-b += t(MX-30, MY+48, 'value, or phantasy?', size=11, fill=DIM, style='italic', halo=True)
+MX, MY = 1000, 528
+# seen from the top: a serpent's coils breaking the surface
+body = f'M{MX-96} {MY+18} C{MX-70} {MY-30} {MX-40} {MY+50} {MX-12} {MY+4} C{MX+12} {MY-34} {MX+40} {MY+40} {MX+62} {MY-6}'
+b += f'<path d="{body}" fill="none" stroke="{INK}" stroke-width="13" stroke-linecap="round"/>'
+b += f'<path d="{body}" fill="none" stroke="#d9cba7" stroke-width="9.5" stroke-linecap="round"/>'
+b += f'<path d="{body}" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>'
+b += f'<ellipse cx="{MX+70}" cy="{MY-12}" rx="12" ry="8" transform="rotate(-38 {MX+70} {MY-12})" fill="#d9cba7" stroke="{INK}" stroke-width="1.6"/>'
+b += f'<circle cx="{MX+68}" cy="{MY-17}" r="1.8" fill="{INK}"/><circle cx="{MX+75}" cy="{MY-11}" r="1.8" fill="{INK}"/>'
+b += f'<path d="M{MX+79} {MY-21} l10 -9 M{MX+79} {MY-21} l12 -3" stroke="{RED}" stroke-width="1.3" fill="none"/>'
+for rr in (22, 34):
+    b += f'<ellipse cx="{MX-12}" cy="{MY+6}" rx="{rr*3.4}" ry="{rr*1.3}" fill="none" stroke="{TEAL}" stroke-width="0.9" opacity="{0.45 if rr == 22 else 0.25}"/>'
+b += mono(MX-14, MY+62, 'SEA MONSTERS', 9.5, INK, ls=2, halo=True)
+b += t(MX-14, MY+78, 'value, or phantasy?', size=11, fill=DIM, style='italic', halo=True)
 
 # ---- frame
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {H}" role="img" aria-label="{e('An old sea chart. On the left, the known world is dense with ink: coastlines, a compass rose, rhumb lines and hundreds of soundings, labelled the map, the written record: ask for a route and you get the best charted one, the same one it gives everyone. The ink fades to a hard edge. Just past it, a dashed border marked next model: the next edition copies yesterday’s coastline. Beyond lies blank parchment, terra incognita: until the run, there is nothing to document. A small ship labelled your own corner, a heading, not a place, sails out past both borders, trailing a dotted track with soundings: only the customers can really judge. Ahead, a half-drawn coastline of new worlds, loopholes; below, sea monsters: value, or phantasy? Caption: The model holds the map. Your corner is past its edge.')}" style="display:block;width:100%;height:auto;background:{BG};">
