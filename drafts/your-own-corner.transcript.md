@@ -88,6 +88,8 @@ or should I say: default solution != really excellent solution
 
 (Said in the factory paper's thread, 2026-12-05 17:33, relayed here.) So: the generation and quality is bounded by my leanring first. Then factory encodes that and makes it into an instrument for quality.
 
+(In this thread, 2026-12-05 20:02, after seeing the round map and the flat chart.) not feeling this. let's talk other metaphors and visual concepts
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

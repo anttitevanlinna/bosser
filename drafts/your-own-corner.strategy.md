@@ -32,6 +32,10 @@ Two sketches, shown to him 17:41: `drafts/your-own-corner.disc.svg` (generator `
 
 The text does not use the metaphor yet. It goes into the text only if he asks, and then by re-pointing his own lines, never by adding sentences.
 
+Antti, 20:02, on both sea charts: "not feeling this. let's talk other metaphors and visual concepts". So the sea chart is set aside too, although the metaphor came from him. Claude's read of why (told to him, not confirmed): a borrowed adventure; it sends the corner far out into the unknown while the paper keeps it close in (local knowledge, "my quality", the customers); the model only held the map and amplified nothing.
+
+Concepts put to him in words at 20:05, nothing drawn, waiting for his reaction: (1) breaking trail in snow, seen from the top: a groomed track network where everyone skis, one skier breaks a trail into untouched snow, the grooming machine turns it into one more track, a trail nobody follows snows over, the blank paper is the snow (Claude's pick); (2) the football pitch as a tactics board, his own image from the last part ("The defence would always come and mark you"); (3) same wind, a regatta from above, the model as power; (4) shop yeast and the sourdough starter, "my quality" as something alive; (5) the lead sheet everyone plays from and one pencilled line. Question to him: is the picture's job the whole loop, or only "You have to keep moving"?
+
 ## How his strategies and yarns work (read 2026-12-05)
 
 Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One loop, four yarns", "The Storyline", "The mood arc"), `content-strategy-agentic-engineering-101.md` ("The correlation at the heart of the training", "Beliefs the training forms", "Mood arc"), and `agents-102/curriculum/evals/teaching/red-yarn/` (README, yarn-theory, ae101-spine, ae101-yarn).
