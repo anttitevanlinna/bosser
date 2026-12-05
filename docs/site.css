@@ -30,7 +30,7 @@
 .case-timeline { list-style: none; padding: 0; margin: 0; }
 .case-timeline li { padding: 28px 0 16px 28px; border-left: 2px solid #ff6b35; }
 .case-timeline .case-period { color: #ff6b35; margin-bottom: 12px; }
-.case-story a, .case-source a, .cur-footer a { color: #ff6b35; text-underline-offset: 4px; }
+.case-story a, .case-role a, .case-source a, .cur-footer a { color: #ff6b35; text-underline-offset: 4px; }
 .case-source { max-width: 700px; margin: 0 auto; border-top: 1px solid #333; padding-top: 24px; color: #b3b3b3; font-size: .9rem; line-height: 1.65; }
 .case-source p + p { margin-top: 16px; }
 @media (max-width: 768px) {
