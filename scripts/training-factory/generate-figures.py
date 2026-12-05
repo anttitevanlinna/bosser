@@ -56,34 +56,34 @@ b+=path('M950 427 H704',RUST,2.2)
 b+=mono(827,417,'WHAT WENT WRONG',9,RUST,ls=1.2,weight=400,halo=True)
 b+=path('M420 427 H152 V277',TEAL,2.2)
 b+=mono(286,417,'THE NEXT RUN STARTS BETTER',9,TEAL,ls=1.2,weight=400,halo=True)
-f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','From strategy to correct details, in a trustworthy manner.','FIGURE 1',b)
+f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','Decide first. Write from one library. Check before anything is called done.','FIGURE 1',b)
 
 # ---------- Figure 2: write then check
 b=''
 b+=box(80,168,230,96,'THE RULES',['300+ of them','what a good training looks like'],col=TEAL)
-b+=box(430,128,230,76,'A MODEL WRITES',['with the rules in view'],col=TEAL)
-b+=box(430,232,230,76,'ANOTHER MODEL READS',['with the same rules in view'],col=RUST)
-b+=path('M310 196 H370 V166 H427')+path('M310 236 H370 V270 H427',RUST)
-b+=path('M545 204 V229')
-b+=mono(592,221,'THE TEXT',9,MUTE,ls=1.2,weight=400)
+b+=box(410,120,270,76,'A MODEL WRITES',['with the rules in view'],col=TEAL)
+b+=box(410,232,270,84,'A SEPARATE CHECK READS',['a plain text search, or a second model','its only job: find what breaks a rule'],col=RUST)
+b+=path('M310 196 H360 V158 H407')+path('M310 236 H360 V274 H407',RUST)
+b+=path('M545 196 V229')
+b+=mono(592,217,'THE TEXT',9,MUTE,ls=1.2,weight=400)
 # decision
 b+=f'<path d="M790 270 L850 232 L910 270 L850 308 Z" fill="{BG}" stroke="{RUST}" stroke-width="2.4"/>'+mono(850,274,'CLEAN?',10,INK,ls=1.5)
-b+=path('M660 270 H787',RUST)
+b+=path('M680 270 H787',RUST)
 # no: back
-b+=path('M850 232 V166 H663',RUST,2.2)
-b+=mono(772,156,'FLAGGED · REMOVED OR CORRECTED',9,RUST,ls=1.2,weight=400,halo=True)
+b+=path('M850 232 V158 H683',RUST,2.2)
+b+=mono(782,148,'FLAGGED · REMOVED OR CORRECTED',9,RUST,ls=1.2,weight=400,halo=True)
 # yes: stamp
 b+=path('M910 270 H985',TEAL)
 b+=mono(947,261,'YES',9,TEAL,ls=1.5,weight=400)
 b+=f'<rect x="988" y="232" width="150" height="76" rx="8" fill="{BG}" stroke="{TEAL}" stroke-width="2.4" stroke-dasharray="7 4"/>'+mono(1063,266,'STAMPED',11.5)+t(1063,285,'passed, on this text',size=10.5,fill=MUTE)
 # stale
-b+=path('M1063 308 V392 H548 V311',MUTE,1.8,dash='5 4')
-b+=mono(806,383,'THE TEXT MOVES · THE STAMP GOES STALE · THE CHECK IS OWED AGAIN',9,MUTE,ls=1.2,weight=400,halo=True)
+b+=path('M1063 308 V392 H548 V319',MUTE,1.8,dash='5 4')
+b+=mono(806,383,'THE TEXT CHANGES · THE STAMP GOES STALE · THE CHECK RUNS AGAIN',9,MUTE,ls=1.2,weight=400,halo=True)
 # example strip
 b+=f'<rect x="80" y="424" width="1058" height="56" rx="6" fill="none" stroke="#cbbd98" stroke-width="1"/>'
 b+=mono(104,448,'TWO OF THE RULES',9,RED,ls=2.5,weight=400,anchor='start')
 b+=t(104,468,'The material never refers to a classroom.',SER,15,INK,'start',style='italic')+t(470,468,'There is no pep talk for students.',SER,15,INK,'start',style='italic')
-f2=frame(560,'How rules and checks work together. More than 300 rules feed two models. One writes with the rules in view. Another reads the text with the same rules. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check is owed again.','WRITE, THEN CHECK','The rule is checked after the writing','one model writes · another one reads','A rule in context is not a rule in the output.','FIGURE 2',b)
+f2=frame(560,'How rules and checks work together. More than 300 rules feed two models. One model writes with the rules in view. A separate check, a plain text search or a second model whose only job is to find what breaks a rule, reads the text. If the text is not clean it is flagged and removed or corrected. If clean it is stamped. When the text moves the stamp goes stale and the check runs again.','WRITE, THEN CHECK','The rule is checked after the writing','one model writes · a separate check reads','A rule in context is not a rule in the output.','FIGURE 2',b)
 
 # ---------- Figure 3: levels + damage test
 b=''
