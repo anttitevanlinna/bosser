@@ -53,3 +53,19 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## Go to sample his material (2026-12-05)
 
 "you can tell both threads that looks like they have work to do. All my material is available for sampling."
+
+## Rules for the text (2026-12-05)
+
+"hint: I suppose you really need a set-based approach where you try out many variations"
+
+"I believe both threads are drafting by using my text. That will keep writing lively. Goal: 90% original text "90% as is". Fillers and small fixes for the 10% OK."
+
+"Note: sentences can be sliced and diced too."
+
+"transcript material and messages OK too"
+
+"goal was around 85. Do you think this is as far as you can take it? or the dimensions impossible?"
+
+## Answers to three questions (2026-12-05): outside witness, what he does when checks notice, what he trusted on the 4.3
+
+"1. trainings from factory trained to 200 at my customers. Also: factory is being replicated at one of my other customers. 2. doubting that evals don't work? this here is an example of the hard to work find to find something really good. Passable won't do. 3 ??? I don't know what you are talking about. ..... Let's talk process for a bit."
