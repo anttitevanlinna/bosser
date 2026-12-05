@@ -60,6 +60,8 @@ Where it breaks: the factory forces only what has been expressed. Common sense a
 
 Dated, first-hand, his words: 24 April 2026 session; the damaged module ("the model figured that out ... I flagged that results and what looks on the surface don't match"); the 2 December card; this paper's own making (5 December: rule in notes, a quarter his text, steering); trained to 200 at his customers; the factory being replicated at another customer. No customer or employer named.
 
+Live case, 5 December 2026 (candidate for part 2 or 5): Claude drew the factory as a conveyor from the paper's own sentences, without loading how the factory runs. His words: "this is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window ... this is at the heart of what I'm doing for the LLM with the factory."
+
 ## Rules for the text
 
 - 90% his own text as is; sentences may be sliced and recombined; fillers and small fixes for the rest. Checked by `scripts/training-factory/check_paper.py` before any judge reads.
@@ -67,6 +69,8 @@ Dated, first-hand, his words: 24 April 2026 session; the damaged module ("the mo
 - About 6 pages, 15 to 20 minutes, about 2 pages of figures.
 
 ## Open, only Antti can settle
+
+- The anatomy (part 2) and Figure 1: he says the conveyor drawing is wrong. Do not redraw until he has corrected Claude's guess.
 
 - Is the red yarn sentence his?
 - Stations 3 and 4 (strategy, titles) have almost no text of his yet. The lecture needs him to tell them.

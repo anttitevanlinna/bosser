@@ -103,3 +103,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "I will give you the possible spine. 1. intro ai can't be controlled 2. anatony of the factory (as drawn as factory) 3. calibration 4. the genesis story. 5. the human-LLM duality"
 
 "The point of view and dimensions really like really being on point. Really tight writing. One really has to make each sentence count."
+
+## The factory picture (2026-12-05)
+
+"that factory picture tells me that you don't really understand how the factory works. There just very many things I would not draw like that. Try take a guess?"
+
+"this is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window. sorry for interruption but this is at the heart of what I'm doing for the LLM with the factory."
