@@ -1,6 +1,6 @@
 # Strategy: the training factory paper
 
-This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every judge brief loads it first. Built the way his red yarn is built (agents-102 `curriculum/evals/teaching/red-yarn/`): one viewpoint, one drawing, and each section saying what the viewpoint means there. Status 5 December 2026, 17:25: the viewpoint sentence, the five section names and the writing standard are Antti's words. The "here it means" lines, the table and the beliefs are Claude's draft for him to correct.
+This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every judge brief loads it first. Built the way his red yarn is built (agents-102 `curriculum/evals/teaching/red-yarn/`): one viewpoint, one drawing, and each section saying what the viewpoint means there. Status 5 December 2026, 17:25: the viewpoint sentence, the five section names and the writing standard are Antti's words. He answered the spine below at 17:23: "yes. each section builds on the core spine". So every section is the next step of the one viewpoint and the red yarn; a section that could stand in another paper is off the spine. Still open: what "insight" means in his sentence.
 
 ## The viewpoint (one sentence, held in every section)
 
