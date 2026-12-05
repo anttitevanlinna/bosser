@@ -125,3 +125,8 @@ html { scroll-padding-top: 100px; }
 @media print {
     .site-nav, .training-links { display: none; }
 }
+
+.paper-figure { margin: 0 0 56px; overflow-x: auto; }
+.paper-figure svg { min-width: 760px; }
+.case-story + .paper-figure { margin-top: -24px; }
+.paper-figure + .case-story > :first-child { margin-top: 0; }
