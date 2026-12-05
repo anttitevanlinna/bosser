@@ -56,7 +56,7 @@ b+=path('M950 427 H704',RUST,2.2)
 b+=mono(827,417,'WHAT WENT WRONG',9,RUST,ls=1.2,weight=400,halo=True)
 b+=path('M420 427 H152 V277',TEAL,2.2)
 b+=mono(286,417,'THE NEXT RUN STARTS BETTER',9,TEAL,ls=1.2,weight=400,halo=True)
-f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','Strategy at one end. A tested training at the other.','FIGURE 1',b)
+f1=frame(560,'The factory line. Five steps from left to right: strategy, titles, library, judges, student run. The first three decide and write, the last two check. Below, the room with real learners feeds what went wrong back into rules and taste, which feed the next run.','THE FACTORY LINE','From strategy to correct details','five steps · one direction · one way back','From strategy to correct details, in a trustworthy manner.','FIGURE 1',b)
 
 # ---------- Figure 2: write then check
 b=''
