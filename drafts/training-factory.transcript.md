@@ -157,3 +157,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (On Claude's guess that the concept is the factory as "an instrument for quality":)
 
 "right concept. Right word for me now. Not the right word for reader. Factory is the learning factory that creates quality. Hmm. not that. It has to be for everyday reader.... your take?"
+
+"By creating a factory that encodes and guardrails to my taste, I created a training factory in the end."
