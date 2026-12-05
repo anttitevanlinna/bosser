@@ -204,6 +204,7 @@ P["f_triage"] = join(cut("auto", "I still haven't seen anybody", "simple email t
 P["f_job"] = join(P["good"], P["job"])
 P["f_you"] = cut("m6", "The loop caught what the subagents missed.", "You will catch what I missed.")
 
+NOTE_FULL = False
 LEDE = "In 2025 I wrote that you certainly can’t trust the genie. In April 2026 I started on the lion tamer."
 V = {}
 V["free"] = [
@@ -251,10 +252,12 @@ def build(name, keys, setname):
         else:
             open_()
             text = P[k].replace("'", "’").replace(' "', ' “').replace('" ', '” ').replace('."', '.”').replace('"', '”')
+            if text.startswith('”'):
+                text = '“' + text[1:]
             out.append(f'            <p>{text}</p>')
     out.append('            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>')
     close()
-    out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>' + P["note"] + '</p>\n        </aside>')
+    out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>' + (P["z_note"] if NOTE_FULL else P["note"]) + '</p>\n        </aside>')
     path = os.path.join(ROOT, "drafts/variants", f"{setname}-{name}.html")
     open(path, "w").write(head + "\n".join(out) + "\n" + foot)
     return path
@@ -325,9 +328,36 @@ V["9e"] = [
 
 P["w_his"] = cut("talk", "trainings from factory trained to 200 at my customers.", "one of my other customers.").replace("trainings from factory", "Trainings from the factory").replace("Also: factory", "Also: the factory")
 
+
+# --- converged version (2026-12-05): Claude's pick after sets 7-9, for Antti's own read
+P["z_flag"] = join(F("As I remember it,"), cut("talk", "I flagged that results and what looks on the surface don't match.", "don't match.").replace("flagged that results", "flagged that the results"))
+P["z_model"] = join(cut("talk", "the model figured that out.", "the model figured that out.").replace("the model", "The model"),
+                    F("Simulated students rated each module from 1 to 7. Module 7 was damaged on purpose. The original scored 4.3. The damaged copy scored 4.4."))
+P["z_cal"] = cut("talk", "It is a great example of how the measurement system itself", "really calibrate right").replace("has gone though", "has gone through") + "."
+P["z_closer"] = join(cut("m6", "The closing lecture ended", "You know how to encode.\""),
+                     cut("m6", "Exactly the framing I said", "we would cut.").replace(", a few paragraphs above,", ""),
+                     cut("m6", "Four LLM instances wrote and verified", "they had also read."))
+P["z_force"] = join(F("Afterwards I compared two sessions side by side."), cut("m6", "That comparison found rules", "until the check runs."))
+P["z_2025"] = F("In 2025 I called it “having a system of being eventually in control”.")
+P["z_note"] = join(P["w_his"], P["note"])
+P["z_intro"] = join(P["f_intro"], P["x_date"])
+P["z_flagmodel"] = cut("talk", "the model figured that out.", "on the surface don't match.").replace("the model figured", "The model figured").replace("remeber", "remember")
+P["z_num"] = F("Simulated students rated each module from 1 to 7. Module 7 was damaged on purpose. The original scored 4.3. The damaged copy scored 4.4.")
+P["z_note"] = join(cut("talk", "trainings from factory trained to 200 at my customers.", "one of my other customers.").replace("trainings from", "Trainings from"), P["note"])
+V["final1"] = [
+    "#You certainly can’t trust the genie", "walls", "jan", "g1", "g2", "g3", "resp",
+    "#A rule in context is not a rule in the output", "z_intro", "x_word", "z_closer", "sims", "loaded", "z_force",
+    "#The eyes of the lion tamer", "rules", "@2", "eyes", "thousand",
+    "#I don’t read full documents", "f_read", "testers", "x_judge", "trick", "changes", "@4",
+    "#Results and what looks on the surface don’t match", "z_flagmodel", "z_num", "m_now", "z_cal", "@3",
+    "#Default solution is not really excellent solution", "c_num", "c_his", "c_card", "core", "steering", "second", "comment",
+    "!Then we need somebody to do something about the situation", "good", "z_2025", "still",
+]
+
 if __name__ == "__main__":
     import sys as _s
     for n in (_s.argv[1:] or ["free"]):
-        if n.startswith("9"):
+        if n.startswith("9") or n.startswith("final"):
             LEDE = P["aim"]
+            NOTE_FULL = n.startswith("final")
         print(build(n, V[n], "s6" if n == "free" else ("s8" if n == "free2" else "s9")))

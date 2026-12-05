@@ -32,7 +32,7 @@ def page_text(path):
 
 
 def words(t):
-    t = t.lower().replace("’", "'").replace("‘", "'")
+    t = t.lower().replace("’", "'").replace("‘", "'").replace("!=", " is not ")
     return re.findall(r"[a-z0-9]+(?:'[a-z]+)?", t)
 
 
