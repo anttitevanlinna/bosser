@@ -6,20 +6,25 @@ This file is to the paper what a training's strategy doc is to a training: it re
 
 A training factory is not a conveyor belt. It is a factory to create quality, insight and amplification. From that follows scale only.
 
-Held against: the common picture of AI as a faster belt. More text, sooner.
+Held against: the common picture of AI as a faster belt. More text, sooner. The part a reader can disagree with: you do not build it for scale, you build it for quality.
 
 ## The one drawing
 
 Figure 1. Strategy goes in. A graph of small loops works from one shared core, rules and taste. Two loops feed back: LLM self-correction, and the one through me. Everything converges in the module library. Out comes quality, insight and amplification. Only then scale.
 The same drawing returns in every section with one part lit. Its geometry never changes.
 
-## The spine: his five sections, what the viewpoint means in each, what is lit
+## The red yarn
 
-1. **AI can't be controlled.** Here it means: the belt. One model, one pass, walls of text. Nobody can read it all. Lit: one node alone. Short, a way in, not the thesis.
-2. **The anatomy of the factory.** Here it means: the other picture. The whole graph, said once, plainly. Lit: all of it, scale still dashed.
-3. **Calibration.** Here it means: quality is calibrated, not declared. The measures themselves took many updates. Lit: the judges, me, the arrow back into rules and taste.
-4. **The genesis story.** Here it means: the day it ran like a belt. 24 April: the rule was in the window, three writers in parallel, a done summary, and the quality was not there. What forced it became the edges. Lit: the self-correction loop.
-5. **The human-LLM duality.** Here it means: insight and amplification come from the pair. The model finds the issues. Its default is not the excellent. I keep kicking, and it is my quality that gets amplified. Then, last, scale: 200 trained, a second factory. Lit: me and the core, then scale drawn solid.
+The LLM holds only what is in its context window. Every part of the factory answers that: put the right things in, then check what comes out, because being in context does not force the output.
+His words: "the LLM (you) don't hold what you need in your immediate context window ... this is at the heart of what I'm doing for the LLM with the factory." And from 24 April: the rule was loaded into context and the model broke it anyway. "A rule in memory that does not force is worse than no rule."
+
+## The spine: his five sections, one claim each, what is lit in the drawing
+
+1. **AI can't be controlled.** The way in. One model, one pass, walls of text. More is not the goal. Lit: one node alone. Short, not the thesis.
+2. **The anatomy of the factory.** Where quality is made: what goes into the context, and what checks what comes out. The parts are named here; why each exists comes in 4. Lit: all of it, scale still dashed.
+3. **Calibration.** Where insight is made: a measure that does not drop when the idea is removed sees nothing. 4.4 against 4.3, then 75% against 4%. Lit: the judges, me, the arrow back into rules and taste. (Open with him: whether "insight" means this, or the insight in the content.)
+4. **The genesis story.** Why the anatomy looks like this: 24 April, the day it ran like a belt. A rule in context is not a rule in the output. Each failure built an edge: the text search caught the banned word, the simulation caught the closer, I caught the done summary. Lit: the self-correction loop.
+5. **The human-LLM duality.** Where amplification is made: the model finds the issue, its default is not the excellent, my call is written back every session. It is my quality that gets amplified. Close: from that came scale, 200 trained, a second factory, and its mechanism, the module library. Lit: me and the core, then scale drawn solid.
 
 ## What changes hands (the thread is one job, met five times)
 
