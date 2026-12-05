@@ -5,6 +5,12 @@ This file is to the paper what a training's strategy doc is to a training: it re
 
 Why this file exists (Antti, 2026-12-05): "I think we actually need a 'strategy' for LLM and me for this. ... this is not prose that I'm after. I'm actually more inclined toward almost like lecture. 'This is how a training factory works'. Now you are so much into combining few articles that there is no 'spine'. Not what I call a red yarn. The backbone. Each training has a strategy that reminds the LLM of the real storyline."
 
+## The real spine (Antti, 5 December 2026, 16:07)
+
+"this is the real spine of the article. Now you have something to carry though the 5 sections I named. (the architecture of the training factory. And that factory is not like a conveyer belt. It is a factory to create quality, insight and amplification. From that follows scale only)"
+
+So: the architecture of the factory is what is carried through all five sections. Not a conveyor belt. It creates quality, insight and amplification. Scale only follows. This replaces Claude's earlier red yarn proposal below wherever the two differ. The conveyor drawing is withdrawn; three prototypes for Figure 1 are in `scripts/training-factory/figure_protos.py` (A the context window, B three halls on one floor, C the loop around rules and taste), waiting for his comments.
+
 ## Form
 
 A lecture, not an essay. "This is how a training factory works." Laid out at the level he lays mechanics out for students. The reader walks the factory line once, station by station. The four figures are the lecture's boards.

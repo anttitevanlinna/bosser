@@ -109,3 +109,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "that factory picture tells me that you don't really understand how the factory works. There just very many things I would not draw like that. Try take a guess?"
 
 "this is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window. sorry for interruption but this is at the heart of what I'm doing for the LLM with the factory."
+
+"yes. make 3 new protos for the drawing. I'll comment if you find something. Also: this is the real spine of the article. Now you have something to carry though the 5 sections I named. (the architecture of the training factory. And that factory is not like a conveyer belt. It is a factory to create quality, insight and amplification. From that follows scale only)"
