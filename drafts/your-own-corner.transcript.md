@@ -66,6 +66,8 @@ or should I say: default solution != really excellent solution
 
 (Said in the factory paper's thread, 2026-12-05 15:43, relayed here as applying to both papers.) make it into artifact. much better for commenting
 
+(In this thread, 2026-12-05 16:03, after reading version D in the doc.) Feedback. Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn. Then tell me that level of this in 5 bulletpoints.
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

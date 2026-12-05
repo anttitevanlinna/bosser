@@ -1,0 +1,61 @@
+# Strategy: the "your own corner" paper
+
+Status: PROPOSAL by Claude, 2026-12-05, sent to Antti as five bullets. Nothing here is his until he corrects it. The question "what remains" and every quoted line are his words.
+
+This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every check loads it first. Order of work follows `agents-102/curriculum/story-craft.md`: strategy first, then the headings alone until they tell the story read cold, then the bodies, then judges.
+
+Why this file exists (Antti, 2026-12-05, after reading version D): "Feedback. Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn. Then tell me that level of this in 5 bulletpoints."
+
+## How his strategies and yarns work (read 2026-12-05)
+
+Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One loop, four yarns", "The Storyline", "The mood arc"), `content-strategy-agentic-engineering-101.md` ("The correlation at the heart of the training", "Beliefs the training forms", "Mood arc"), and `agents-102/curriculum/evals/teaching/red-yarn/` (README, yarn-theory, ae101-spine, ae101-yarn).
+
+- A spine can hold a course up without anyone seeing it. "A red thread is visible on the surface... a thread has to be picked up again in every module, in the same words."
+- The thread is one job, and every part hands one more piece of it over. Agents 101 writes it as a table: what the agents take over, what is left with the student. The test: can the reader see which part changed hands in this part, and is it the same job as last time?
+- "A yarn is not a word that recurs and it is not a cell per module." It is one loop met again with a different part of it under construction. The same contrast returns each time, one level further out.
+- "It is not to add sentences. IT IS TO ALIGN on common theme." "say it in different ways without adding more content". Headings, closing lines and captions get re-pointed. No recap, no theme label.
+- A strategy also holds the correlation at the heart, the beliefs the reader leaves with, the storyline in acts, the mood per act, and the undertone.
+
+## The red yarn (one question, his words)
+
+"What remains?" From his first brief: "what remains company specific when models start to know all the fields better than humans can... what remains for a company to compete on and what remains for the company to add value for, and what is the contribution when the bitter lesson is at work."
+
+Asked again in every part, in the same words. Each part hands one more thing to the model. The corner is what is left.
+
+## The spine (proposal, five parts)
+
+| | Part | What the model takes | What remains |
+|---|---|---|---|
+| 1 | The model has read the field | What I know: the consultant holding information, my peak as a programmer | What is specific to my company |
+| 2 | Go learn our company | The local knowledge, once I write it down | The writing down: my more than 300 rules |
+| 3 | The bitter lesson spoils the party | What I encoded goes to the next model; agents make the map and the analysis cheap | Choosing. "The decision never came." |
+| 4 | "My quality" | The passable version of everything. "Default solution != really excellent solution." | My taste, my choices, my will; kicking for excellent; customers as the only judge of whether I am right |
+| 5 | The corner moves | Open: "does the bitter lesson work all the way. Should I know?" | "strategy has always been choice and knowing your core"; "you have to keep moving"; "You notice the fluff automates." |
+
+## The correlation at the heart (proposal)
+
+The field's average times your core is your corner. The model alone is what every competitor has. The core alone does not compound. His sentence: "The answer is of course encoding the local knowledge and making that available very efficiently for the model to compound on that and to amplify on that with evidence that it actually works on the market."
+
+## Mood per part (proposal)
+
+Unease ("I'm a consultant so I'm dead as business"), relief (there is a first answer), deeper unease ("Those too"), steadiness (my quality, and the customers), an open question held calmly ("Yet, we find a way to carry on").
+
+## Where version D stands against this
+
+- Fluent, and scored 80 / 77 / 86 / 81 / 82 blind. It has no yarn yet.
+- Ten sections for five parts.
+- "What remains" is asked once, in the opening. "Corner" is in the title and then not again until the second-last section.
+- The one thing that returns is "could a competitor claim it", three times: on a drafted line, on the method, on the corner.
+- Three answers run side by side (the local evidence, choice and core, "my quality") where the yarn would make them successive answers to one question.
+
+## Rules for the text
+
+- 90% his own text as is; sentences may be sliced and recombined; fillers and small fixes for the rest. Measured by `scripts/papers/original_share.py`, and Claude's own sentences listed by hand.
+- Align, do not add. A change to carry the yarn re-points a heading or a closing line that is already there.
+- No story from the repo in his first person without his check. No customer or employer named.
+- Less is more. No pep talk. No consultancy talk. No em-dashes.
+
+## Open, only Antti can settle
+
+- Are the five parts his spine, and is "what remains" the yarn?
+- Is "corner" or "what remains" the handle that the headings carry?
