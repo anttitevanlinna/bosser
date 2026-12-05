@@ -13,6 +13,13 @@ Held against: the common picture of AI as a faster belt. More text, sooner. The 
 Figure 1. Strategy goes in. A graph of small loops works from one shared core, rules and taste. Two loops feed back: LLM self-correction, and the one through me. Everything converges in the module library. Out comes quality, insight and amplification. Only then scale.
 The same drawing returns in every section with one part lit. Its geometry never changes.
 
+## The heart (his words, 17:32 and 17:33)
+
+"it takes rounds of wrong for me to know what I really want. I pretty much never spell out the right concept and right quality at start of true creation session"
+"So: the generation and quality is bounded by my learning first. Then factory encodes that and makes it into an instrument for quality."
+
+So: my learning sets the ceiling. The factory encodes what I learned and turns it into an instrument for quality. A conveyor belt needs the specification on day one; this factory gets it from rounds of wrong. This is the one doubt aimed at the author, and it is why the loop through me exists. Use each sentence once: the first in section 5, the second where the anatomy is named or as the turn into section 3.
+
 ## The red yarn
 
 The LLM holds only what is in its context window. Every part of the factory answers that: put the right things in, then check what comes out, because being in context does not force the output.
