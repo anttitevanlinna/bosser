@@ -137,3 +137,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (On the spine: viewpoint, red yarn, one claim per section:)
 
 "yes. each section builds on the core spine"
+
+## On how he creates (2026-12-05, 17:32)
+
+"having had this session. It is clear to me, it takes rounds of wrong for me to know what I really want. I pretty much never spell out the right concept and right quality at start of true creation session"
