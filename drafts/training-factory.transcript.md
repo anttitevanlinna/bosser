@@ -69,3 +69,11 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## Answers to three questions (2026-12-05): outside witness, what he does when checks notice, what he trusted on the 4.3
 
 "1. trainings from factory trained to 200 at my customers. Also: factory is being replicated at one of my other customers. 2. doubting that evals don't work? this here is an example of the hard to work find to find something really good. Passable won't do. 3 ??? I don't know what you are talking about. ..... Let's talk process for a bit."
+
+## Process talk (2026-12-05)
+
+"3. also I had way too little context to really comment. But back to question: is 85 with 90% my text impossible?"
+
+"I'll note here: this is classic example of how LLM really needs steering. Can you see how your default is fighting against you?"
+
+"yes. I know also I'm giving you a hard task. Even your attention is divided. You are just on the verge of not being able to execute all requirements at the time."
