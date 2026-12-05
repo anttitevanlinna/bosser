@@ -22,6 +22,20 @@ Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One 
 
 Asked again in every part, in the same words. Each part hands one more thing to the model. The corner is what is left.
 
+## Three yarns, one loop (proposal, answered to Antti 2026-12-05 16:53)
+
+He asked: "if there are 2-3 core red yarns: what would they be for you for this article?" The title holds two and his core claim holds the third.
+
+| Yarn | His words it hangs on | Its place in the loop | How it moves, part by part |
+|---|---|---|---|
+| The model keeps learning | "when the AI starts to learn everything"; the bitter lesson; "the average" | The pressure. What every competitor also has. | Takes the field, then the local knowledge once written down, then the map and the analysis, then the passable version of anything. |
+| What is mine | "your own corner"; "what remains"; "my quality"; "could a competitor claim it?" | The setpoint: what I choose and encode. | Company specifics, my rules, my choices, "my quality". |
+| Who says it is good | "with evidence that it actually works on the market"; "plausible" against "true"; "it's a guess" | The check. | The model thinks it did a marvellous piece of art, I think so too, the leadership never decided, only the customers can really judge. |
+
+The loop: I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again. "You have to keep moving."
+
+In version D: the first runs through the first half and returns at the end. The second is named only in the title and near the end. The third is present but never pointed at itself: "plausible" sits in the value-stream story ("a plausible proposal") and again in the customers part ("it creates plausible solutions"), and nothing connects the two.
+
 ## The spine (proposal, five parts)
 
 | | Part | What the model takes | What remains |

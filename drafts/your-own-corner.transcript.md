@@ -68,6 +68,8 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-05 16:03, after reading version D in the doc.) Feedback. Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn. Then tell me that level of this in 5 bulletpoints.
 
+(In this thread, 2026-12-05 16:53, after the five bullets.) if there are 2-3 core red yarns: what would they be for you for this article?
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.
