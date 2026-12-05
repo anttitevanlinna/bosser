@@ -1,6 +1,6 @@
 # Strategy: the training factory paper
 
-Status: PROPOSAL by Claude, 2026-12-05, for Antti to correct. Nothing here is decided until he says so.
+Status: the spine and the writing standard are Antti's (2026-12-05). The red yarn sentence, hidden points, stance and frame below are still Claude's PROPOSAL for him to correct.
 This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every check loads it first. Order of work follows `agents-102/curriculum/story-craft.md`: strategy first, then the titles alone until they tell the story read cold, then the bodies, then judges.
 
 Why this file exists (Antti, 2026-12-05): "I think we actually need a 'strategy' for LLM and me for this. ... this is not prose that I'm after. I'm actually more inclined toward almost like lecture. 'This is how a training factory works'. Now you are so much into combining few articles that there is no 'spine'. Not what I call a red yarn. The backbone. Each training has a strategy that reminds the LLM of the real storyline."
@@ -17,20 +17,23 @@ Carried through the lecture as his own question, asked again at every station: "
 
 His words it is built from: "how to create a true agent system that can go from strategy to correct details in a trustworthy manner"; "default solution != really excellent solution"; "the core activity is encoding your own taste and your own choices and your own will"; "Passable won't do"; "What I still do that factory cannot: I challenge the model."
 
-## The spine: titles only, read cold
+## The spine (Antti, 2026-12-05, his own)
 
-1. AI can be controlled.
-2. This is how a training factory works.
-3. It starts with a strategy that reminds the model of the real storyline.
-4. Then the titles alone have to tell the story.
-5. Then the writing: a rule in context is not a rule in the output.
-6. So every rule gets a check, and "done" waits for it.
-7. Then the checks get checked: results and what looks on the surface have to match.
-8. Default solution is not the really excellent solution.
-9. Using a factory is an act of training.
-10. What I still do that the factory cannot.
+"I will give you the possible spine. 1. intro ai can't be controlled 2. anatony of the factory (as drawn as factory) 3. calibration 4. the genesis story. 5. the human-LLM duality"
 
-Each title is one station of the line (Figure 1 is the map and comes at title 2). Each station gets the same three moves: what the model does by default there, what forces the better result, one dated case.
+1. Intro: AI can't be controlled. (His January 2025 line and the genie; then the April aim against it.)
+2. The anatomy of the factory, drawn as a factory. (From strategy to a tested training; where the control lives; the layers.)
+3. Calibration. (Encoding taste; using a factory is an act of training; the measurement system calibrated over many updates.)
+4. The genesis story. (24 April 2026, the session where a loaded rule did not hold.)
+5. The human-LLM duality. (Genie and lion tamer; the model finds issues and misses the common sense; what he still does.)
+
+## Writing standard (Antti, 2026-12-05)
+
+"The point of view and dimensions really like really being on point. Really tight writing. One really has to make each sentence count."
+
+- Every sentence: what does the reader lose without it? If nothing, cut it.
+- He is on the page where the argument turns: a date, a number, or his own quoted words.
+- One job per part. No restatement unless the meaning has changed.
 
 ## Hidden big points (never stated as a list in the paper)
 
