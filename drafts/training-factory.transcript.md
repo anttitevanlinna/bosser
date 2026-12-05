@@ -127,3 +127,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "ok. Start working with Opus subagents. I think you know the spine now. Let subagents work, you orchestrate and get it as far as you can with 3 gen + 3 judge rounds."
 
 "also: the old storyline was not going to rise to the heitght. have no mercy"
+
+(Asked how "AI can be controlled" and "a factory to create quality, insight and amplification" connect, since judges read them as two competing claims:)
+
+"the "ai can't be controlled" is clearly not a key point to me."

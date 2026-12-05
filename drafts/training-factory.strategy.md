@@ -20,6 +20,8 @@ How the architecture is carried through his five sections (Claude's proposal, hi
 4. The genesis story: 24 April, a rule in a node with no edge that forces it.
 5. The human-LLM duality: his node on the loop. Default is not excellent; the signal figure.
 
+Thesis settled (Antti, 5 December 2026, 17:16): "the 'ai can't be controlled' is clearly not a key point to me." Control is the way in, not the thesis. The thesis is the real spine above: the architecture; not a conveyor belt; quality, insight and amplification; scale only follows. Working title from his words: "This is how a training factory works." "AI can be controlled." is no longer the title to defend.
+
 ## Form
 
 A lecture, not an essay. "This is how a training factory works." Laid out at the level he lays mechanics out for students. The reader walks the factory line once, station by station. The four figures are the lecture's boards.
