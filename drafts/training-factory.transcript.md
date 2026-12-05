@@ -131,3 +131,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (Asked how "AI can be controlled" and "a factory to create quality, insight and amplification" connect, since judges read them as two competing claims:)
 
 "the "ai can't be controlled" is clearly not a key point to me."
+
+"Remember how a training strategy works. You need to develop a crisp spine. Then generation has a chance. I know these loops don't really structurally improve. Spine, spine spine. Clarity and really taking a viewpoint and holdiing htat ."
