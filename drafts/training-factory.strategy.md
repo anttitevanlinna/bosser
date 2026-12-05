@@ -13,6 +13,8 @@ A lecture, not an essay. "This is how a training factory works." Laid out at the
 
 A training goes from strategy to correct details, and at every station the model's default is passable, not excellent; the factory is how my choices get encoded and forced at each station, and what is left over is my job.
 
+Carried through the lecture as his own question, asked again at every station: "So where does the control live?" The answer is the same each time, one layer deeper: in what he encoded, and in a check that forces it.
+
 His words it is built from: "how to create a true agent system that can go from strategy to correct details in a trustworthy manner"; "default solution != really excellent solution"; "the core activity is encoding your own taste and your own choices and your own will"; "Passable won't do"; "What I still do that factory cannot: I challenge the model."
 
 ## The spine: titles only, read cold
