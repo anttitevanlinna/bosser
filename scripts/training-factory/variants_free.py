@@ -404,6 +404,19 @@ V["spine2"] = [
     "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "@7", "still",
 ]
 
+# --- the real spine, in his words (2026-12-05 16:07) and the context-window line (15:58)
+P["s_notbelt"] = cut("talk", "that factory is not like a conveyer belt.", "From that follows scale only").replace("that factory", "That factory").replace("conveyer", "conveyor") + "."
+P["s_window"] = join(F("The LLM doesn’t"), cut("talk", "hold what you need in your immediate context window.", "immediate context window.").replace("in your immediate", "in its immediate"),
+                     cut("talk", "this is at the heart of what I'm doing for the LLM with the factory.", "with the factory.").replace("this is", "This is"))
+
+V["spine3"] = [
+    "#AI can’t be controlled", "walls", "jan", "s_cant", "s_aim", "s_scale",
+    "#The anatomy of the factory", "s_line", "s_notbelt", "s_made", "@1", "s_window", "s_where", "@2", "layers",
+    "#Calibration", "core", "s_training", "@4", "s_measure", "m_now", "s_cal", "@3", "changes",
+    "#The genesis story", "z_intro", "x_word", "z_closer", "sims", "s_force",
+    "!The human-LLM duality", "s_dual", "eyes", "s_card", "s_common", "@7", "still",
+]
+
 if __name__ == "__main__":
     import sys as _s
     for n in (_s.argv[1:] or ["free"]):

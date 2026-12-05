@@ -11,6 +11,15 @@ Why this file exists (Antti, 2026-12-05): "I think we actually need a 'strategy'
 
 So: the architecture of the factory is what is carried through all five sections. Not a conveyor belt. It creates quality, insight and amplification. Scale only follows. This replaces Claude's earlier red yarn proposal below wherever the two differ. The conveyor drawing is withdrawn; three prototypes for Figure 1 are in `scripts/training-factory/figure_protos.py` (A the context window, B three halls on one floor, C the loop around rules and taste), waiting for his comments.
 
+Confirmed by him the same afternoon (16:32 to 16:38): the architecture is a graph, not a loop ("Maybe 'graph engineering' instead of loop engineering"; to Claude's reading, a graph of loops with the control on the edges and scale from the shared nodes: "yes. now I digging"). Figure 1 is now: strategy in, a graph of loops with one shared node (rules and taste) and one feedback loop through him, quality, insight and amplification out, only then scale ("add clearer feedback loop (one could be enough) ... put the two together"). The signal figure (thin strategy signal, sieve, lens, amplifier) is for the later sections ("G is also great for later sections").
+
+How the architecture is carried through his five sections (Claude's proposal, his to correct):
+1. AI can't be controlled: the loop inside a node. The genie.
+2. The anatomy: the graph. Not a conveyor belt; quality, insight, amplification; scale only follows. Figure 1.
+3. Calibration: the one feedback loop. What was found is written back; the measures themselves calibrated.
+4. The genesis story: 24 April, a rule in a node with no edge that forces it.
+5. The human-LLM duality: his node on the loop. Default is not excellent; the signal figure.
+
 ## Form
 
 A lecture, not an essay. "This is how a training factory works." Laid out at the level he lays mechanics out for students. The reader walks the factory line once, station by station. The four figures are the lecture's boards.
