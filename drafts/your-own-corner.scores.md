@@ -169,3 +169,8 @@ Open for Antti's read: "What would change my mind" and "That sells less of my tr
 The share tool is an upper bound. Its corpus held three model-generated drafts (removed), and Claude's bracketed notes inside the transcript count as his. The sentences that are Claude's are listed by hand and set in italics in the doc.
 
 Full judge reports: project files, `your-own-corner/judges/set3/` and `your-own-corner/judges/d1/`.
+
+## 2026-12-05, version E, on the loop, not scored
+
+Antti after reading version D: "Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn." He approved the loop ("good") and asked for the next version and a hero picture, then: "skip judging this round. I'll read once you have it." So version E has no scores. What changed and why is in `drafts/your-own-corner.strategy.md`. Version D after pass 4 is kept as `drafts/your-own-corner.variants/d2-converged-pass4.md`.
+

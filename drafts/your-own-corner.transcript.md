@@ -70,6 +70,10 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-05 16:53, after the five bullets.) if there are 2-3 core red yarns: what would they be for you for this article?
 
+(In this thread, 2026-12-05 16:56, quoting Claude's loop sentence back.) The loop: I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again. "You have to keep moving." --- good. You could even make a hero picture of that after writing the next version. (pic in SVG like the other thread)
+
+(In this thread, 2026-12-05 16:56.) skip judging this round. I'll read once you have it.
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

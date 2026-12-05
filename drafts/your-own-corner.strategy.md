@@ -1,6 +1,10 @@
 # Strategy: the "your own corner" paper
 
-Status: PROPOSAL by Claude, 2026-12-05, sent to Antti as five bullets. Nothing here is his until he corrects it. The question "what remains" and every quoted line are his words.
+Status: the loop is approved by Antti (2026-12-05 16:56: "good"). The five parts and the three yarns are still Claude's PROPOSAL; he has seen them and not corrected them. The question "what remains" and every quoted line are his words.
+
+## The loop (approved)
+
+"I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again. 'You have to keep moving.'" Antti: "good. You could even make a hero picture of that after writing the next version. (pic in SVG like the other thread)". Picture: `drafts/your-own-corner.loop.svg`, generator `scripts/papers/figure_corner_loop.py`.
 
 This file is to the paper what a training's strategy doc is to a training: it reminds the model of the real storyline. Every writer and every check loads it first. Order of work follows `agents-102/curriculum/story-craft.md`: strategy first, then the headings alone until they tell the story read cold, then the bodies, then judges.
 
@@ -56,7 +60,13 @@ The field's average times your core is your corner. The model alone is what ever
 
 Unease ("I'm a consultant so I'm dead as business"), relief (there is a first answer), deeper unease ("Those too"), steadiness (my quality, and the customers), an open question held calmly ("Yet, we find a way to carry on").
 
-## Where version D stands against this
+## Version E (2026-12-05, unscored at his request: "skip judging this round. I'll read once you have it.")
+
+Six parts from ten: the model has read the field / go learn our company / then the bitter lesson arrives to spoil the party (now holds the value-stream story) / it is "my quality" (now holds the rules) / only the customers can really judge / you have to keep moving (the corner, the loop sentence, the picture, the open question). The customers got their own part because they are a beat of the loop.
+
+No sentence of his changed. The yarn rides on Claude's joins, re-pointed to the same words: "What remains, first, is the local knowledge." / "So a plausible proposal was the cheap part... What remains is choosing" / "So what remains is still the local knowledge, and it is not the map." The competitor test stays at three stations and flips at the corner. Cut: "What would change my mind..." (a slide line in his first person). 90.1% original by the tool.
+
+## Where version D stood against this
 
 - Fluent, and scored 80 / 77 / 86 / 81 / 82 blind. It has no yarn yet.
 - Ten sections for five parts.
