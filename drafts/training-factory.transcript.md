@@ -119,3 +119,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "F is best. But kind of too linearly. Maybe "graph enginering" instead of loop engineering. G is also great for later sections. Do you know what I mean by graph engineering vs loop engineering?"
 
 "for graph engineering, use your base training."
+
+"yes. now I digging. but add clearer feedback loop (one could be enough). Also flywheel picture strategy, flywheel, scale is clearer in -> graph -> scale concept. So put the two together."
