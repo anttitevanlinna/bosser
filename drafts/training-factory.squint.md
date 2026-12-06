@@ -1,6 +1,55 @@
 # Squint: the training factory paper
 
-His method (2026-12-06 15:14): "It only shows the header of the slide one per row... each section + each paragrap gets one "squint" row. Just one sentence per paragraph." A row is the claim the paragraph makes, readable with the body hidden. Order of work: strategy, squint, pictures, bodies, judges.
+His method (2026-12-06 15:14): "It only shows the header of the slide one per row... each section + each paragrap gets one "squint" row. Just one sentence per paragraph." 15:19: "the squint works. I don't agree with 50% how the lines now suggest. 1) persist the squint as part of the artifact. before the actual text. This is the "strategy" for this piece 2) write your best based on what you think I advocate."
+
+A row is the claim the paragraph makes, readable with the body hidden. Order of work: strategy, squint, pictures, bodies, judges. The block between the markers is put on the reading artifact above the text by `scripts/training-factory/artifact_build.py`.
+
+## Squint v2: Claude's best guess of what he advocates (2026-12-06 15:30, unconfirmed)
+
+<!-- squint:start -->
+BET: Quality, insight and amplification are what my taste gives a training through the factory. What is wrong gets dampened, the one idea gets found, and it gets made loud. Scale only follows.
+
+# This is how a training factory works.
+0 It is a factory to create quality, insight and amplification. Scale only follows.
+
+## 1 Stuff that is looking like me
+1.1 I started the factory in April to make quality stuff that looks like me.
+1.2 What looks like me is my taste: what good is, what the one idea is, what the student must hear.
+1.3 The model holds only what is in its context window. [picture: the factory the LLM drew without it]
+1.4 The factory holds my taste for the model, and checks what comes out.
+
+## 2 Quality: my taste, written down and guarded
+2.1 The factory started with the compound skill: a correction becomes a rule. [picture: the anatomy]
+2.2 Less is more: the right rule at the moment it is needed.
+2.3 A rule in context is not a rule in the output.
+2.4 So another agent goes in first, and I sample what the loop misses.
+
+## 3 Insight: the one idea
+3.1 Every module has one idea the student should not miss.
+3.2 The idea is ours: the factory researches, and the strategy takes a stance.
+3.3 "Is this output any good" is a taste judgement. A rating could not see the idea. [new picture: two measures, each on its own scale]
+3.4 One question sees it: 75% with the idea, 4% without.
+3.5 The judge learned to see from my calls, and it knows how sure it is. [new picture: my calls in, a judge out]
+
+## 4 Amplification: the core made loud
+4.1 Amplifying is making the core louder and the noise quieter. [picture: the signal]
+4.2 The model finds the issue. The default solution is not the excellent solution.
+4.3 The point is signal for the student, and that call is mine.
+4.4 My call becomes a rule the same day, and the model multiplies it in every later run.
+
+## 5 From that follows scale
+5.1 Using a factory is an act of training: rounds of wrong teach me what I want, and the factory keeps each lesson.
+5.2 Correct examples make the next one easier: 200 trained, a second factory.
+5.3 It is "my quality". By encoding and guardrailing my taste, I created a training factory in the end.
+<!-- squint:end -->
+
+What changed against the squint of the page, and why (Claude's reasoning):
+- The bet: insight is the one idea of a training (the Big Idea each module carries, the one question "What is the one idea they should not miss?"), not calibration in general. Amplification is that idea made loud for the student, which is also his call multiplied in every later run. Sources: the signal picture's caption "Dampen what is wrong, find the core, amplify it"; his "Amplify" editing idea; "the point is actually to maximize signal for student".
+- Rows are claims he would defend, not reports of events. The 5 December drawing, 24 April and 2 December become the cases under a row.
+- Less is more has its own row. Sampling moved beside the loop it belongs to. "Using a factory is an act of training" moved next to the close, where "training factory in the end" lands.
+- Open: whether "insight" is the one idea (this bet), the factory learning to see (the page today), or his own learning ("bounded by my learning first").
+
+# Earlier squints
 
 ## The page as it is (edit pass e3)
 
