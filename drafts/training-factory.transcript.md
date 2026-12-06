@@ -179,3 +179,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (On Claude's thought to hold "not a conveyor belt" against the belt in every section:)
 
 "no. Now you would lead with negation. A concept is introduced with postive frame"
+
+"sounds much better. starting with negation is not at all needed"
+
+(After edit pass 2 and its scores; the judges' gap was "how a factory starts":)
+
+"I suspect the biggest next gain is compression. More story with less sentences. I know you know how the factory started. "The factory started with the compound skill". That bit by bit learns the essential rules from my feedback. a) less is more b) see git for the history of the control systems."
