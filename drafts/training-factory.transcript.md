@@ -187,3 +187,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "I suspect the biggest next gain is compression. More story with less sentences. I know you know how the factory started. "The factory started with the compound skill". That bit by bit learns the essential rules from my feedback. a) less is more b) see git for the history of the control systems."
 
 "for compression: think more that "each sentence really moves the story. Cut the fluff""
+
+**Antti, 2026-12-06 15:11, on edit pass three:** "this section is still quite weak: Insight: the factory learns to see what good is. I have a hunch 2 new pics for depth would help. I believe the real depth is out there but one "shorter" round lost much of that. What would you do? I know you have the pieces, just puzzle better again. (will not be ready in 3 iterations) but this method looks to work for clear gains."
