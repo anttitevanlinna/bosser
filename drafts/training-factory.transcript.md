@@ -165,3 +165,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 "while those work: can you foresee the trajectory?"
 
 "making a mini-factory here would be nice. Yep. I predict the strategy is kind of there. Now the real focal points according to that. Then sentences can fall in."
+
+## On the focal-points page (2026-12-06, 13:10)
+
+"glanced. both better but also much less me. I would give this 50 on pretty much all on my rubrik. I suspect the Opuses did much worse job than you can. Isn't it really hard to keep you on the specific path, frame and style?"
