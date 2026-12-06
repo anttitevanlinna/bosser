@@ -169,3 +169,9 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 ## On the focal-points page (2026-12-06, 13:10)
 
 "glanced. both better but also much less me. I would give this 50 on pretty much all on my rubrik. I suspect the Opuses did much worse job than you can. Isn't it really hard to keep you on the specific path, frame and style?"
+
+"let's try new method. you make one edit pass, then hand over to opus for judging. The I will more directly hint at next big gain. You learn and make notes."
+
+(After edit pass 1 and its scores:)
+
+"you can lift the 90% rule. we can say: should appear 90% as antti's sentences. Your thought of next big improvmement? remember spine. remember point of view"
