@@ -36,6 +36,22 @@ Antti, 20:02, on both sea charts: "not feeling this. let's talk other metaphors 
 
 Concepts put to him in words at 20:05, nothing drawn, waiting for his reaction: (1) breaking trail in snow, seen from the top: a groomed track network where everyone skis, one skier breaks a trail into untouched snow, the grooming machine turns it into one more track, a trail nobody follows snows over, the blank paper is the snow (Claude's pick); (2) the football pitch as a tactics board, his own image from the last part ("The defence would always come and mark you"); (3) same wind, a regatta from above, the model as power; (4) shop yeast and the sourdough starter, "my quality" as something alive; (5) the lead sheet everyone plays from and one pencilled line. Question to him: is the picture's job the whole loop, or only "You have to keep moving"?
 
+## His two pictures (Antti, 2026-12-06 07:45): two acts, not one
+
+"So whereas I've been actually mashing these two things up on the previous articles or previous briefs, it actually is two things." Full description verbatim in the transcript. Both pictures are "quite simple": the same circle or area, the company, in the middle.
+
+| | Picture 1 | Picture 2 |
+|---|---|---|
+| Inside | "your company and your business" | the same company |
+| Outside | "the model, the general knowledge" | left: "the current business environment... the common... the competed... the known... the opportunity to scale and grow in the current market"; right: "the unknown, unproven... the not known... the not formed" ("the word I like the most"), "the formative side" |
+| Arrows | the model "pushing in... creeping inside your company"; and the more interesting one, "really striking from outside the company into the company": "you actually have to teach the model about your company" | "two arrows from within the area or the circle at the middle... that represents the choice" |
+| The act | "an act of actually letting the model inside your company and really helping the model to know your company" | "getting the model to make a choice with you and to steer the model continuously, that it does not veer to the common... that the model forms rather than just replicates. And that is an act of really making choices." |
+| When | first | "right after that, or even concurrently" |
+
+He then asked (07:47): "Before you draw, tell me what they mean. Tell me how they relate." Claude's answer (sent, NOT yet confirmed by him): picture 1 is about knowing, the test is whether the model is right by your rules; picture 2 is about choosing, no right answer, a direction held continuously. Relation: the first points in, the second out; the first is needed and not enough (a model that knows the company still veers to the common: correct and conventional); it is the same force in both (the model is the common: you open the door to it, then steer against its pull); what picture 1 teaches the next model learns anyway and it drifts to the left side of picture 2, so the choice is what remains. His closing line holds both: "strategy has always been choice and knowing your core."
+
+Nothing drawn yet: he asked for the meaning first. The earlier metaphors (ring, sea chart, the five concepts in words) are set aside. If he confirms, these two acts are also the candidate spine of the text, which today mashes them (the loop sentence says "choose and encode" in one breath).
+
 ## How his strategies and yarns work (read 2026-12-05)
 
 Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One loop, four yarns", "The Storyline", "The mood arc"), `content-strategy-agentic-engineering-101.md` ("The correlation at the heart of the training", "Beliefs the training forms", "Mood arc"), and `agents-102/curriculum/evals/teaching/red-yarn/` (README, yarn-theory, ae101-spine, ae101-yarn).
