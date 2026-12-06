@@ -175,3 +175,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (After edit pass 1 and its scores:)
 
 "you can lift the 90% rule. we can say: should appear 90% as antti's sentences. Your thought of next big improvmement? remember spine. remember point of view"
+
+(On Claude's thought to hold "not a conveyor belt" against the belt in every section:)
+
+"no. Now you would lead with negation. A concept is introduced with postive frame"
