@@ -185,3 +185,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 (After edit pass 2 and its scores; the judges' gap was "how a factory starts":)
 
 "I suspect the biggest next gain is compression. More story with less sentences. I know you know how the factory started. "The factory started with the compound skill". That bit by bit learns the essential rules from my feedback. a) less is more b) see git for the history of the control systems."
+
+"for compression: think more that "each sentence really moves the story. Cut the fluff""
