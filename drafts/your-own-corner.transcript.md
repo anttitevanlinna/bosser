@@ -96,6 +96,8 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-07 19:34, after Claude's reading of the two pictures.) ok. draw them out. I think very simple with circles, lines arrows is likely best
 
+(In this thread, 2026-12-07 19:45, after seeing two passes of both pictures.) second let model in better. it is simpler for laoyt. make the let model in arrow green. Then add from right a red arrow for model learning the industry best practise.
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.
