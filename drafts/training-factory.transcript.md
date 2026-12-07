@@ -193,3 +193,19 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-06 15:14:** "I have taught the "squint method" for composing lectures. It only shows the header of the slide one per row. That is very good for me and the LLM to sequence the storyline. Try the squint here so that each section + each paragrap gets one "squint" row. Just one sentence per paragraph."
 
 **Antti, 2026-12-06 15:19, on the squint of the page:** "Nice. the squint works. I don't agree with 50% how the lines now suggest. 1) persist the squint as part of the artifact. before the actual text. This is the "strategy" for this piece 2) write your best based on what you think I advocate."
+
+**Antti, 2026-12-06 16:25:** "I will put multiple comments. Wait for my "all in" before thinking and acting."
+
+**Antti, 2026-12-07 19:28 to 19:31, comments on squint v2 on the artifact** (the words he marked, then his comment):
+- Row 0, "It": "the system"
+- Heading 1, "Stuff": "creations"
+- 1.3 "The model holds only what is in its context window.": "this does not flow with previous and next"
+- Heading 2, "guarded": "applied"
+- 2.2, "it is needed.": "use a much more desriptive word"
+- 2.3 "A rule in context is not a rule in the output.": "say in positive format"
+- 2.4, "So another agent goes in first,": "agent is not the point. Not clear why it need to "go in first""
+- 2.4, "I sample what the loop misses.": "then what?"
+- 3.1 "Every module has one idea the student should not miss.": "not really a key point. this is your selection"
+- 3.2 "The idea is ours: the factory researches, and the strategy takes a stance.": "these just don't belong together in single paragraph"
+
+**Antti, 2026-12-07 19:32:** "ok. I have added comments to 50%. I think you haven't really got the spine right yet. It does not flow. The main section headers are OK. sub bullets are all over the place."
