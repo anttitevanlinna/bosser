@@ -7,7 +7,7 @@
 Same geometry in both, on purpose. Palette of the factory paper's figures.
 Writes drafts/your-own-corner.fig-teach.svg, .fig-choose.svg and .figs.html."""
 import html, math, os
-BG='#efe6d2'; TEAL='#2f6b6b'; RUST='#a05a2c'; INK='#1f1a13'; MUTE='#786c56'; DIM='#4a4234'; RED='#8a3a2a'
+BG='#efe6d2'; TEAL='#2f6b6b'; RUST='#a05a2c'; INK='#1f1a13'; MUTE='#786c56'; DIM='#4a4234'; RED='#8a3a2a'; GREEN='#4e7a3c'
 MONO='ui-monospace,Menlo,Consolas,monospace'; SANS='Inter,-apple-system,sans-serif'; SLAB='Roboto Slab,Georgia,serif'; SER='EB Garamond,Georgia,serif'
 e = html.escape
 def t(x,y,s,font=SANS,size=12,fill=DIM,anchor='middle',ls=0,weight=None,style=None):
@@ -19,11 +19,11 @@ def t(x,y,s,font=SANS,size=12,fill=DIM,anchor='middle',ls=0,weight=None,style=No
 def mono(x,y,s,size=11,fill=INK,ls=2.4,weight=700,**k): return t(x,y,s,MONO,size,fill,ls=ls,weight=weight,**k)
 def arrow(x0,y0,x1,y1,col,sw,dash=None):
     ds = f' stroke-dasharray="{dash}"' if dash else ''
-    m = {INK:'ink', RED:'red', MUTE:'mute', TEAL:'teal'}[col]
+    m = {INK:'ink', RED:'red', MUTE:'mute', TEAL:'teal', GREEN:'green'}[col]
     return f'<path d="M{x0:.1f} {y0:.1f} L{x1:.1f} {y1:.1f}" stroke="{col}" stroke-width="{sw}" fill="none" stroke-linecap="round"{ds} marker-end="url(#h-{m})"/>'
 def frame(H, label, kicker, title, caption, body):
     marks = ''.join(f'<marker id="h-{n}" markerWidth="4.2" markerHeight="4.2" viewBox="0 0 8 8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="{c}"/></marker>'
-                    for n, c in (('ink', INK), ('red', RED), ('mute', MUTE), ('teal', TEAL)))
+                    for n, c in (('ink', INK), ('red', RED), ('mute', MUTE), ('teal', TEAL), ('green', GREEN)))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {H}" role="img" aria-label="{e(label)}" style="display:block;width:100%;height:auto;background:{BG};">
 <defs>{marks}</defs>
 <rect x="0.5" y="0.5" width="1199" height="{H-1}" rx="7" fill="{BG}" stroke="#c5b68d"/>
@@ -39,24 +39,17 @@ def company(sub):
     return (f'<circle cx="{CX}" cy="{CY}" r="{R}" fill="{BG}" stroke="{INK}" stroke-width="3"/>'
             + mono(CX, CY - 34, 'YOUR COMPANY', 12) + t(CX, CY - 13, sub, size=12.5, fill=MUTE, style='italic'))
 
-# ---------------- 1 Teaching
+# ---------------- 1 Teaching: same layout as 2, two arrows in
 b = ''
-b += mono(1152, 140, 'THE MODEL', 12, MUTE, anchor='end')
-b += t(1152, 160, 'the general knowledge, growing all the time', size=12.5, fill=MUTE, anchor='end', style='italic')
-for k in range(14):                         # the creep: from all round, short and patient
-    a = math.radians(k * 360 / 14 + 8)
-    if 150 < (k * 360 / 14 + 8) % 360 < 230:  # leave room for the strike
-        continue
-    x0, y0 = CX + (R + 78) * math.cos(a), CY + (R + 78) * math.sin(a)
-    x1, y1 = CX + (R + 14) * math.cos(a), CY + (R + 14) * math.sin(a)
-    b += arrow(x0, y0, x1, y1, MUTE, 1.8, dash='3 5')
 b += company('your business, your rules')
-b += arrow(150, CY + 24, CX - 6, CY + 24, RED, 6)    # the strike
-b += mono(150, CY - 2, 'YOU TEACH THE MODEL', 11, RED, anchor='start')
-b += t(150, CY + 52, 'enough about your company to reason right', size=12.5, fill=RED, anchor='start', style='italic')
-b += t(866, 556, 'the model creeps in as it grows', size=12.5, fill=MUTE, anchor='middle', style='italic')
+b += arrow(170, CY + 24, CX - 14, CY + 24, GREEN, 4.5)      # you teach the model your company
+b += arrow(1030, CY + 24, CX + 14, CY + 24, RED, 4.5)       # the model learns the industry
+b += mono(330, CY + 6, 'YOU TEACH THE MODEL', 11, GREEN)
+b += t(330, CY + 52, 'enough about your company to reason right', size=12.5, fill=GREEN, style='italic')
+b += mono(870, CY + 6, 'THE MODEL LEARNS', 11, RED)
+b += t(870, CY + 52, 'the industry’s best practice', size=12.5, fill=RED, style='italic')
 teach = frame(H,
-    'Picture 1. A circle, your company: your business, your rules. Outside it, the model, the general knowledge, growing all the time. Short dashed arrows press in on the circle from all round: the model creeps in as it grows. One heavy red arrow strikes from the left into the centre: you teach the model enough about your company to reason right.',
+    'Picture 1. A circle, your company: your business, your rules. Two arrows point into its centre. From the left, green: you teach the model enough about your company to reason right. From the right, red: the model learns the industry’s best practice.',
     'YOUR OWN CORNER · 1 · TEACHING', 'Let the model in', 'You have to teach the model about your company.', b)
 
 # ---------------- 2 Choosing
