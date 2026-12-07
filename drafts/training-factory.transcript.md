@@ -209,3 +209,16 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 - 3.2 "The idea is ours: the factory researches, and the strategy takes a stance.": "these just don't belong together in single paragraph"
 
 **Antti, 2026-12-07 19:32:** "ok. I have added comments to 50%. I think you haven't really got the spine right yet. It does not flow. The main section headers are OK. sub bullets are all over the place."
+
+**Antti, 2026-12-07 19:36 to 19:41, comments on squint v3 on the artifact** (the words he marked, then his comment):
+- 1.4 "The factory is the system that holds my taste and puts it there.": "I constantly remind LLM that "it" and "there" are not clear what they refer to."
+- 2.1, "written down": "not written down but encoded into the system"
+- 2.3 "A rule is applied when the output is checked against it.": "The key is both writing with but also chekcing with rules"
+- 3.1, "checks need": "checks don't "need""
+- 3.2 "A check proves it can see by catching damage made on purpose.": "not a main point"
+- 3.4, "judge learns": "judge does not learn on it's own"
+- 3.5 "Now the factory knows how far to trust its own eyes: 96% of damage caught, small gaps treated as noise.": "overclaim"
+- 4.2, "solution takes": "solution often takes my ..."
+- 4.3, "same day": "not needed"
+
+**Antti, 2026-12-07 19:42:** "ok. ok. Now getting there. See comments. I would like you to add really the full levels of quality system. now you only seem to mention rules and judges. tmux, scoring, student simulations."

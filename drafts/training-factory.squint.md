@@ -4,11 +4,66 @@ His method (2026-12-06 15:14): "It only shows the header of the slide one per ro
 
 A row is the claim the paragraph makes, readable with the body hidden. Order of work: strategy, squint, pictures, bodies, judges. The block between the markers is put on the reading artifact above the text by `scripts/training-factory/artifact_build.py`.
 
-## Squint v3: rows rebuilt to flow (2026-12-07, unconfirmed)
+## Squint v4: his second round of comments, and the full levels of the quality system (2026-12-07, unconfirmed)
+
+Row rules so far (from his comments): a row answers the "then what?" of the row before; one claim per row; positive form; the word for what actually happens; no "it" or "there" whose referent sits in another row; no overclaim; a detail Claude picked is not a main point.
+
+The levels, as the repo has them today (agents-102 `curriculum/evals/README.md`, `mechanical/tmux-runner/README.md`, `mechanical/persona-student/README.md`, `teaching/README.md`, `loops/README.md`, `story-depth.md`): rules loaded while writing and auto-fixes on every edit; deterministic lints and gates; judges per class (writing, story, technical, behaviour, pedagogy, strategy, slides), seams between modules, a six-persona voice panel; the tmux runner that drives a real agent session (Claude Code, Codex or Copilot) through the whole prompt chain of a training on a practice repository and asserts each turn; persona students who work through a module and log, beat by beat, what they got and where they checked out; scoring (target stated from one cold question, the story judge on frame, narrative, point of view, stance and depth, the taste judge on his 74 pairs, word signals; a damaged copy as the blind check); a manual run with a real human before a first cohort; his own sampling.
+
+<!-- squint:start -->
+BET: My taste is what makes a creation look like me. The factory encodes my taste and applies my taste, sees what good is on several levels, and repeats each call of mine in every later run. Scale only follows.
+
+# This is how a training factory works.
+0 The system is a factory to create quality, insight and amplification. Scale only follows.
+
+## 1 Creations that are looking like me
+1.1 I started in April to build a system whose creations look like me.
+1.2 What looks like me is my taste; the model alone gives the average.
+1.3 The model creates like me when my taste sits in the model's context window. [picture: what the LLM drew without my taste]
+1.4 The factory is the system that holds my taste and loads the right part of my taste into the context window.
+
+## 2 Quality: my taste, encoded and applied
+2.1 My taste gets encoded into the system one correction at a time: the factory started with the compound skill. [picture: the anatomy]
+2.2 Less is more: each kind of text loads its own few rules, right when the model starts to write that text.
+2.3 The rules work twice: the model writes with the rules, and the output is checked with the same rules.
+2.4 The factory corrects what the checks find before a text reaches me.
+2.5 What I still catch when I sample becomes the next rule.
+
+## 3 Insight: the factory learns to see what good is
+3.1 Rules see whether a text follows a rule; "is this output any good" is a taste judgement.
+3.2 So the quality system has more levels, and each level sees more of what good is. [new picture: the levels of the quality system]
+3.3 A real agent session in tmux runs the whole training the way a student would.
+3.4 Simulated students work through each module and say what they got and where they checked out.
+3.5 Scoring turns the students' words and the judges' reads into numbers I can steer by.
+3.6 I teach the top level myself: the taste judge is calibrated on my own picks. [new picture: my calls in, a judge out]
+
+## 4 Amplification: one call of mine, every later run
+4.1 The quality system finds the issue, and the model reaches for the default solution.
+4.2 The excellent solution often takes my call: signal for the student.
+4.3 My call becomes a rule, and every later run applies the rule.
+4.4 So my learning sets the ceiling, and rounds of wrong are how I learn.
+
+## 5 From that follows scale
+5.1 Using a factory is an act of training: every round teaches the factory more of my taste.
+5.2 Correct examples make the next creation easier.
+5.3 Scale follows from the library of correct examples: 200 trained, a second factory.
+5.4 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
+<!-- squint:end -->
+
+How the comments were taken (Claude's reading):
+- Heading 2 now says "encoded and applied" to match "not written down but encoded into the system". He had left "written down" in the heading; check with him.
+- 2.3 carries both halves he named: writing with the rules and checking with the rules.
+- Section 3 is now the levels above rules: does the training run (tmux), does it land with a student (simulations), how good is it (scoring), and his own taste at the top (the judge calibrated on his picks). The damage test (4.4 against 4.3, 75% against 4%) is evidence inside the scoring paragraph, no longer a row.
+- "judge does not learn on it's own": he teaches it. "overclaim": the row about the factory trusting its own eyes is gone.
+- "often" added in 4.2; "the same day" dropped in 4.3.
+- Open: whether the levels belong in section 3 (as here) or already in section 2; the picture of the levels must carry a concept, not boxes.
+
+# Earlier squints
+
+## Squint v3 (superseded; his verdict: "ok. ok. Now getting there.")
 
 The test for a row: it answers the "then what?" of the row before it, it makes one claim, and it says what is, in positive form. Section heads carry his word changes (creations, applied). Insight is back on the reading he approved on 6 December ("sounds much better"): the factory learning to see what good is. The "one idea" bet of v2 is dropped ("this is your selection").
 
-<!-- squint:start -->
 BET: My taste is what makes a creation look like me. The factory writes it down and applies it, learns to see what good is, and repeats each call of mine in every later run. Scale only follows.
 
 # This is how a training factory works.
@@ -45,7 +100,6 @@ BET: My taste is what makes a creation look like me. The factory writes it down 
 5.2 Correct examples make the next creation easier.
 5.3 That is why scale only follows: 200 trained, a second factory.
 5.4 It is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
-<!-- squint:end -->
 
 How each comment was taken (Claude's reading):
 - "does not flow with previous and next" (1.3): the context window arrived as a fact about models. Now it is the condition that links taste (1.2) to the factory (1.4): the model creates like me when my taste is in front of it.
@@ -56,7 +110,20 @@ How each comment was taken (Claude's reading):
 - "not really a key point. this is your selection" (3.1): the one-idea bet is gone.
 - "don't belong together in single paragraph" (3.2): one claim per row; rows no longer join two things.
 
-# Earlier squints
+
+His comments on v3, on the artifact, 2026-12-07 19:36 to 19:41 (verbatim; the marked words first):
+- 1.4 "The factory is the system that holds my taste and puts it there.": "I constantly remind LLM that "it" and "there" are not clear what they refer to."
+- 2.1, "written down": "not written down but encoded into the system"
+- 2.3 "A rule is applied when the output is checked against it.": "The key is both writing with but also chekcing with rules"
+- 3.1, "checks need": "checks don't "need""
+- 3.2 "A check proves it can see by catching damage made on purpose.": "not a main point"
+- 3.4, "judge learns": "judge does not learn on it's own"
+- 3.5 "Now the factory knows how far to trust its own eyes: 96% of damage caught, small gaps treated as noise.": "overclaim"
+- 4.2, "solution takes": "solution often takes my ..."
+- 4.3, "same day": "not needed"
+In the thread, 19:42: "ok. ok. Now getting there. See comments. I would like you to add really the full levels of quality system. now you only seem to mention rules and judges. tmux, scoring, student simulations."
+
+
 
 ## Squint v2 (superseded): Claude's best guess of what he advocates (2026-12-06 15:30, unconfirmed)
 
