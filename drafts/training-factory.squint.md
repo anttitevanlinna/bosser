@@ -57,6 +57,7 @@ How the comments were taken (Claude's reading):
 - "judge does not learn on it's own": he teaches it. "overclaim": the row about the factory trusting its own eyes is gone.
 - "often" added in 4.2; "the same day" dropped in 4.3.
 - Open: whether the levels belong in section 3 (as here) or already in section 2; the picture of the levels must carry a concept, not boxes.
+- Candidate concept for the levels picture, from his own README ("Testing Pyramid", "catch a risk at the lowest layer that can catch it"): each level up runs more rarely, costs more and sees more of what good is; rules and judges on every edit at the base, the tmux run, simulated students and scoring above, his sampling at the top. Not shown to him yet.
 
 # Earlier squints
 
