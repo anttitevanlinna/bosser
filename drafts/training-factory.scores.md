@@ -81,3 +81,23 @@ What the judges say about v5:
 Why v2 scored higher (structure, not content): row 1.2 splits taste into three parts that become sections 2, 3 and 4, so each section is a case of one concept a cold reader can state; and it keeps "A rule in context is not a rule in the output" as the turn.
 
 What the reader would still miss in the best case: how their own judgement becomes something a model can be handed (what plays the part of "my taste" in their domain), and why scale follows if his judgement is the ceiling.
+
+## 2026-12-08, squint round two: v6 (the one idea back, section 3 on his four claims) against v5 and v2
+
+His hint: "ok. let's bring back the one idea. We can build a narrative around it with claims. 1) coworking with LLM, initial learnings and captured taste is not fully right 2) alignment and calibration is what you need (define both in paragraph) 3) story: measuring learning missing the point 4) redefinition that works (feel free to add 5 +6 if needed)". Same protocol, three blind Opus judges, rows only. Files: squint-R.md (v6), squint-K.md (v5), squint-M.md (v2).
+
+| Squint | Frame | Narrative | POV | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| v6 (R) | 74 (72, 74, 76) | 68 (66, 68, 70) | 66 (64, 66, 74) | 64 (62, 64, 68) | 68 (62, 68, 72) | 66 (60, 66, 76) |
+| v5 (K) | 70 (66, 70, 74) | 55 (45, 55, 56) | 64 (58, 64, 66) | 55 (52, 55, 60) | 55 (50, 55, 62) | 58 (55, 58, 66) |
+| v2 (M) | 70 (66, 70, 78) | 62 (48, 62, 62) | 62 (62, 62, 66) | 64 (62, 64, 68) | 64 (58, 64, 68) | 62 (52, 62, 68) |
+
+v5 and v2 read lower here than in round one (v5 74/55/58/55/62, v2 80/62/62/64/70), so compare inside the run. Two of three judges would build on v6, one on v2.
+
+What the judges agree on for v6:
+- Section 3 now holds a turn the reader lives through: the captured taste was not right (3.1), a measure failed (3.3), the redefinition (3.4), and the one idea exposing misalignment (3.5). "That turn changes what taste and rules meant in sections 1 and 2."
+- The one idea vanishes after 3.6. Sections 4 and 5 are unchanged, so section 3 is never cashed in. Row 4.3 says nearly what 2.5 says, so amplification reads as quality again; no row says what gets amplified.
+- 4.4 to 5.1: the learner switches from "I learn" to the factory learning.
+- The close circles back to "I created a training factory in the end" and nothing hands the concept to the reader: what plays "my taste" and "the one idea" in their own domain.
+- 3.2 makes two claims (the two definitions he asked for); 3.1 arrives unprepared after a confident section 2 (one judge); "alignment" is used only once after it is defined.
+- Not parsed alone: "compound skill", "key beats", "4.4 against 4.3" (which scale), "signal for the student", "200 trained, a second factory". Overclaims named: 1.3, 3.6 ("every other check"), 4.4 ("sets the ceiling").
