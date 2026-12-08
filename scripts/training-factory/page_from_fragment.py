@@ -6,7 +6,7 @@ Fragment vocabulary (inside <article>):
   <h1>title</h1>, first <p> = lede, <h2>section heading</h2>, <p>paragraph</p>,
   <p class="latch">one standalone line the eye can catch</p>, <blockquote>a quote set apart</blockquote>,
   <ul><li>short item</li></ul>,
-  figure markers on their own line: <!-- [FIGURE 1] --> the graph, <!-- [SIGNAL] --> the signal figure,
+  figure markers on their own line: <!-- [FIGURE 1] --> the graph, <!-- [SIGNAL] --> the signal figure, <!-- [FEEDBACK] --> the graph redrawn with the feedback per type of failure,
   <!-- [PIC name] --> a small picture from figures/pic-<name>.html (a labelled placeholder if not drawn yet)."""
 import os, re, sys
 ROOT = "/home/user/bosser"
@@ -32,6 +32,8 @@ foot = shell[shell.index('    <footer class="cur-footer">'):]
 def fig(marker):
     if marker == "FIGURE 1":
         return open(os.path.join(FIGS, "fig1.html")).read().rstrip("\n")
+    if marker == "FEEDBACK":
+        return open(os.path.join(FIGS, "proto-l.html")).read().rstrip("\n")
     if marker == "SIGNAL":
         return open(os.path.join(FIGS, "proto-g.html")).read().rstrip("\n")
     name = marker.split(" ", 1)[1].strip() if " " in marker else "s1"

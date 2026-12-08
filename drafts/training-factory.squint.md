@@ -64,7 +64,7 @@ BET: My taste is what makes a creation look like me. The model already supplies 
 ## 5 From that follows scale
 5.1 I learn in rounds of wrong: the cohort's verdict in the summer was one round.
 5.2 Using a factory is an act of training: what I learn in a round, the factory keeps.
-5.3 What the factory keeps turns into correct examples, and correct examples make the next creation easier: the next two trainings each started from a theory plan of their own.
+5.3 What the factory keeps turns into correct examples, and correct examples make the next creation easier: the next two trainings each got a theory plan of their own.
 5.4 Scale follows from the library of correct examples: 200 people trained, a second factory at a customer.
 5.5 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
 5.6 In another domain the model supplies the general too, so a factory there starts where mine did: with the taste of the person the creations should look like, one correction at a time.

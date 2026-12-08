@@ -16,7 +16,7 @@ SQUINT = ROOT / "drafts/training-factory.squint.md"
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/home/user/artifact-tf/index.html")
 
 # Pictures shown under the squint for his pick, before they go into the text.
-PROTOS = [("proto-l.html", "Redraw of the graph picture for rows 2.4 to 3.6: catch is per type, and a second feedback finds the core. Not in the text yet.")]
+PROTOS = []
 
 STYLE = """
 .squint { max-width: 760px; margin: 96px auto 0; padding: 28px 32px 30px; border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; background: rgba(255,255,255,0.03); }
@@ -39,7 +39,7 @@ def squint_html():
     body = text[text.index("<!-- squint:start -->") + 21 : text.index("<!-- squint:end -->")]
     out = ['<section class="squint" aria-label="Squint: the strategy for this piece">',
            '<p class="sq-kicker">Squint · the strategy for this piece</p>',
-           '<p class="sq-note">One row per paragraph. Rows first, then bodies. The text below is still edit pass three and has not been rewritten to these rows.</p>']
+           '<p class="sq-note">One row per paragraph. Rows first, then bodies. The text below is edit pass four, written to these rows, one paragraph per row.</p>']
     open_list = False
 
     def close():

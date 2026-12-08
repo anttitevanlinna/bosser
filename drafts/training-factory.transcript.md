@@ -232,3 +232,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 11:05, on what gets amplified (section 4):** "amplified. The best story is my work to create the theory plan and intermix that into ae-101 - esp modules 4,5,6 but across. See the git history. It is really the representative story of "mediocre" to stand out for stuff I choose to bring forward."
 
 **Antti, 2026-12-08 11:13, after the scores of squint v7 (72/63/64/58/64, Flow 64) and the judges' open points:** "No hint at this time, I think you might figure it out."
+
+**Antti, 2026-12-08 11:44, after squint v8 and its scores:** "I'm feeling now is a suitable time to write the full text based on what you select as optimal. The opus scoring and I will see what I see."

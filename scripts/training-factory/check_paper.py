@@ -41,6 +41,7 @@ def sources():
     out["spoken and messages"] = [os.path.join(ROOT, "drafts/training-factory.transcript.md")]
     out["articles"] = glob.glob(os.path.join(ROOT, "docs/articles/*.html"))
     out["signed factory text"] = [os.path.join(A102, "lectures/story-of-module-6.md")]
+    out["his theory plan"] = [os.path.join(os.path.dirname(A102), "theory-plan.md")]
     out["card quotes"] = [os.path.join(A102, "taste-notes.md"),
                           os.path.join(A102, "self-study-signals/friction/2026-04-21-teacher-fake-demo-caught.md")]
     return out
