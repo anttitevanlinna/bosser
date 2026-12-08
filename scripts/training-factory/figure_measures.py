@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The small picture in the calibration section: two measures, the same kind of damage.
-Left: the 1-to-7 rating (original 4.3, damaged copy 4.4): cannot tell. Right: one question (75% with the idea, 4% without): sees it.
+Left: the 1-to-7 rating (original 4.3, damaged copy 4.4): cannot tell. Right: one question (Module 7: 50% with the idea, 0% without): sees it.
 Writes figures/pic-s3.html. Type is large because the picture is shown at about 700 px."""
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,11 +32,11 @@ b += f'<path d="M600 60 V{H-50}" stroke="#c5b68d" stroke-width="1.5" stroke-dash
 b += mono(670, 76, 'ONE QUESTION', 17, RED, ls=3, anchor='start')
 b += t(670, 106, '“What is the one idea they should not miss?”', SANS, 17, MUTE, 'start')
 b += f'<path d="M670 {BASE} H1110" stroke="{DIM}" stroke-width="2"/>'
-b += bar(730, 0.75, TEAL, '75%', 'WITH THE IDEA')
-b += bar(930, 0.04, RUST, '4%', 'IDEA TAKEN OUT')
+b += bar(730, 0.50, TEAL, '50%', 'WITH THE IDEA')
+b += bar(930, 0.006, RUST, '0%', 'IDEA TAKEN OUT')
 b += t(890, BASE + 82, 'sees it', SER, 27, DIM, style='italic')
 label = ('Two measures. Left, a rating from 1 to 7 by simulated students: the original module scored 4.3 and the copy damaged on purpose scored 4.4, '
-         'so the rating cannot tell them apart. Right, one question, what is the one idea they should not miss: 75 percent state the idea when it is there and 4 percent when it is taken out, so this measure sees it.')
+         'so the rating cannot tell them apart. Right, one question, what is the one idea they should not miss: 50 percent state the idea when it is there and none when it is taken out, so this measure sees it.')
 out = f'''<figure class="paper-figure small">
 <svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(label)}" style="display:block;width:100%;height:auto;background:{BG};border:1px solid #c5b68d;border-radius:7px;">
 <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="7" fill="{BG}"/><rect x="12" y="12" width="{W-24}" height="{H-24}" fill="none" stroke="#d6c8a3" stroke-width="1"/>

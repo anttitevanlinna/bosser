@@ -153,3 +153,23 @@ Open in v8 per the judges:
 - 4.7: all the credit goes to the theory plan; the body must name the measure. 4.8: "so my learning sets the ceiling" is still a step.
 - 3.3: say in the row who rated, and that the gutted module scored higher. 4.1, 5.3 and 3.2 hold two claims. "catch", "asked cold", "rounds of wrong", "act of training", "library" are not parsed alone.
 - 1.1 to 1.3 (one judge): the question is answered two rows after it is asked.
+
+## 2026-12-08, new method round 4: edit pass e4 (the full text under squint v8) against e3
+
+His words (11:44): "I'm feeling now is a suitable time to write the full text based on what you select as optimal. The opus scoring and I will see what I see." e4 has one paragraph per squint row, about 1,970 words as judged (e3: 970). Three blind Opus judges, rubric v2, both texts in one context, order varied. Files: judge-S.md (e4), judge-R.md (e3).
+
+| | Frame | Narrative | POV | Stance | Depth | Voice |
+|---|---|---|---|---|---|---|
+| e4 (S) | 74 (74, 74, 78) | 66 (64, 66, 70) | 78 (76, 78, 80) | 68 (68, 68, 68) | 64 (64, 64, 70) | 70 (70, 70, 70) |
+| e3 (R) | 63 (60, 63, 64) | 56 (52, 56, 57) | 72 (70, 72, 72) | 58 (58, 58, 60) | 48 (46, 48, 48) | 73 (66, 73, 80) |
+
+All three would publish on e4. Gains: Frame +11, Narrative +10, POV +6, Stance +10, Depth +16; Voice −3. Share of his words by the strict count: 50% as judged (e3: 61%); the squint rows are Claude's wording and each opens a paragraph.
+
+What the judges agree is open in e4 (as what the reader does not get):
+1. One coherent account of the measurement story: the rating test was on Module 7 and the one-question test on Module 1, 75% served as proof and as the number after the fix, and who noticed the blind rating was unclear. FIXED after judging from the repo: both measures now on Module 7 (rating 4.3 against 4.4; one question 50% against 0%, `curriculum/evals/teaching/README.md`), the picture redrawn, Module 1's 17% to 75% told as its own fact.
+2. What amplification did for the people trained: the cohort's "doesn't work for us" has no after-verdict or after-number on the page, so "the one the others are measured against", 200 trained and the second factory are taken on trust. Only he has this.
+3. What the factory costs him (hours, attention, which judgements never become rules) and where a reader in another domain would start or where the lens stops. Only he has this.
+
+Also named: "Anything general a training can tell you, the LLM already knows or soon will" is sweeping and unargued; the five-item catch list reads like a spec and repeats Figure 1 (two judges); the alignment and calibration definitions slow the reader. Lines that do not sound like him (two or three judges): "Your job is not to stop the drift..." (cut after judging), "The theory doesn't need to grow; it needs a spine and a body", "Every other check is now a guard rail around the one idea", "What stands out is what I choose, amplified", "a scar it actually walked". The lines lifted from the Steering article read as pasted (trimmed after judging).
+
+Small fixes applied after judging, not rescored: the Module 7 numbers and picture; "Three days after the compound skill" and "On 24 April" as anchors; cut "So it is actually measuring all levels...", the drift lines, the code-agents sentence and the differentiation sentence; a question before "Actually: the model figured that out"; figure labels now Figure 1 and Figure 2. After the fixes: 1,876 words.

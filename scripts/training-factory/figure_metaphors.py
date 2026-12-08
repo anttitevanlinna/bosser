@@ -57,7 +57,7 @@ for i, r in enumerate((24, 42, 60, 78)):
 b += mono(1094, 452, 'SCALE', 12.5, INK, ls=2.6) + t(1094, 470, '200 people trained', size=10.5, fill=DIM) + t(1094, 485, 'a second factory', size=10.5, fill=DIM)
 fg = frame(620, 'Figure 5. The factory drawn as a signal chain, left to right. Strategy enters on the left as a thin red signal, the real storyline, buried in the wide gray noise of the model’s default: passable, gray, wordy. A sieve named quality, rules and judges, dampens what is wrong: correct, still gray. A lens named insight, research and stance, finds the core. An amplifier named amplification, my taste written back every session, makes the core louder. On the right the loud signal is broadcast: scale, 200 people trained and a second factory.',
            'DEFAULT IS NOT EXCELLENT', 'From a thin signal to a loud one', 'strategy is the signal · the model’s default is the noise · the factory is the three instruments between',
-           'Dampen what is wrong, find the core, amplify it. From that follows scale only.', 'FIGURE 5', b)
+           'Dampen what is wrong, find the core, amplify it. From that follows scale only.', 'FIGURE 2', b)
 
 # ---------------------------------------------------------------- Proto H: the loom and the red yarn
 b = ''
