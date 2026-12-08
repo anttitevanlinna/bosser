@@ -55,3 +55,29 @@ What the judges agree on:
 - Lines flagged as not him: "One edit, every future agent learns." (the skill's own line), "Less is more holds for the rules too.", "Two days after the compound skill, on 24 April, I learned that written down is not yet followed.", "That call went the way of every correction since April.", "That is the big node in the middle of the picture", and the close of the scale section (lines from his article "Steering Without Reading All Text" without the set-up they have there).
 - Scale is asserted in both: "200 trained" is not shown to follow from quality, and the "only" is not argued.
 - Biggest gap (three different wordings of one thing): what it takes from him. How "I know good when I see it" becomes a check, what the first week looked like, how much of his time each session still costs; and one judge: whether the trainings were good for the people who took them. "Rounds of wrong" is said, never shown.
+
+## 2026-12-08: the squint scored (rows only, read cold)
+
+His ask (08:37): "I think you could send the squint to Opus judges for scoring". Three blind Opus judges read three squints in one context, order varied, rows only (no bodies, no bet line, pictures marked as [picture]). They were told the intended shape (five sections, first person, one concept developed bit by bit in positive form, open ending, evidence lives in the bodies) and scored what the rows promise on the five rubric dimensions plus Flow (does each row answer the "then what?" of the row before). Files: /home/user/artifact-tf/squint-K.md (v5, today), squint-M.md (v2, the "one idea" squint he rejected on 7 December), squint-N.md (squint of the page as it is, e3).
+
+| Squint | Frame | Narrative | POV | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| v5, today (K) | 74 (72, 74, 82) | 55 (46, 55, 56) | 58 (50, 58, 60) | 55 (44, 55, 56) | 62 (60, 62, 74) | 68 (62, 68, 74) |
+| v2, rejected by him (M) | 80 (76, 80, 80) | 62 (60, 62, 64) | 62 (60, 62, 66) | 64 (60, 64, 66) | 70 (66, 70, 72) | 70 (60, 70, 74) |
+| the page as it is (N) | 62 (60, 62, 74) | 72 (66, 72, 72) | 72 (70, 72, 74) | 68 (66, 68, 68) | 52 (50, 52, 62) | 55 (55, 55, 62) |
+
+A second set of three Opus judges read v5 alone: 70 / 55 / 55 / 58 / 58 (Frame, Narrative, POV, Stance, Depth).
+
+Two of three judges would build the paper on v2, one on v5. Nobody picks the page as it is, though it leads on Narrative, POV and Stance because its rows keep the lived turns ("I believed... Four LLMs broke one loaded rule", "4.4 against 4.3").
+
+What the judges say about v5:
+- "A clear manual with no turn." Row 1.3 says the model creates like me when my taste sits in the context window, and no later row takes that back, so the checks read as extra caution. The positive rewrite of "A rule in context is not a rule in the output" removed the turn the reader lives through.
+- Section 3 rows 3.3, 3.4, 3.5 are siblings that could be shuffled, not a chain. "A second feedback" and "the core" are not earned when they arrive.
+- 4.1 steps back ("the issue" from nowhere); the "So" of 4.4 does not follow from 4.3; 4.3 repeats 2.5.
+- Scale arrives with no setup: correct examples and the library first appear in section 5. The reader learns late what is made and for whom (trainings, for students); "200 trained" can be read two ways.
+- The close circles back to the title where the intended shape opens forward. No row names a limit.
+- Rows with two claims: 2.1, 2.3, 4.1, 4.4, 5.4. Overclaims named: 1.3, 2.4 ("each type of failure has its own catch"), 4.3 ("every later run applies the rule").
+
+Why v2 scored higher (structure, not content): row 1.2 splits taste into three parts that become sections 2, 3 and 4, so each section is a case of one concept a cold reader can state; and it keeps "A rule in context is not a rule in the output" as the turn.
+
+What the reader would still miss in the best case: how their own judgement becomes something a model can be handed (what plays the part of "my taste" in their domain), and why scale follows if his judgement is the ceiling.
