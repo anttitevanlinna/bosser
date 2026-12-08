@@ -240,3 +240,13 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 17:11, on the new drawing of the graph without the checks:** "the original without was nicer. just give me that"
 
 **Antti, 2026-12-08 17:15:** "ok. make a copy of the .md file. I will take an editing pass. Keep the claims in the .md file for me"
+
+**Antti, 2026-12-08 18:20, after his own editing pass on sections 0 to 2 of the Markdown copy on his Mac:** "edited first pass 2 first sections. I think a lot of missing score is actually just better language. read the diff, infer. edit forward in the edit .md . I'll then continue"
+
+**Antti, 2026-12-08 18:26, on "own it" as the first reading of his diff:** "we will own frew thinkgs. It is good synonym to many things in rubrik"
+
+**Antti, 2026-12-08 18:27:** "reading now"
+
+**Antti, 2026-12-08 18:59, after his second pass over the whole copy:** "ok. next version. It still does not flow. repetition etc. And I don't really see the depth here. Quite generic stuff. But have a read and we talk"
+
+In that pass he wrote a note into the file at claim 3.2: "NOTE to claude: missing the scoring here." He cut the cohort paragraphs (claims 5.3, 5.4), merged 5.1 with 5.2 and 5.6 with 5.7 and 5.8, left claims 6.1, 6.4, 6.5 without bodies, and added: "So every rule only becomes real in checking.", "Now I've chained all quality systems together simply ask my agent to drive all the way to done-done.", "Calibration to me is the act of getting aligned.", "That is insight: the system is for steering the creation to ever higher quality. And that quality cannot be stemming from the LLM base training.", "Calibration is to teach the factory and agents about my way of looking at quality.", "I score depth, point of view, stance and storytelling. If it is not there, my system will tell me. I learn in rounds of wrong. Sometimes it pains to really dig deeper to find the core. But once I nail something, then I can send creators creating."
