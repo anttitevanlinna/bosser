@@ -100,6 +100,8 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-08 08:34, on the two pictures with green and red arrows.) rather good. Based on session goal, what next?
 
+(In this thread, 2026-12-08 08:37, after Claude's five-line spine on the two pictures and the order of work: squint, edit pass, judges.) go
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

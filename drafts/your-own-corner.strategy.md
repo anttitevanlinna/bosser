@@ -60,7 +60,9 @@ CURRENT PICTURES (shown 19:50, one generator `scripts/papers/figure_corner_two.p
 
 Earlier note, kept for the record: nothing was drawn at first, he asked for the meaning first. The earlier metaphors (ring, sea chart, the five concepts in words) are set aside. If he confirms, these two acts are also the candidate spine of the text, which today mashes them (the loop sentence says "choose and encode" in one breath).
 
-## Spine on the two pictures (PROPOSAL, sent to him 2026-12-08 08:36, waiting for "go" or his fixes)
+## Spine on the two pictures (his "go", 2026-12-08 08:37)
+
+STATE 2026-12-08 09:00: the squint (`drafts/your-own-corner.squint.md`, v1, 38 rows, unconfirmed) and version F of the text (`drafts/your-own-corner.md`) are on the read copy, squint first, the two pictures at the head of each act. Rows and paragraphs match one to one. Waiting for his marks on the rows; rewrite only under marked rows; judges (three, against version D) after that. Version E is kept as `variants/e1-loop-six-parts.md`, the first pass of F as `variants/f1-two-pictures.md`.
 
 His verdict on the pictures, 08:34: "rather good. Based on session goal, what next?" Claude's answer: the goal is a paper that holds 85 to 90 in his own sentences; the pictures gave the spine; version E still mashes the two acts; so spine first, then text.
 
