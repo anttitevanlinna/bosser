@@ -121,3 +121,35 @@ What the judges agree on for v7:
 - 4.7 to 4.8: the "So" does not follow. The theory plan case shows a choice carried, not rounds of wrong; 4.8 borrows from 3.1. 4.7 reads as a summing-up aphorism and as self-praise ("from mediocre to standing out"); two judges would cut it, since 4.6 lands the point. Section 4 is heavy at eight rows.
 - One judge: "three laws per module" (4.4) against "one idea per module" (3.4), the reader cannot tell which holds.
 - Still there from v6: 1.3 says taste in the context window is enough and 2.3 implies it is not; sections 1 and 2 pose no question, so the turn at 3.1 is reported, not lived; 3.2 holds two definitions; "compound skill", "key beats", "4.4 against 4.3", "the idea in my strategy", "theory plan", "laws", "one map" are not parsed alone. Overclaims named: 3.1 "never fully right", 3.6 "every other check", 4.6 "the one the others are measured against" (needs the measure named in the body).
+
+## 2026-12-08, squint rounds four and five: v8, worked from the judges' open points without a hint
+
+His words (11:13): "No hint at this time, I think you might figure it out." Set-based: three variants against v7, then the merge against the winner. Same protocol, three blind Opus judges per round, rows only, order varied. Variants in `drafts/variants/squint-8*.md`.
+
+Round four. T = v7. U = v7 with the chain and close fixed (4.1 tied to the one idea, summing-up row folded, 5.1 ties rounds of wrong to the cohort, 5.6 hand-over). V = U with an opening question (1.1 "to find out if a model can create at my quality"), 1.3 "as far as", 2.1 without "compound skill". W = U with section 4 told as stance (the general, the map, no best practice handed over).
+
+| Squint | Frame | Narrative | POV | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| v7 (T) | 64 (56, 64, 66) | 50 (50, 50, 55) | 56 (54, 56, 57) | 48 (45, 48, 54) | 54 (52, 54, 54) | 57 (52, 57, 60) |
+| 8a (U) | 69 (62, 69, 70) | 57 (55, 57, 58) | 58 (55, 58, 58) | 50 (48, 50, 54) | 58 (58, 58, 60) | 64 (64, 64, 66) |
+| 8b (V) | 72 (64, 72, 72) | 63 (60, 63, 64) | 60 (57, 60, 60) | 52 (50, 52, 55) | 62 (58, 62, 62) | 68 (67, 68, 68) |
+| 8c (W) | 66 (66, 66, 74) | 54 (50, 54, 54) | 56 (56, 56, 57) | 62 (60, 62, 66) | 64 (60, 64, 66) | 58 (55, 58, 62) |
+
+All three judges build on 8b. All three would carry "louder than the average" and a softened "the average is the general" from 8c into 8b; two would carry the check on borrowed theory, two the "what stands out" line. 8c loses Narrative because the theory plan arrives before the cohort's complaint, and "your codebase" loses the L&D reader.
+
+Round five. X = 8b with those rows carried over, a bridge at 3.1, "half the modules" and "the idea I had set" at 3.5, the theory named at 4.4, 5.3 chained from 5.2, the general in 5.6.
+
+| Squint | Frame | Narrative | POV | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| 8d (X), now v8 | 72 (70, 72, 72) | 60 (60, 60, 60) | 65 (62, 65, 66) | 62 (60, 62, 63) | 66 (62, 66, 67) | 64 (64, 64, 65) |
+| 8b (V) | 66 (64, 66, 68) | 56 (56, 56, 58) | 64 (60, 64, 64) | 54 (52, 54, 55) | 58 (54, 58, 58) | 56 (55, 56, 56) |
+
+All three build on X, and prefer X's version of every row that differs (two prefer V's cleaner 4.7 wording merged with X's link; all three want V's "one correction at a time" back on 5.6, done in v8). Each run reads on its own level (8b scored 72/63/60/52/62/68 in round four and 66/56/64/54/58/56 in round five), so only gaps inside a run count. Against v7 over the two runs: Stance and Depth up most (about 14 and 12 points), Frame about 8.
+
+Open in v8 per the judges:
+- 5.5 ("Quality is "my quality"... I created a training factory in the end") restates the opening and stands between scale and the open ending. Two judges: let 5.5 say what "my quality" means by now (corrected, aimed at one idea, chosen against the general). It is his sentence, so his call.
+- Row 0 promises "insight" and section 3 never uses the word (one judge names this the biggest gain; two mention it).
+- 4.2 to 4.3: no bridge from "the model already supplies the general" into the cohort case.
+- 4.7: all the credit goes to the theory plan; the body must name the measure. 4.8: "so my learning sets the ceiling" is still a step.
+- 3.3: say in the row who rated, and that the gutted module scored higher. 4.1, 5.3 and 3.2 hold two claims. "catch", "asked cold", "rounds of wrong", "act of training", "library" are not parsed alone.
+- 1.1 to 1.3 (one judge): the question is answered two rows after it is asked.
