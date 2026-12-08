@@ -10,6 +10,8 @@ His words (17:08): "one more change. I wanted 2 pictures fo the graph factory. o
 
 What changed from v8: section 2 is two sections, "Quality: my taste, encoded" (rows 2.1 to 2.3, ending on the graph without the checks) and "Quality: my taste, applied" (rows 3.1 to 3.3, the same graph with the checks at 3.2). Row 2.3 is new and reads the first picture; its body uses his lines from edit pass two ("This is the factory as I would draw it. Strategy comes in from the left..."). Insight, amplification and scale are now sections 4, 5 and 6; their rows are unchanged. The two pictures share one geometry: `scripts/training-factory/figure_feedback.py` draws both (`figures/graph-plain.html` is Figure 1, `figures/proto-l.html` is Figure 2; the signal picture is Figure 3). Not rescored.
 
+His words (17:11), on the new drawing without the checks: "the original without was nicer. just give me that". So Figure 1 is the original graph picture again (`figures/fig1.html`, proto K, marker `[FIGURE 1]`), untouched; `figures/graph-plain.html` is kept in the repo and not used. Figure 2 is still the redraw with the checks.
+
 <!-- squint:start -->
 BET: My taste is what makes a creation look like me. The model already supplies the general. The factory encodes my taste and applies my taste, finds the one idea each module is for, and makes what I choose to bring forward louder than the average. Scale only follows.
 
@@ -25,7 +27,7 @@ BET: My taste is what makes a creation look like me. The model already supplies 
 ## 2 Quality: my taste, encoded
 2.1 My taste gets encoded into the system one correction at a time: the factory started as a way to turn a correction of mine into a rule.
 2.2 Less is more: each kind of text loads its own few rules, right when the model starts to write that text.
-2.3 The factory is a graph: strategy comes in, rules and taste sit in the middle with an edge to every part, and everything converges in the module library. [picture: the graph, without the checks]
+2.3 The factory is a graph: strategy comes in, rules and taste sit in the middle with an edge to every part, and everything converges in the module library. [picture: the graph as first drawn, Figure 1]
 
 ## 3 Quality: my taste, applied
 3.1 The rules work twice: the model writes with the rules, and the output is checked with the same rules.

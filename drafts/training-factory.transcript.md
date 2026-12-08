@@ -236,3 +236,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 11:44, after squint v8 and its scores:** "I'm feeling now is a suitable time to write the full text based on what you select as optimal. The opus scoring and I will see what I see."
 
 **Antti, 2026-12-08 17:08, on edit pass four:** "one more change. I wanted 2 pictures fo the graph factory. one without the ckecks. Second with the checks. maybe section 2 needs to actually split to 2."
+
+**Antti, 2026-12-08 17:11, on the new drawing of the graph without the checks:** "the original without was nicer. just give me that"
