@@ -8,11 +8,14 @@
 <!-- [PIC s1] -->
 <p>I said: "this is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window. this is at the heart of what I'm doing for the LLM with the factory."</p>
 <p>So the factory is the system that holds my taste for the model. It puts the right piece in front of the model at the moment the model needs it.</p>
-<h2>Quality: my taste, encoded and applied</h2>
+<h2>Quality: my taste, encoded</h2>
 <p>My taste gets encoded one correction at a time. The factory started with the compound skill: when I correct the model, the correction becomes a rule. Bit by bit it learned the essential rules from my feedback. Each comment is a potential source of better and more complete definitions of the rules and the taste. Today the majority of the control has been encoded into more than 300 rules on what a good training looks like mechanically. There are rules like that the material never refers to a classroom, or that there is no pep talk for students. Pretty much all of the pep talk sounds cheesy.</p>
 <p>Less is more. Three days after the compound skill, what loads at the start of every session went from about 572 lines to 93. Each kind of text has its own few rules: a lecture, an exercise, a slide, a prompt. They load right when the model starts to write that kind of text. The trick is curating your rules, context and even taste into format that you can apply with your agent.</p>
+<p>This is the factory as I would draw it. Strategy comes in from the left. Each training has a strategy that reminds the LLM of the real storyline. In the middle is one big node, rules and taste, with an edge to every part. Everything in the picture converges in the module library.</p>
+<!-- [GRAPH] -->
+<h2>Quality: my taste, applied</h2>
 <p>The rules work twice. I believed at first: "You, in a way, compel the right output by having the right stuff in the context." On 24 April I learned the other half. There is a word in our writing rules that is hard-banned. The rule was loaded into context. Claude used it twice in the third turn. When I dispatched three subagents in parallel, three of them used the same word. The grep pass caught each one. The LLM self-check did not. So the key is both: the model writes with the rules, and what comes out is checked with the same rules.</p>
-<p>Each type of failure has its own catch, and each catch goes back to the part that failed.</p>
+<p>Each type of failure has its own catch, and each catch goes back to the part that failed. It is the same picture, now with the checks.</p>
 <ul>
 <li>A wrong word: search finds it on every edit and fixes it.</li>
 <li>A broken rule: there's an eval system for rules. The model might create pep talk on the first go, but still another model comes in, flags it, and it gets removed or corrected, whichever is the right solution.</li>
@@ -29,7 +32,7 @@
 <p>The first measure of learning missed the point. In the autumn simulated students rated each module from 1 to 7. Then a copy of Module 7 was damaged on purpose: its key parts were taken out. The original scored 4.3. The damaged copy 4.4. Who saw that the rating could not tell them apart? Actually: the model figured that out. But I remember that maybe I flagged that results and what looks on the surface don't match.</p>
 <p>The redefinition that works is one idea per module. The simulated student gets one question, cold: "A colleague missed this module. In one or two sentences, what is the one idea from it they should not miss?" The measure is the share of students who state the idea in their own words. Asked on Module 7, 50% state the idea. Asked on the copy with the idea taken out, none.</p>
 <!-- [PIC s3] -->
-<p>Then the one idea showed where the factory was not aligned. On four of the eight modules the share was 21%, 17%, 8% and 4%. The students took home something else than the idea I had set for the module. Each training has a strategy that reminds the LLM of the real storyline, and here what the module taught and what the strategy said were two different things. Module 1 was at 17%, and went to 75% when its idea moved to my own wording.</p>
+<p>Then the one idea showed where the factory was not aligned. On four of the eight modules the share was 21%, 17%, 8% and 4%. The students took home something else than the idea I had set for the module. What the module taught and what the strategy said were two different things. Module 1 was at 17%, and went to 75% when its idea moved to my own wording.</p>
 <p>Every other check is now a guard rail around the one idea. It is a great example of how the measurement system itself has gone through so many updates until it starts to really calibrate right.</p>
 <h2>Amplification: what I choose to bring forward</h2>
 <p>The one idea is what I choose to bring forward in one module. Amplification is the factory making what I choose to bring forward louder than the average, through a whole training. Assume that the LLM output is gray and mediocre, maybe a bit too wordy. The core message gets lost into the sentences. Find the core claim, amplify that and dampen the rest.</p>

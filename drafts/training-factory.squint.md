@@ -4,7 +4,64 @@ His method (2026-12-06 15:14): "It only shows the header of the slide one per ro
 
 A row is the claim the paragraph makes, readable with the body hidden. Order of work: strategy, squint, pictures, bodies, judges. The block between the markers is put on the reading artifact above the text by `scripts/training-factory/artifact_build.py`.
 
-## Squint v8: the judges' open points, worked without a hint (2026-12-08, unconfirmed)
+## Squint v9: section 2 split around two pictures of the graph (2026-12-08, unconfirmed)
+
+His words (17:08): "one more change. I wanted 2 pictures fo the graph factory. one without the ckecks. Second with the checks. maybe section 2 needs to actually split to 2."
+
+What changed from v8: section 2 is two sections, "Quality: my taste, encoded" (rows 2.1 to 2.3, ending on the graph without the checks) and "Quality: my taste, applied" (rows 3.1 to 3.3, the same graph with the checks at 3.2). Row 2.3 is new and reads the first picture; its body uses his lines from edit pass two ("This is the factory as I would draw it. Strategy comes in from the left..."). Insight, amplification and scale are now sections 4, 5 and 6; their rows are unchanged. The two pictures share one geometry: `scripts/training-factory/figure_feedback.py` draws both (`figures/graph-plain.html` is Figure 1, `figures/proto-l.html` is Figure 2; the signal picture is Figure 3). Not rescored.
+
+<!-- squint:start -->
+BET: My taste is what makes a creation look like me. The model already supplies the general. The factory encodes my taste and applies my taste, finds the one idea each module is for, and makes what I choose to bring forward louder than the average. Scale only follows.
+
+# This is how a training factory works.
+0 The system is a factory to create quality, insight and amplification. Scale only follows.
+
+## 1 Creations that are looking like me
+1.1 I started in April to find out if a model can create at my quality: creations that look like me.
+1.2 What looks like me is my taste: what good is, what the one idea is, what the student must hear.
+1.3 The model creates like me as far as my taste sits in the model's context window. [picture: what the LLM drew without my taste]
+1.4 The factory is the system that holds my taste and loads the right part of my taste into the context window.
+
+## 2 Quality: my taste, encoded
+2.1 My taste gets encoded into the system one correction at a time: the factory started as a way to turn a correction of mine into a rule.
+2.2 Less is more: each kind of text loads its own few rules, right when the model starts to write that text.
+2.3 The factory is a graph: strategy comes in, rules and taste sit in the middle with an edge to every part, and everything converges in the module library. [picture: the graph, without the checks]
+
+## 3 Quality: my taste, applied
+3.1 The rules work twice: the model writes with the rules, and the output is checked with the same rules.
+3.2 Each type of failure has its own catch, and each catch goes back to the part that failed. [picture: the same graph, with the checks]
+3.3 What all the catches miss, I catch when I sample, and my catch becomes the next rule.
+
+## 4 Insight: the one idea
+4.1 The system holds my taste as I knew my taste at the time: co-working with the LLM, my first learnings and my first captured taste are not fully right.
+4.2 Co-working takes alignment and calibration: alignment is the factory aiming at what I mean, and calibration is a measure agreeing with my own judgement.
+4.3 The first measure of learning missed the point: a module with its key parts taken out was rated 4.4 out of 7, the whole module 4.3. [new picture: the two measures]
+4.4 The redefinition that works is one idea per module: asked cold, a student states the one idea in the student's own words.
+4.5 The one idea showed where the factory was not aligned: half the modules taught something other than the idea I had set for the module.
+4.6 Every other check is now a guard rail around the one idea.
+
+## 5 Amplification: what I choose to bring forward
+5.1 The one idea is what I choose to bring forward in one module; amplification is the factory making what I choose to bring forward louder than the average, through a whole training.
+5.2 The average is the general, and the model already supplies the general.
+5.3 In the summer a cohort said one training had too much material and too little structure.
+5.4 The theory, why the techniques work, was already in the training, carried as practice and said aloud by the trainer.
+5.5 I chose to bring the theory forward in a theory plan: one map for the whole training, and each module's place on the map.
+5.6 The factory carried the theory plan across the training, most of all into Modules 4, 5 and 6.
+5.7 With the theory plan, the training went from mediocre to the one the other trainings are measured against.
+5.8 What stands out is what I choose, amplified, so my learning sets the ceiling.
+
+## 6 From that follows scale
+6.1 I learn in rounds of wrong: the cohort's verdict in the summer was one round.
+6.2 Using a factory is an act of training: what I learn in a round, the factory keeps.
+6.3 What the factory keeps turns into correct examples, and correct examples make the next creation easier: the next two trainings each got a theory plan of their own.
+6.4 Scale follows from the library of correct examples: 200 people trained, a second factory at a customer.
+6.5 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
+6.6 In another domain the model supplies the general too, so a factory there starts where mine did: with the taste of the person the creations should look like, one correction at a time.
+<!-- squint:end -->
+
+# Earlier squints
+
+## Squint v8: the judges' open points, worked without a hint (2026-12-08, superseded)
 
 His words (11:13, after the v7 scores): "No hint at this time, I think you might figure it out."
 
@@ -24,7 +81,6 @@ Tried and left out of the rows: section 4 told as stance only (the general, the 
 
 Open after v8, per the judges (his to decide, his words are involved): row 5.5 restates the opening and stands between scale and the open ending; row 0 promises "insight" and section 3 never uses the word; 4.2 to 4.3 has no bridge into the cohort case; 4.7 gives the theory plan all the credit and needs the measure named in the body; 3.2 holds two definitions (he asked for that).
 
-<!-- squint:start -->
 BET: My taste is what makes a creation look like me. The model already supplies the general. The factory encodes my taste and applies my taste, finds the one idea each module is for, and makes what I choose to bring forward louder than the average. Scale only follows.
 
 # This is how a training factory works.
@@ -68,9 +124,6 @@ BET: My taste is what makes a creation look like me. The model already supplies 
 5.4 Scale follows from the library of correct examples: 200 people trained, a second factory at a customer.
 5.5 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
 5.6 In another domain the model supplies the general too, so a factory there starts where mine did: with the taste of the person the creations should look like, one correction at a time.
-<!-- squint:end -->
-
-# Earlier squints
 
 ## Squint v7: amplification told with the theory plan (2026-12-08, superseded)
 
