@@ -224,3 +224,7 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-07 19:42:** "ok. ok. Now getting there. See comments. I would like you to add really the full levels of quality system. now you only seem to mention rules and judges. tmux, scoring, student simulations."
 
 **Antti, 2026-12-08 08:30, on the pyramid as the picture of the levels:** "no. not pyramid. it is feedback per type of fail mode and feedbacks to find the core. Catch is per type. IMHO aligns with factory = graph picture. Could be an overlay or redraw with that aspect captured."
+
+**Antti, 2026-12-08 08:37:** "I think you could send the squint to Opus judges for scoring"
+
+**Antti, 2026-12-08 10:39, after the squint scores (today's squint 74/55/58/55/62; the "one idea" squint he had rejected 80/62/62/64/70):** "ok. let's bring back the one idea. We can build a narrative around it with claims. 1) coworking with LLM, initial learnings and captured taste is not fully right 2) alignment and calibration is what you need (define both in paragraph) 3) story: measuring learning missing the point 4) redefinition that works (feel free to add 5 +6 if needed)"

@@ -4,7 +4,61 @@ His method (2026-12-06 15:14): "It only shows the header of the slide one per ro
 
 A row is the claim the paragraph makes, readable with the body hidden. Order of work: strategy, squint, pictures, bodies, judges. The block between the markers is put on the reading artifact above the text by `scripts/training-factory/artifact_build.py`.
 
-## Squint v5: feedback per type of failure, and feedbacks to find the core (2026-12-08, unconfirmed)
+## Squint v6: the one idea is back, section 3 on his four claims (2026-12-08, unconfirmed)
+
+His four claims for the narrative around the one idea: "1) coworking with LLM, initial learnings and captured taste is not fully right 2) alignment and calibration is what you need (define both in paragraph) 3) story: measuring learning missing the point 4) redefinition that works (feel free to add 5 +6 if needed)".
+
+Facts for the bodies (agents-102, verified): the first student measure (31 October) logged enjoyment 1 to 7 and felt learnings matched against six intended learnings; on Module 7 the damaged copy scored 4.4 against 4.3 and lost under one learning hit (`curriculum/evals/loops/m7/README.md`: "the 1-7 mean is not a signal"). 1 November, commit 645ab4de "Teaching measure: one scalar per Agents 101 module (target stated cold)": "Target stated = the share of students who, asked cold, state the module's one target idea in their own words. It is the outcome; every other instrument ... is a guard rail around it." The target is the Big Idea read verbatim from his strategy file ("Wording changes come from the maintainer, never from this side."). The question: "A colleague missed this module. In one or two sentences, what is the one idea from it they should not miss?" Damaged copies: M1 75% to 4%, M7 50% to 0%, M4 83% to 50%. Baseline on the shipped text: M2 21%, M3 17%, M5 8%, M8 4%, M6 96%; "M1 rose from 17% when its Big Idea moved to the maintainer's wording (context paints the output), because that is what the module teaches"; "M5's page and the strategy file state different Big Ideas." (`curriculum/evals/teaching/README.md`).
+
+Definitions drafted by Claude for row 3.2, his to correct: alignment = the factory aims at what I mean (strategy, page and measure name the same one idea, in my words; his "the better it aligns with what you really need"); calibration = a measure agrees with my own judgement, tested where the answer is known (his "until it starts to really calibrate right").
+
+Rows 5 and 6 added by Claude: 3.5 (what the redefined measure showed about alignment) and 3.6 (every other check is a guard rail around the one idea). Row 1.2 names the three parts of taste again, as in v2, so sections 2, 3 and 4 are announced; flagged to him.
+
+<!-- squint:start -->
+BET: My taste is what makes a creation look like me. The factory encodes my taste and applies my taste, finds the one idea each module is for, and repeats each call of mine in every later run. Scale only follows.
+
+# This is how a training factory works.
+0 The system is a factory to create quality, insight and amplification. Scale only follows.
+
+## 1 Creations that are looking like me
+1.1 I started in April to build a system whose creations look like me.
+1.2 What looks like me is my taste: what good is, what the one idea is, what the student must hear.
+1.3 The model creates like me when my taste sits in the model's context window. [picture: what the LLM drew without my taste]
+1.4 The factory is the system that holds my taste and loads the right part of my taste into the context window.
+
+## 2 Quality: my taste, encoded and applied
+2.1 My taste gets encoded into the system one correction at a time: the factory started with the compound skill.
+2.2 Less is more: each kind of text loads its own few rules, right when the model starts to write that text.
+2.3 The rules work twice: the model writes with the rules, and the output is checked with the same rules.
+2.4 Each type of failure has its own catch, and each catch goes back to the part that failed. [picture: the graph, redrawn with the feedback]
+2.5 What all the catches miss, I catch when I sample, and my catch becomes the next rule.
+
+## 3 Insight: the one idea
+3.1 Co-working with the LLM, my first learnings and my first captured taste are never fully right.
+3.2 Co-working takes alignment and calibration: alignment is the factory aiming at what I mean, and calibration is a measure agreeing with my own judgement.
+3.3 The first measure of learning missed the point: a module with the key beats taken out scored 4.4 against 4.3. [new picture: the two measures]
+3.4 The redefinition that works is one idea per module: asked cold, a student states the one idea in the student's own words.
+3.5 The one idea showed where the factory was not aligned: most modules taught something other than the idea in my strategy.
+3.6 Every other check is now a guard rail around the one idea.
+
+## 4 Amplification: one call of mine, every later run
+4.1 The quality system finds the issue, and the model reaches for the default solution.
+4.2 The excellent solution often takes my call: signal for the student.
+4.3 My call becomes a rule, and every later run applies the rule.
+4.4 So my learning sets the ceiling, and rounds of wrong are how I learn.
+
+## 5 From that follows scale
+5.1 Using a factory is an act of training: every round teaches the factory more of my taste.
+5.2 Correct examples make the next creation easier.
+5.3 Scale follows from the library of correct examples: 200 trained, a second factory.
+5.4 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
+<!-- squint:end -->
+
+Not touched in v6, from the judges' read of v5: 1.3 still says taste in the context window is enough and no row takes that back; section 4 restarts and 4.3 repeats 2.5; scale has no setup before section 5; the close circles back.
+
+# Earlier squints
+
+## Squint v5: feedback per type of failure, and feedbacks to find the core (2026-12-08, superseded)
 
 His words: "it is feedback per type of fail mode and feedbacks to find the core. Catch is per type." Claude's split of that sentence over his sections: catch per type is Quality (section 2), the feedbacks to find the core are Insight (section 3). The picture is the graph redrawn (`scripts/training-factory/figure_feedback.py`, `figures/proto-l.html`): five loops, one per type of failure, each back to the part that failed; what all of them miss comes back through him as the next rule; a second feedback in the colour of strategy reads what came out and goes back to strategy and taste.
 
@@ -17,7 +71,6 @@ Mapping, from the repo (unconfirmed by him):
 - What all of these miss: him, sampling; rules and taste.
 - To find the core: what simulated students say they got in their own words; scores on the story (frame, narrative, point of view, stance, depth); his own picks between two versions. These land in the strategy of the training, in the taste judge and in taste.
 
-<!-- squint:start -->
 BET: My taste is what makes a creation look like me. The factory encodes my taste and applies my taste, catches each type of failure with its own feedback, reads what came out to find the core, and repeats each call of mine in every later run. Scale only follows.
 
 # This is how a training factory works.
@@ -55,9 +108,11 @@ BET: My taste is what makes a creation look like me. The factory encodes my tast
 5.2 Correct examples make the next creation easier.
 5.3 Scale follows from the library of correct examples: 200 trained, a second factory.
 5.4 Quality is "my quality": by creating a factory that encodes and guardrails to my taste, I created a training factory in the end.
-<!-- squint:end -->
 
-# Earlier squints
+
+After v5 (2026-12-08): three Opus judges scored the squint (see `training-factory.scores.md`): v5 74/55/58/55/62, Flow 68; the rejected v2 80/62/62/64/70, Flow 70. His answer, 10:39: "ok. let's bring back the one idea. We can build a narrative around it with claims. 1) coworking with LLM, initial learnings and captured taste is not fully right 2) alignment and calibration is what you need (define both in paragraph) 3) story: measuring learning missing the point 4) redefinition that works (feel free to add 5 +6 if needed)"
+
+
 
 ## Squint v4: his second round of comments, and the full levels of the quality system (2026-12-07, superseded)
 
