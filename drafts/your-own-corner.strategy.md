@@ -60,6 +60,22 @@ CURRENT PICTURES (shown 19:50, one generator `scripts/papers/figure_corner_two.p
 
 Earlier note, kept for the record: nothing was drawn at first, he asked for the meaning first. The earlier metaphors (ring, sea chart, the five concepts in words) are set aside. If he confirms, these two acts are also the candidate spine of the text, which today mashes them (the loop sentence says "choose and encode" in one breath).
 
+## Spine on the two pictures (PROPOSAL, sent to him 2026-12-08 08:36, waiting for "go" or his fixes)
+
+His verdict on the pictures, 08:34: "rather good. Based on session goal, what next?" Claude's answer: the goal is a paper that holds 85 to 90 in his own sentences; the pictures gave the spine; version E still mashes the two acts; so spine first, then text.
+
+1. The model learns the industry's best practice. The red arrow comes in whether you act or not, and every competitor gets the same.
+2. You teach the model your company. The green arrow is your act, and it makes the model correct by your rules.
+3. What you taught, the next model learns. Teaching is needed and it is not yet a corner. The hinge between the two pictures (his heading: "Then the bitter lesson arrives to spoil the party").
+4. You make the choice with the model. It veers to the known, you steer it to the not formed. This is "my quality".
+5. Only the customers tell if what you formed is value. Then it is known, and you choose again.
+
+Order of work after his yes: (a) a squint, one claim per paragraph, on top of the read copy for him to mark (the method that worked on the factory paper: each row answers the "then what?" of the row before, one claim per row, positive form, descriptive words, no detail of Claude's promoted to a key point); (b) one edit pass under the rows that hold, picture 1 where act one begins and picture 2 where act two begins, the old round map out of the doc; (c) three judges against version D; (d) the publish gates of the article skill.
+
+How version E's parts sort (little moves, mostly re-pointing): picture 1 holds "The model has read the field" (row 1) and "Go learn our company" (row 2); the bitter lesson part is the hinge (row 3); picture 2 holds "It is 'my quality'" (row 4), "Only the customers can really judge" and "You have to keep moving" (row 5). The yarn "what remains?" is answered twice: what you teach remains for a while, what you form is renewed by choosing.
+
+Thin spot: act two has the least lived material. Do NOT ask him for a story. Candidates already in his words: the rubric exchange and "Default solution != really excellent solution" (in E); "What I still do that factory cannot: I challenge the model... I keep kicking"; and this picture session itself (transcript, 5 to 7 December): the model drew a ring ("just parroting what other pictures have done"), then a borrowed sea chart ("not feeling this"), and the two plain pictures came from his own head. That is the model veering to the common and him steering it to form, in his own messages.
+
 ## How his strategies and yarns work (read 2026-12-05)
 
 Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One loop, four yarns", "The Storyline", "The mood arc"), `content-strategy-agentic-engineering-101.md` ("The correlation at the heart of the training", "Beliefs the training forms", "Mood arc"), and `agents-102/curriculum/evals/teaching/red-yarn/` (README, yarn-theory, ae101-spine, ae101-yarn).

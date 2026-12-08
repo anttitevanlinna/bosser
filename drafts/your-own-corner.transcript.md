@@ -98,6 +98,8 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-07 19:45, after seeing two passes of both pictures.) second let model in better. it is simpler for laoyt. make the let model in arrow green. Then add from right a red arrow for model learning the industry best practise.
 
+(In this thread, 2026-12-08 08:34, on the two pictures with green and red arrows.) rather good. Based on session goal, what next?
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.
