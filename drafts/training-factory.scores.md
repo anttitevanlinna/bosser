@@ -101,3 +101,23 @@ What the judges agree on for v6:
 - The close circles back to "I created a training factory in the end" and nothing hands the concept to the reader: what plays "my taste" and "the one idea" in their own domain.
 - 3.2 makes two claims (the two definitions he asked for); 3.1 arrives unprepared after a confident section 2 (one judge); "alignment" is used only once after it is defined.
 - Not parsed alone: "compound skill", "key beats", "4.4 against 4.3" (which scale), "signal for the student", "200 trained, a second factory". Overclaims named: 1.3, 3.6 ("every other check"), 4.4 ("sets the ceiling").
+
+## 2026-12-08, squint round three: v7 (amplification told with the theory plan) against v6 and v2
+
+His hint (11:05): "amplified. The best story is my work to create the theory plan and intermix that into ae-101 - esp modules 4,5,6 but across. See the git history. It is really the representative story of "mediocre" to stand out for stuff I choose to bring forward." Same protocol, three blind Opus judges, rows only, order varied. Files: squint-T.md (v7), squint-R.md (v6), squint-M.md (v2). v7 and v6 are the same through section 3; they differ in sections 4 and 5.
+
+| Squint | Frame | Narrative | POV | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| v7 (T) | 72 (62, 72, 74) | 63 (56, 63, 64) | 64 (62, 64, 70) | 58 (55, 58, 64) | 64 (56, 64, 66) | 64 (52, 64, 66) |
+| v6 (R) | 66 (63, 66, 70) | 52 (50, 52, 55) | 52 (52, 52, 56) | 52 (50, 52, 55) | 52 (50, 52, 58) | 57 (56, 57, 62) |
+| v2 (M) | 60 (58, 60, 67) | 46 (44, 46, 55) | 50 (44, 50, 56) | 50 (50, 50, 59) | 48 (44, 48, 61) | 48 (44, 48, 63) |
+
+This run reads everything lower than round two (v6 was 74/68/66/64/68/66 there), so compare inside the run: v7 is above v6 on every dimension, by 6 to 12 points. Two of three judges would build on v7, one on v2 (the same judge scored v7 lowest on Flow, 52).
+
+What the judges agree on for v7:
+- Section 4 is now "the only place in any of the three squints where a reader sees the author decide something on a dated case", told in order (cohort, diagnosis, choice, carry, result), and the case returns in 5.2. That carries POV and Depth.
+- The close is the biggest open gain (all three): 5.4 restates row 0 ("I created a training factory in the end") where the shape asks for an open forward ending. The idea ready to hand over is 4.8 plus 5.1: my learning sets the ceiling, and using the factory trains me.
+- 3.6 to 4.1 is still a break: "what I choose to bring forward" is not tied to "the one idea", and 4.1 restates the section heading.
+- 4.7 to 4.8: the "So" does not follow. The theory plan case shows a choice carried, not rounds of wrong; 4.8 borrows from 3.1. 4.7 reads as a summing-up aphorism and as self-praise ("from mediocre to standing out"); two judges would cut it, since 4.6 lands the point. Section 4 is heavy at eight rows.
+- One judge: "three laws per module" (4.4) against "one idea per module" (3.4), the reader cannot tell which holds.
+- Still there from v6: 1.3 says taste in the context window is enough and 2.3 implies it is not; sections 1 and 2 pose no question, so the turn at 3.1 is reported, not lived; 3.2 holds two definitions; "compound skill", "key beats", "4.4 against 4.3", "the idea in my strategy", "theory plan", "laws", "one map" are not parsed alone. Overclaims named: 3.1 "never fully right", 3.6 "every other check", 4.6 "the one the others are measured against" (needs the measure named in the body).
