@@ -249,3 +249,43 @@ The judges returned summaries only (their report files could not be written), so
 
 Proposed next gain (sent to him, waiting for his hint): one squint pass, no new material. Hold the answer back (the opening asks; "it actually is two things" arrives at the hinge, after the bitter lesson has taken the rules). At the hinge say which of the rules the next model learns and which stay ("So which of the two are my rules?" from version D returns, with the "no model release" line). Techniques spread, one line where each claim stands. Say the words the rows lean on: the fundamentals, the not formed, the pattern by week 3, the switch. Then score the new squint against K and a squint of version D.
 
+## 2026-12-08, squint round two: the answer held back, against the squint of version D
+
+His "OK." (11:45) to the proposed next gain. Same protocol: three blind Opus judges, rows only, four squints in one context, reading order varied (KPRS, SRPK, RKSP). Pack: `drafts/your-own-corner.variants/squint-judge-pack-round2.md`.
+
+- K: squint v1 as it stood (the answer in row 0.4).
+- P: a squint of version D, one row per paragraph (`variants/squint-p-of-version-d.txt`). Sections only, no acts.
+- R: two acts; the opening only asks; the two views, "I have tried the map" and "So which of the two are my rules?" return at the turn; "it is two things" closes act one; techniques intermixed; the rubric exchange carries "own the yardstick"; "What would change my mind" back in the close (`variants/squint-r-two-views-at-the-turn.txt`).
+- S: as R without the two views: the rules question is answered in act two on the two sides of picture 2 (`variants/squint-s-no-two-views.txt`).
+
+| Squint | Frame | Narrative | Point of view | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| R, two views at the turn (median) | 74 | 74 | 77 | 74 | 76 | 72 |
+| R, judges one by one | 72, 80, 74 | 70, 78, 74 | 78, 77, 75 | 74, 81, 73 | 70, 76, 76 | 70, 72, 72 |
+| S, no two views (median) | 73 | 70 | 75 | 72 | 70 | 66 |
+| S, judges one by one | 66, 76, 73 | 63, 72, 70 | 76, 75, 75 | 71, 80, 72 | 64, 70, 73 | 61, 66, 69 |
+| P, squint of version D (median) | 66 | 68 | 70 | 72 | 74 | 58 |
+| P, judges one by one | 66, 66, 62 | 72, 68, 65 | 76, 70, 68 | 72, 76, 64 | 74, 74, 68 | 64, 58, 55 |
+| K, squint v1 (median) | 63 | 54 | 68 | 58 | 55 | 52 |
+| K, judges one by one | 55, 70, 63 | 50, 56, 54 | 68, 68, 66 | 58, 66, 58 | 52, 64, 55 | 48, 60, 52 |
+
+Reading:
+
+- All three judges build on R. R is first on every dimension and is the first skeleton of this paper that beats version D's: +8 Frame, +6 Narrative, +7 Point of view, +2 Stance, +2 Depth, +14 Flow over P.
+- K scores lower here than in the first round (70/66/76/71/72/64) because better squints stand beside it. Numbers compare inside a round, not across rounds. Version D's text scored 80/77/86/81/82 while its squint scores 66/68/70/72/74, so a text runs above its squint.
+- Where the turn sits (judges' words): K "at 0.4, told"; P "4.5 to 5.3, lived through"; R "3.3 is asked, lived through in section 4, and answered at 5.3", "lived through and then named"; S "the rules question waits ten rows for an answer" across the act border.
+- The two acts carry the paper better than sections alone: "P keeps R's turn but loses the second act's development"; P's "7.4 argues a neighbouring thesis about governance" (the "Digital, agile, cloud" paragraph).
+- All three: add version D's return, "I am back at the first answer, and the local knowledge is not the map: the local knowledge is my quality and the evidence", before R's close. "The best single return across all four squints."
+
+Smallest moves named for R, and what squint v2 does with them (see `drafts/your-own-corner.squint.md`):
+
+1. Why a rule that says what good is survives the next model when a map does not; how a method a competitor could claim yields a quality a competitor cannot; which side of the choice the rules stand on. v2: rows 5.4 and 6.4.
+2. What "the choice" in the first row of act two is a choice between. v2: row 6.1.
+3. Why being back at the fundamentals sends a business to teaching the model (1.7 to 2.1). v2: row 2.1 answers the competitor test.
+4. Why the two views come up after "My rules too?" (3.3 to 3.4). v2: "two views on what to teach".
+5. One judge: the closing line closes the question the row before opened. Left in his own order.
+
+Rows flagged in R: cannot be parsed alone 3.3, 5.5 ("it actually is"), 6.3 ("the easy one"); two claims 6.8, 7.3, 7.4; overclaims 2.1 ("nobody's model"), 5.4 ("anyone", his line, scoped by "so far"). Fixed in v2 except 3.3 (his question) and 5.4.
+
+Squint v2 = R with these fixes, 55 rows. Not scored again as rows; the text written under v2 (version G) is scored against version D next.
+
