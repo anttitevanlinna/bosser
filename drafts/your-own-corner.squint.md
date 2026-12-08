@@ -6,6 +6,14 @@ A row is the claim the paragraph makes, readable with the body hidden. Row rules
 
 Order of work: spine (his "go", 2026-12-08 08:37), squint, his marks, one edit pass under the rows that hold, judges. The block between the markers is what sits on the read copy above the text.
 
+## RETIRED 2026-12-08 18:25: squints v2 and v3 overreached
+
+His words after reading version H (the text written row by row under squint v3): "way too long. like twice anybody bothers to read. this is about the 2 pictures. Not about trainings. trainings can be kind of 1 or 2 paragrapsh." "go back to the very original brief that started the session." "I know I gave ok to write the squint. But that had overreached very badly".
+
+What went wrong (Claude's reading): the squint grew from the five-line spine to 57 rows because every "the reader does not get X" from a judge became a new row and then a new paragraph. The judges were being fed, not his brief. The live text is no longer written under these rows; it is the short version J (`drafts/your-own-corner.md`, about 1,150 words), built on his 5 December brief and his own telling of the two pictures. Everything below is kept as a record only. No squint stands on the read copy.
+
+Fence from now on (Claude's proposal, not yet confirmed by him): the 5 December brief and the two pictures decide what belongs. A judge's point gets in only by replacing a sentence, never by adding one. Length stays around 1,000 words.
+
 ## Squint v3: the rule that is a choice in, the rubric exchange out (2026-12-08 evening, UNCONFIRMED by him)
 
 The block between the markers is now squint v3: 56 rows, one per paragraph of version H of the text (`drafts/your-own-corner.md`). On the read copy the text stands alone in the first tab and the squint stands above the marked text in the second tab. v3 is squint v2 with these changes, all from the round where three judges read three versions of the text side by side (see `your-own-corner.scores.md`):

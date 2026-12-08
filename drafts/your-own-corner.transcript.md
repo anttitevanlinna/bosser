@@ -110,6 +110,12 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-08 17:02, after version G scored above version D and Claude asked whether the 2 December rule against magic numbers may stand as the rule that is a choice.) Ok. I'm starting to feel it is time to render a full version. I'm just worried with this long squint, it would be very long. maybe too long?
 
+(In this thread, 2026-12-08 18:23, after reading version H, 2,160 words, on the read copy.) way too long. like twice anybody bothers to read. this is about the 2 pictures. Not about trainings. trainings can be kind of 1 or 2 paragrapsh.
+
+(In this thread, 2026-12-08 18:25.) go back to the very original brief that started the session.
+
+(In this thread, 2026-12-08 18:25.) I know I gave ok to write the squint. But that had overreached very badly
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.
