@@ -228,3 +228,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 08:37:** "I think you could send the squint to Opus judges for scoring"
 
 **Antti, 2026-12-08 10:39, after the squint scores (today's squint 74/55/58/55/62; the "one idea" squint he had rejected 80/62/62/64/70):** "ok. let's bring back the one idea. We can build a narrative around it with claims. 1) coworking with LLM, initial learnings and captured taste is not fully right 2) alignment and calibration is what you need (define both in paragraph) 3) story: measuring learning missing the point 4) redefinition that works (feel free to add 5 +6 if needed)"
+
+**Antti, 2026-12-08 11:05, on what gets amplified (section 4):** "amplified. The best story is my work to create the theory plan and intermix that into ae-101 - esp modules 4,5,6 but across. See the git history. It is really the representative story of "mediocre" to stand out for stuff I choose to bring forward."
