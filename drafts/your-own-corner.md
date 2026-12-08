@@ -70,6 +70,8 @@ Take the method first. There is actually quite little to defend here. What I hav
 
 The rules are something else. They are not a map of how the work flows. They say what a good training looks like, and every one of them is a choice. That is the first view: the outcome, the examples, the feedback.
 
+Take one. A prompt in my training asks for a reply "in 3–5 lines". The replies ran long, so my agent proposed "in under 120 words", and measured that it worked. I said: "lines is easier to grasp for students. not better like this." "I would like to avoid those 'magic numbers'." "the point is actually to maximize signal for student. Not about the word counts directly." The rule now reads: a length ask serves the student's signal, no magic numbers.
+
 A map and a method the next model can pick up. No model release so far has told anyone what good means in your company. That part is yours to define.
 
 So what remains is not one thing. It actually is two things. It is an act of letting the model inside your company and really helping the model to know your company. But then right after that, or even concurrently to that, it is an act of getting the model to make a choice with you.
@@ -90,17 +92,13 @@ My method stands on the left. My rules, the choices, point to the right.
 
 The model wants to make the easy one. So you steer the model continuously, that it does not veer to the common, that it does not veer towards the conventional, but that the model makes the unconventional choice, that the model explores the unknown, and that the model forms rather than just replicates. And that is an act of really making choices.
 
-Steering has two instruments. A check protects the floor: every name appears in the source, every claim cites evidence or admits the gap. Not enough. Two mails both stay grounded. One is forgettable. The other makes the reader act. Groundedness protects the floor. Steering raises the ceiling.
+Steering has two instruments. A check protects the floor: every name appears in the source, every claim cites evidence or admits the gap. Not enough. Two mails both stay grounded. One is forgettable. The other makes the reader act. Steering raises the ceiling.
 
 Maybe the core learning is that the core activity is encoding your own taste and your own choices and your own will, encoding that, calibrating that, making that available for the model to easily take on.
 
 Differentiation doesn't come out of thin air. Alignment and calibration with style doesn't come out of thin air. There's an amount of human input that needs to come in, and that is probably more golden than what the model thinks. But then all the human input that comes in actually gets multiplied by the model.
 
 What I still do that factory cannot: I challenge the model. The model tries to find interesting stuff and often fumbles. I keep kicking for higher quality.
-
-The agent scored the first version of this paper and asked for my own failure on the page. I asked: "Is that a rubric requirement or your thinking?" It was both. I said: "Saying something that specific as dimension requirement is a smell to me. Fix the rubric to be more general based on material you have available. Re-score."
-
-You do not disappear from this system. You move one level up: you design the loop and own the yardstick.
 
 Default solution != really excellent solution.
 
@@ -116,7 +114,7 @@ The missing evidence is local. No document holds it because, until the run, ther
 
 My own run, with my own customers. Around 500 people have been through my training programmes. I've personally trained about 100 of them. The pattern is consistent. Week 2: scepticism, curiosity, first working agent. Week 3: unprompted building. People discover their own high-value processes.
 
-Nobody told them to. They could suddenly see it. The curiosity was always there before. The practical "how" was the gap. Not from an assessment. From people trying to do real things.
+Nobody told them to. They could suddenly see it. Not from an assessment. From people trying to do real things.
 
 Without customer contact, agents build your guesses faster. Agents build them in days, and the team ships them before any customer can say a guess was wrong. So a team that does not talk with its customers every week should start there, before agents. Book the interviews, sit in on support calls, read what customers did last month. That sells less of my training. It is still where to start.
 
@@ -131,6 +129,8 @@ What you teach remains until the next model learns it. What you form remains as 
 I choose and encode what is mine, the model amplifies it, the customers judge it, the next model moves the line, and I choose again.
 
 I have my own differentiation and my own corner that I want to defend in all my public work. But I've played football for my whole youth. You cannot stay in the same good spot all the time. The defence would always come and mark you. So, you have to keep moving. Procedure has to be ever-evolving.
+
+### Does the bitter lesson work all the way?
 
 What would change my mind: agents that start deciding well, choosing the outcome and reading a no as clearly as a yes. Then the question of what each of us is for opens again.
 

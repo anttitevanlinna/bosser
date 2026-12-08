@@ -106,6 +106,10 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-08 11:03, after Claude's note on two placements for the Agents 101 lines.) send to scoring like the other thread did
 
+(In this thread, 2026-12-08 11:45, to Claude's proposed next gain after the first squint scores: hold the answer back, bring "which of the two are my rules?" back at the turn, the technique lines intermixed, the missing words said.) OK.
+
+(In this thread, 2026-12-08 17:02, after version G scored above version D and Claude asked whether the 2 December rule against magic numbers may stand as the rule that is a choice.) Ok. I'm starting to feel it is time to render a full version. I'm just worried with this long squint, it would be very long. maybe too long?
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

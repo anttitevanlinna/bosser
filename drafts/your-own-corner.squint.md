@@ -6,7 +6,18 @@ A row is the claim the paragraph makes, readable with the body hidden. Row rules
 
 Order of work: spine (his "go", 2026-12-08 08:37), squint, his marks, one edit pass under the rows that hold, judges. The block between the markers is what sits on the read copy above the text.
 
-## Squint v2: the answer held back, the two views at the turn (2026-12-08, scored, UNCONFIRMED by him)
+## Squint v3: the rule that is a choice in, the rubric exchange out (2026-12-08 evening, UNCONFIRMED by him)
+
+The block between the markers is now squint v3: 56 rows, one per paragraph of version H of the text (`drafts/your-own-corner.md`). On the read copy the text stands alone in the first tab and the squint stands above the marked text in the second tab. v3 is squint v2 with these changes, all from the round where three judges read three versions of the text side by side (see `your-own-corner.scores.md`):
+
+- New row 5.4, the rule against magic numbers (his words of 2026-12-02, agents-102 `curriculum/taste-notes.md`): the rule that is a choice. His "Ok." of 17:02 is read as yes to using it. The row is Claude's summing up of his exchange.
+- Rows 6.10 (the rubric exchange) and 6.11 (design the loop and own the yardstick) are out. Two of three judges cut the exchange, and all three hear the yardstick line as consultancy talk.
+- Rows 8.5 to 8.7 stand under a heading of their own as section 9, "Does the bitter lesson work all the way?" (his words, from the paragraph under the heading). All three judges keep that heading.
+- Rows 4.3 and 7.2, added after version G was scored, were scored in that round inside versions Q and R.
+
+Squint v2 as it stood when version G was scored is in git at commit e8122a4.
+
+## Squint v2: the answer held back, the two views at the turn (2026-12-08, scored; the base of v3)
 
 His "OK." (11:45) to Claude's proposal after the first scoring: hold "it is two things" back until the bitter lesson has taken the rules, bring "which of the two are my rules?" back at that turn, put the technique lines where each claim stands, say the missing words. 57 rows (55 when scored; two rows added after the text scoring, see below). The spine he said "go" to and the two pictures stay; what version D had at the turn (the two views, "I have tried the map", "So which of the two are my rules?", the rubric exchange, "What would change my mind", "back at the first answer") is back inside the two acts.
 
@@ -60,8 +71,9 @@ BET: When the model learns every field, the first answer is the local knowledge,
 5.1 So which of the two are my rules?
 5.2 My method is traditional guardrailing that a competitor could claim.
 5.3 My rules are not a map of how the work flows: every rule says what a good training looks like, and every rule is a choice.
-5.4 The map and the method the next model learns; what good means in your company no model release so far has told anyone, and that part is yours to define.
-5.5 So what remains is two things: letting the model inside your company, and then getting the model to make a choice with you.
+5.4 One rule shows the choice: my agent measured that a word count worked, and I chose lines, because a length ask serves the student's signal.
+5.5 The map and the method the next model learns; what good means in your company no model release so far has told anyone, and that part is yours to define.
+5.6 So what remains is two things: letting the model inside your company, and then getting the model to make a choice with you.
 
 ## ACT TWO: Then choose where it goes [picture 2]
 
@@ -75,10 +87,8 @@ BET: When the model learns every field, the first answer is the local knowledge,
 6.7 The core activity is encoding my own taste, my own choices and my own will.
 6.8 The human input is the golden part, and the model multiplies the human input.
 6.9 I challenge the model and keep kicking for higher quality.
-6.10 The agent that scored this paper asked for my own failure on the page, and I had the rubric fixed and the paper scored again.
-6.11 So I design the loop and own the yardstick.
-6.12 The model lands on the default solution, and the really excellent solution takes my choice.
-6.13 So the quality is "my quality".
+6.10 The model lands on the default solution, and the really excellent solution takes my choice.
+6.11 So the quality is "my quality".
 
 ### 7 Only the customers can really judge
 7.1 My quality can be wrong, and only the customers can judge what is value and what is phantasy.
@@ -94,16 +104,18 @@ BET: When the model learns every field, the first answer is the local knowledge,
 8.2 What you teach remains until the next model learns it, and what you form remains as long as you keep choosing: that is the corner.
 8.3 The loop: I choose and encode what is mine, the model amplifies, the customers judge, the next model moves the line, and I choose again.
 8.4 I cannot stay in the same good spot: you have to keep moving.
-8.5 What would change my mind: agents that start deciding well, choosing the outcome and reading a no as clearly as a yes.
-8.6 How far the bitter lesson goes is unknown, and we find a way to carry on.
-8.7 Strategy has always been choice and knowing your core: teach your AI to amplify your core.
+
+### 9 Does the bitter lesson work all the way?
+9.1 What would change my mind: agents that start deciding well, choosing the outcome and reading a no as clearly as a yes.
+9.2 How far the bitter lesson goes is unknown, and we find a way to carry on.
+9.3 Strategy has always been choice and knowing your core: teach your AI to amplify your core.
 <!-- squint:end -->
 
-## Added after version G was scored (2026-12-08, not scored yet)
+## Added after version G was scored (2026-12-08; scored in the three-version round)
 
 - Row 4.3, from his signed story in `lectures/access-is-not-absorption.md`: "On the first workshop day, most of them refined that map together. People had fun, and bit by bit they learned how it works. On the second day a smaller group redesigned the flow." The mappers learned; "The leadership had not done the analysis. People they trusted had." For the judges' point that the reader does not see what choosing looks like for the leader.
 - Row 7.2, from his article *For innovators*: "I've tried telling the future a few times. 5 years ago I was wrong. I was thinking product thinking would be a super-big movement. It was just another trend." For the judges' point that no judgement from outside is shown overturning one of his choices.
-- Still open, asked 12:25: a rule that is a choice (candidate: the 2 December taste note against magic numbers in prompts).
+- The rule that is a choice, asked 12:25, his "Ok." 17:02: the 2 December taste note against magic numbers in prompts, now row 5.4.
 
 ## What the judges still name on v2's parent (variant R)
 

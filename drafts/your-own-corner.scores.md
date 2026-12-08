@@ -320,3 +320,53 @@ Removal test: the rubric exchange "mostly fails" for two judges ("about challeng
 
 What version D has that G lacks (judges): a barer turn with no picture announcing two things; plainer prose without the slide lines; a final section headed with the open question; one judge would keep "Digital, agile, cloud" if it were argued.
 
+
+## 2026-12-08 evening, three versions side by side (P, Q, R), and version H
+
+His message at 17:02: "Ok. I'm starting to feel it is time to render a full version. I'm just worried with this long squint, it would be very long. maybe too long?" The text was 2,176 words in 57 short paragraphs, six A4 pages with both pictures (11.5 pt serif, margins 24 and 26 mm). So the length was already in range, and the question for the judges became which passages earn their place.
+
+Three blind Opus judges on rubric version 2, three versions in one context, reading order varied (P Q R, R P Q, Q R P), pictures described in brackets. Pack: `variants/text-judge-pack-pqr.md`.
+
+- P = version G as scored in the morning (`variants/g1-scored.md`).
+- Q = G plus the three passages added for the morning judges' gaps: the two workshop days, "5 years ago I was wrong" (product thinking), and the rule against magic numbers (`variants/q1-scored.md`, 2,258 words).
+- R = Q with Claude's cuts (the rubric exchange with the yardstick line, the two mails with "Groundedness protects the floor", "Precision does not come from more prompting...", "The curiosity was always there before...", "Their answer is the evidence...") and a heading "Does the bitter lesson work all the way?" above the last three paragraphs (`variants/r1-scored.md`, 2,130 words).
+
+| | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|
+| P, median | 74 | 70 | 75 | 76 | 71 |
+| P, judges one by one | 74, 73, 75 | 68, 70, 71 | 70, 75, 77 | 70, 77, 76 | 72, 71, 71 |
+| Q, median | 78 | 75 | 83 | 80 | 76 |
+| Q, judges one by one | 78, 80, 78 | 71, 75, 76 | 80, 83, 84 | 76, 83, 80 | 76, 77, 74 |
+| R, median | 78 | 74 | 79 | 75 | 73 |
+| R, judges one by one | 78, 78, 74 | 72, 76, 74 | 77, 82, 79 | 72, 82, 75 | 73, 75, 70 |
+
+All three would publish Q as the base, with a few cuts and R's heading. Q leads P by 4 on Frame, 5 on Narrative, 8 on Point of view, 4 on Stance and 5 on Depth. Claude's cuts cost points on Point of view, Stance and Depth: several of the cut lines carry an argument (the two mails make floor and ceiling checkable; "Their answer is the evidence" sets up "my quality, and the evidence" in the close). P scored 76/68/76/76/77 in the morning round and 74/70/75/76/71 here, so the scale held within a few points. The bar of 85 to 90 is five to ten points above Q.
+
+Passage by passage (keep or cut, judges J1, J2, J3):
+
+| Passage | J1 | J2 | J3 | In version H |
+|---|---|---|---|---|
+| The two workshop days | keep | keep | keep | in |
+| The rule against magic numbers | keep, "the most important passage" | keep, "the paper's best evidence" | keep, "the paper's central distinction rests on it" | in |
+| "5 years ago I was wrong" (product thinking) | keep, "only just" | keep | cut, a forecast error under a claim about quality | in |
+| The two mails | keep | keep, without "Groundedness protects the floor" | keep | in, without that sentence |
+| The rubric exchange | cut | cut | keep, trim the coda | out |
+| "You do not disappear... own the yardstick" | cut | cut or rewrite | trim, "consultancy register" | out |
+| "Precision does not come from more prompting..." | keep | keep | cut | in |
+| "The curiosity was always there before. The practical 'how' was the gap." | cut | cut | keep | out |
+| "Their answer is the evidence. The plan is still the hypothesis." | keep | first sentence only | keep | in |
+| Heading "Does the bitter lesson work all the way?" | keep | keep | keep | in |
+
+Version H (`drafts/your-own-corner.md` at this commit, joins marked in `variants/h1-joins-marked.md`) is that mix: 56 paragraphs under squint v3, 2,086 words of running text (2,160 with headings), 325 of them Claude's joins, so 84.4% his by the count of marked joins. Six A4 pages with both pictures. H as such is not scored: it is Q with the majority's cuts and R's heading.
+
+Length, all three: "slightly long for what it says". Named as able to go without loss, all his own sentences and left in for him to decide (about 110 words together): the four "it represents" in a row; "Maybe the core learning is that the core activity..." beside the two "doesn't come out of thin air"; "Default solution != really excellent solution."; "I'm sorry for taking the philosophical stance..."; one of the getting-old and football passages. Named as must stay: the 300 rules, the bitter-lesson turn, the map story, the magic-numbers exchange, "That sells less of my training", "What would change my mind".
+
+What the reader still does not get, three of three:
+
+1. How what customers say reaches back into the rules: a customer judgement that changed one of his choices. The 500 people confirm his quality; the product-thinking miss is a forecast, not a rule.
+2. Who owns the decision that never came in the value-stream case, and what they would have needed to say yes or no.
+3. How a leader tells a rule that is a choice from a rule the next model learns: why "a length ask serves the student's signal" survives the next model when "in under 120 words" would not.
+
+Voice guard, again: "Groundedness protects the floor. Steering raises the ceiling." (the first sentence is out in H), "Their answer is the evidence. The plan is still the hypothesis.", "Default solution != really excellent solution.", "That is the corner. A competitor could not claim it.", "Test the switch, not the solution.", "Analysis is getting cheap, the way building did." (one judge each for the last three). The customers section "partly argues a neighbouring thesis" (customer discovery before agents) for one judge.
+
+Claude's proposal for the next gain, not confirmed by him: for point 1, the cohort's verdict on AE101 ("as it stands, this doesn't work for us", "too little theory") and the theory plan that followed, in two or three sentences, since that is customers judging his quality wrong and him choosing again. The factory paper tells that story in full, so this paper would only point at it; it is a repo-derived story and needs his yes before it stands in his first person.
