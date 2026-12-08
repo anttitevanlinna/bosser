@@ -52,7 +52,9 @@ That depends on what you teach. Ethan Mollick's *The Bitter Lesson versus The Ga
 
 At the start of 2026 I set out to redesign a whole value stream with agents. We picked the slice that takes a company's flagship product to its millions of customers. Many teams touch it.
 
-We built a multi-agent system for the work. About fifteen people across those teams mapped their own part and uploaded their own documents. A central agent pulled it all into one map of how the work flows today. We left with a plausible proposal and the analysis to decide on it.
+We built a multi-agent system for the work. About fifteen people across those teams mapped their own part and uploaded their own documents. A central agent pulled it all into one map of how the work flows today.
+
+On the first workshop day, most of them refined that map together. People had fun, and bit by bit they learned how it works. On the second day a smaller group redesigned the flow. We left with a plausible proposal and the analysis to decide on it.
 
 We had chosen this topic with the senior leadership before we started. By the decision meeting, the urgency had gone. New priorities had come up, and fires were burning elsewhere. The proposal got neither a yes nor a no.
 
@@ -107,6 +109,8 @@ But quality again does not come out of thin air. It is "my quality".
 ### Only the customers can really judge
 
 And my quality can be wrong. The interesting bit about AI is that it creates plausible solutions. The better our LLMs get, the more likeable the products are. But are they "true"? AI thinks it did a marvellous piece of art. You might think too. How do you know? No answer to be found inside the company. Only the customers can really judge what is value and what is phantasy.
+
+I've tried telling the future a few times. 5 years ago I was wrong. I was thinking product thinking would be a super-big movement. It was just another trend.
 
 The missing evidence is local. No document holds it because, until the run, there is nothing to document. Asked ahead, the model predicts. The LLM can make a guess, but still it's a guess. Precision does not come from more prompting. Precision comes from more iterations with the customers.
 

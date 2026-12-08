@@ -8,7 +8,7 @@ Order of work: spine (his "go", 2026-12-08 08:37), squint, his marks, one edit p
 
 ## Squint v2: the answer held back, the two views at the turn (2026-12-08, scored, UNCONFIRMED by him)
 
-His "OK." (11:45) to Claude's proposal after the first scoring: hold "it is two things" back until the bitter lesson has taken the rules, bring "which of the two are my rules?" back at that turn, put the technique lines where each claim stands, say the missing words. 55 rows. The spine he said "go" to and the two pictures stay; what version D had at the turn (the two views, "I have tried the map", "So which of the two are my rules?", the rubric exchange, "What would change my mind", "back at the first answer") is back inside the two acts.
+His "OK." (11:45) to Claude's proposal after the first scoring: hold "it is two things" back until the bitter lesson has taken the rules, bring "which of the two are my rules?" back at that turn, put the technique lines where each claim stands, say the missing words. 57 rows (55 when scored; two rows added after the text scoring, see below). The spine he said "go" to and the two pictures stay; what version D had at the turn (the two views, "I have tried the map", "So which of the two are my rules?", the rubric exchange, "What would change my mind", "back at the first answer") is back inside the two acts.
 
 Built from variant R (`variants/squint-r-two-views-at-the-turn.txt`), which three blind judges put first of four, with the judges' row fixes: the fundamentals named (his own, *The Next Hard Thing*: "differentiation, choosing your battles and being yourself"); 2.1 answers the competitor test; 3.4 says the two views are views on what to teach; 5.4 says which part the next model learns; "it actually is" became "what remains is"; 6.1 says what the choice is; 6.4 puts the method and the rules on the two sides (Claude's join, to check with him); "the easy one" became his "veers to the common and the conventional"; the yardstick and the rubric exchange are two rows; the 500 people row says what the customers showed; 8.1 is version D's return to the first answer with "the evidence" said as "what the customers show".
 
@@ -50,10 +50,11 @@ BET: When the model learns every field, the first answer is the local knowledge,
 
 ### 4 I have tried the map
 4.1 At the start of 2026 I set out to redesign a whole value stream with agents.
-4.2 Fifteen people and a central agent produced one map of how the work flows and a plausible proposal.
-4.3 By the decision meeting the urgency had gone, and the proposal got neither a yes nor a no.
-4.4 The analysis was ready and the decision never came: a company works first on the human principle.
-4.5 So the map was the cheap part, and choosing the outcome did not get cheaper.
+4.2 Fifteen people and a central agent produced one map of how the work flows.
+4.3 In two workshop days the people who mapped the work learned how the work flows and left with a plausible proposal.
+4.4 By the decision meeting the urgency had gone, and the proposal got neither a yes nor a no.
+4.5 The analysis was ready and the decision never came: the leadership had not done the analysis, people they trusted had.
+4.6 So the map was the cheap part, and choosing the outcome did not get cheaper.
 
 ### 5 What a good training looks like
 5.1 So which of the two are my rules?
@@ -81,11 +82,12 @@ BET: When the model learns every field, the first answer is the local knowledge,
 
 ### 7 Only the customers can really judge
 7.1 My quality can be wrong, and only the customers can judge what is value and what is phantasy.
-7.2 Until customers have used the thing there is nothing to document, so asked ahead the model can only guess.
-7.3 My own customers showed me where the value was: around 500 people went through my programmes, and by week 3 people built unprompted on their own processes.
-7.4 No assessment had predicted the value: the value showed when people tried real things.
-7.5 So a team starts with weekly customer contact, before agents: without customer contact, agents build your guesses faster.
-7.6 With a customer, test the switch, not the solution: what would have to be true for the customer to drop what they use today?
+7.2 I have been wrong before: five years ago I thought product thinking would be a super-big movement, and product thinking was just another trend.
+7.3 Until customers have used the thing there is nothing to document, so asked ahead the model can only guess.
+7.4 My own customers showed me where the value was: around 500 people went through my programmes, and by week 3 people built unprompted on their own processes.
+7.5 No assessment had predicted the value: the value showed when people tried real things.
+7.6 So a team starts with weekly customer contact, before agents: without customer contact, agents build your guesses faster.
+7.7 With a customer, test the switch, not the solution: what would have to be true for the customer to drop what they use today?
 
 ### 8 You have to keep moving
 8.1 So I am back at the first answer, and the local knowledge is not the map: the local knowledge is my quality and what the customers show.
@@ -96,6 +98,12 @@ BET: When the model learns every field, the first answer is the local knowledge,
 8.6 How far the bitter lesson goes is unknown, and we find a way to carry on.
 8.7 Strategy has always been choice and knowing your core: teach your AI to amplify your core.
 <!-- squint:end -->
+
+## Added after version G was scored (2026-12-08, not scored yet)
+
+- Row 4.3, from his signed story in `lectures/access-is-not-absorption.md`: "On the first workshop day, most of them refined that map together. People had fun, and bit by bit they learned how it works. On the second day a smaller group redesigned the flow." The mappers learned; "The leadership had not done the analysis. People they trusted had." For the judges' point that the reader does not see what choosing looks like for the leader.
+- Row 7.2, from his article *For innovators*: "I've tried telling the future a few times. 5 years ago I was wrong. I was thinking product thinking would be a super-big movement. It was just another trend." For the judges' point that no judgement from outside is shown overturning one of his choices.
+- Still open, asked 12:25: a rule that is a choice (candidate: the 2 December taste note against magic numbers in prompts).
 
 ## What the judges still name on v2's parent (variant R)
 
