@@ -102,6 +102,8 @@ or should I say: default solution != really excellent solution
 
 (In this thread, 2026-12-08 08:37, after Claude's five-line spine on the two pictures and the order of work: squint, edit pass, judges.) go
 
+(In this thread, 2026-12-08 10:36, after the squint and version F went on the read copy.) I did not read the full squint but it is really valuable. I'm feeling I would like to intermix some "learnings" from agents-101. Audience: business people: hint: there are techniques that really can do the things outlined in the abstract part. Could be scene 3?
+
 ## Antti's voice summary, 2026-10-30 (verbatim, from project memory)
 
 Less is more. But need to be to the point and own our corner. Build, learn, be precise and curious. Share. NOT: agent fluff, consultancy talk.

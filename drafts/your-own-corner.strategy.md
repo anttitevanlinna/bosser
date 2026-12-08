@@ -78,6 +78,21 @@ How version E's parts sort (little moves, mostly re-pointing): picture 1 holds "
 
 Thin spot: act two has the least lived material. Do NOT ask him for a story. Candidates already in his words: the rubric exchange and "Default solution != really excellent solution" (in E); "What I still do that factory cannot: I challenge the model... I keep kicking"; and this picture session itself (transcript, 5 to 7 December): the model drew a ring ("just parroting what other pictures have done"), then a borrowed sea chart ("not feeling this"), and the two plain pictures came from his own head. That is the model veering to the common and him steering it to form, in his own messages.
 
+## Scene 3: the techniques from Agents 101 (PROPOSAL, sent 2026-12-08 10:45, waiting for his "go")
+
+Antti, 10:36: "I did not read the full squint but it is really valuable. I'm feeling I would like to intermix some "learnings" from agents-101. Audience: business people: hint: there are techniques that really can do the things outlined in the abstract part. Could be scene 3?" He calls the two acts scenes.
+
+Claude's answer: yes, its own scene, not mixed into scenes 1 and 2 (the techniques would break the argument; gathered after them they answer "fine, but can this be done?"). Scene 3 walks the two pictures again with hands, short, as hints. Place: between "Only the customers can really judge" and "You have to keep moving". About six rows on the squint.
+
+His Agents 101 lines for it (student pages, `agents-102/curriculum/trainings/agents-101/`, read 2026-12-08):
+
+- Let the model in: "Context is how you paint by LLM. What you give the agent shapes what comes back, and you can go very deep with it: your profile, your rules, your judgement on the result." (Module 1, Big Idea) / "Output got specific because the context did." / "Your domain expertise is the test." / "A system remembers, grows, and compounds around the one thing you need to make progress on. Chat can't." / "Three layers in plain text: untouched raw sources, a memory the agent sharpens, a rules file." (Module 2) / "Fix the output, then fix the rule": "If the same miss comes back when you ask again, the agent lacks context: sharpen the memory, tighten a rule or rewrite the prompt."
+- The hinge: "The model will be replaced. Your memory stays. Your folder holds your challenge, your sources and your rules. A better model reads your folder better." (Module 2) / "Parts hold; the model rotates." (Module 8). Reading proposed to him: the next model takes over the procedure and reads your context better.
+- Choose where it goes: "Asking the agent "are you sure?" returns another fluent answer. A check has to touch the source." (Module 5) / "The judge... names its own limit: wrong sources, framing and strategic choices stay outside it." / "Groundedness protects the floor; steering raises the ceiling." / "You design the loop and own the yardstick." (Module 6)
+- Customers and moving on: "Access is a switch someone flips. Absorption happens in other people's weeks." (Module 7) / "Agents building agents is how you and your organisation learn faster." / "the one that matters in six months is one nobody in this room has thought of yet. What you take out of here is the ability to build it." (Module 8)
+
+Wording rules for a business reader (project memory, 2026-10-30): say "context", not "files"; no tool jargon such as "skill"; hint, do not teach. A fuller source map by row is expected in `drafts/your-own-corner.a101-techniques.md`.
+
 ## How his strategies and yarns work (read 2026-12-05)
 
 Sources: `agents-102-core/strategy/content-strategy.md` ("The red thread", "One loop, four yarns", "The Storyline", "The mood arc"), `content-strategy-agentic-engineering-101.md` ("The correlation at the heart of the training", "Beliefs the training forms", "Mood arc"), and `agents-102/curriculum/evals/teaching/red-yarn/` (README, yarn-theory, ae101-spine, ae101-yarn).
