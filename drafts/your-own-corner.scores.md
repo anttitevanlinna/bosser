@@ -174,3 +174,27 @@ Full judge reports: project files, `your-own-corner/judges/set3/` and `your-own-
 
 Antti after reading version D: "Really nicely fluent. Go see how training strategies work. Go see how I do spine/red yarn." He approved the loop ("good") and asked for the next version and a hero picture, then: "skip judging this round. I'll read once you have it." So version E has no scores. What changed and why is in `drafts/your-own-corner.strategy.md`. Version D after pass 4 is kept as `drafts/your-own-corner.variants/d2-converged-pass4.md`.
 
+
+## 2026-12-08, version F, the two pictures
+
+Antti: "send to scoring like the other thread did". What was scored: `drafts/your-own-corner.md` at 8000b36, frozen as `drafts/your-own-corner.variants/f2-scored.md`, 1,686 words, before scene 3. Three fresh blind judges on rubric version 2, one text per judge, no anchor. The two figures were read as SVG.
+
+| | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|
+| Version F, median of three | 72 | 66 | 76 | 70 | 72 |
+| Judges one by one | 72, 72, 74 | 66, 66, 66 | 74, 76, 76 | 68, 70, 70 | 70, 72, 73 |
+| Version D, for comparison | 80 | 77 | 86 | 81 | 82 |
+
+Version F is 8 to 11 points under version D on every dimension. The judges agree within 2 points on every cell, so this is not noise.
+
+What the judges say the reader does not get yet:
+
+1. **What customers actually judged.** All three: "Only the customers can really judge" rests on assertion. The 500-person pattern shows people finding their own processes, not customers judging his quality, and no customer evidence is shown changing one of the 300 rules.
+2. **What choosing would have looked like in the value-stream case.** All three: the story shows a decision that never came, which has a rival reading (a busy company). "What remains is choosing" is told, not lived. Two judges: "choosing" slides from a company's bet to the author's taste in pictures, and the company drops out.
+3. **The answer arrives before the question.** Two judges: "It actually is two things" in paragraph four gives the reader both acts up front, so the bitter lesson checks a map they already have instead of taking the first answer away.
+
+Also named by one judge: which of the 300 rules the next model will learn and which are choices it won't. The line has no example.
+
+What D had that F dropped: the Mollick turn, "So which of the two are my rules?", and the rubric exchange as the one instance of "my quality". The scene 3 techniques (`drafts/your-own-corner.a101-techniques.md`) speak to gaps 1 and 2: "Test the switch, not the solution" is a customer judging, and "Fix the output, then fix the rule" is the line between a rule and a choice.
+
+Full judge reports: `drafts/your-own-corner.judges-f2/`.
