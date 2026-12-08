@@ -238,3 +238,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 17:08, on edit pass four:** "one more change. I wanted 2 pictures fo the graph factory. one without the ckecks. Second with the checks. maybe section 2 needs to actually split to 2."
 
 **Antti, 2026-12-08 17:11, on the new drawing of the graph without the checks:** "the original without was nicer. just give me that"
+
+**Antti, 2026-12-08 17:15:** "ok. make a copy of the .md file. I will take an editing pass. Keep the claims in the .md file for me"
