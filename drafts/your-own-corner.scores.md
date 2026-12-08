@@ -198,3 +198,54 @@ Also named by one judge: which of the 300 rules the next model will learn and wh
 What D had that F dropped: the Mollick turn, "So which of the two are my rules?", and the rubric exchange as the one instance of "my quality". The scene 3 techniques (`drafts/your-own-corner.a101-techniques.md`) speak to gaps 1 and 2: "Test the switch, not the solution" is a customer judging, and "Fix the output, then fix the rule" is the line between a rule and a choice.
 
 Full judge reports: `drafts/your-own-corner.judges-f2/`.
+
+## 2026-12-08, the squint scored (rows only, read cold), with two placements of the Agents 101 techniques
+
+Same ask ("send to scoring like the other thread did"), done the way the factory thread scored its squint: three blind Opus judges, rows only (no bodies, no bet line, pictures as [picture]), three squints in one context, reading order varied (KMN, NKM, MNK), told the intended shape (first person, one question carried, two acts on two pictures, positive form, open ending, evidence in the bodies, technique rows are hints). Five rubric dimensions as far as rows show them, plus Flow (does each row answer the "then what?" of the row before). Pack: `drafts/your-own-corner.variants/squint-judge-pack.md`.
+
+- K: squint v1 as it stands on the read copy (39 rows with the title rows).
+- M: K plus an act three of its own, "There are techniques that really can do this", six rows before "You have to keep moving" (`variants/squint-m-scene3-own.txt`). Claude's proposal of 10:45.
+- N: K with the same five technique lines spread into sections 2, 3, 4 and 5 (`variants/squint-n-techniques-spread.txt`). His word: "intermix".
+
+The five lines, all his (Agents 101): "Fix the output, then fix the rule" / "Groundedness protects the floor; steering raises the ceiling" / "You design the loop and own the yardstick" / "Test the switch, not the solution" with "Their answer is the evidence. The plan is still the hypothesis." / "No model release so far has told anyone what good means in your company."
+
+| Squint | Frame | Narrative | Point of view | Stance | Depth | Flow |
+|---|---|---|---|---|---|---|
+| K, as it stands (median) | 70 | 66 | 76 | 71 | 72 | 64 |
+| K, judges one by one | 63, 71, 70 | 64, 74, 66 | 76, 80, 74 | 71, 75, 68 | 72, 76, 68 | 65, 64, 62 |
+| N, techniques spread (median) | 71 | 66 | 76 | 73 | 76 | 64 |
+| N, judges one by one | 66, 75, 71 | 65, 72, 66 | 76, 82, 74 | 73, 78, 70 | 76, 80, 71 | 67, 64, 63 |
+| M, scene 3 on its own (median) | 63 | 58 | 71 | 69 | 70 | 53 |
+| M, judges one by one | 57, 64, 63 | 56, 61, 58 | 71, 73, 70 | 69, 71, 68 | 70, 72, 67 | 56, 52, 53 |
+
+Reading:
+
+- All three judges would build on N. Spread, each technique stands next to the claim it supports and "what good means" becomes a carried idea. In M the techniques are a list after the turn: they break the two-act shape, the rows are siblings and not a chain, and the open ending tilts toward a course. So his "intermix" holds and Claude's own-scene proposal does not.
+- The squint of K scores within two points of the full text of version F on every dimension (text: 72/66/76/70/72). Rows predict the text here, so the next rounds can be run on rows.
+- The technique rows do not close the gap to version D (80/77/86/81/82). They add 4 on Depth and 2 on Stance. The gap sits in the joints below.
+
+Chain breaks named by all three judges (the same in K, M and N):
+
+1. 1.5 to 1.6 to 2.1: "the fundamentals of a great business" are never named, and nothing pulls from the fundamentals to teaching the model.
+2. 3.2 to 3.3 and 3.6 to 3.7: the value stream case does not answer "the next model learns what I taught", and a decision that never came does not show that the model knew the company or that choosing is what remains.
+3. 3.7 to 4.1: "choosing" jumps to a two-sided map the reader has not been given; "the not formed" and "the easy one" are not said.
+4. 5.3 to 5.4: "the run", "the same pattern by week 3" (and in N "the switch") are not said, so the customers section asserts.
+5. Two of three: 0.4 gives the answer ("Two things remain") before the bitter lesson has taken anything. The text judges said the same of "It actually is two things" in paragraph four.
+
+One judge: between 3.2 and the hinge line the reader does not get which part of the 300 rules the next model learns and which part the model never learns, "so the turn seems both to land and to be withdrawn".
+
+Technique rows, verdict per line:
+
+- "Fix the output, then fix the rule" after 2.2: keep, three of three ("makes the 300 rules the product of a habit").
+- "Test the switch, not the solution" after 5.4: keep, three of three, and say what the switch is.
+- "No model release so far has told anyone what good means in your company": wanted by all three, place disputed (stay at the end of section 3; between 3.2 and 3.3, where the line mends the break into the case; between 4.4 and 4.5). After 3.7 the line reopens a section that closed on "So".
+- Floor and ceiling after 4.2: keep, two of three (guardrailing becomes the floor); one would move the line after "keep kicking".
+- "I design the loop and own the yardstick" before 4.12: keep, two of three; one would cut ("restates 4.5 and 4.6").
+- The announcing row of act three ("Both acts can be learned"): cut, three of three.
+
+Rows with two claims (one judge): 3.7, 4.2, 4.6, 4.8, 5.1, 6.5. Overclaims (one judge): 1.1, 1.4, 3.2 (against 6.4), 3.7, 5.1, 6.5. Rows that cannot be parsed alone: 4.1, 4.2, 4.8, 4.10, 5.2, 5.3.
+
+The judges returned summaries only (their report files could not be written), so the lines above are the record.
+
+Proposed next gain (sent to him, waiting for his hint): one squint pass, no new material. Hold the answer back (the opening asks; "it actually is two things" arrives at the hinge, after the bitter lesson has taken the rules). At the hinge say which of the rules the next model learns and which stay ("So which of the two are my rules?" from version D returns, with the "no model release" line). Techniques spread, one line where each claim stands. Say the words the rows lean on: the fundamentals, the not formed, the pattern by week 3, the switch. Then score the new squint against K and a squint of version D.
+
