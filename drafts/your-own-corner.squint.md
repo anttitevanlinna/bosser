@@ -12,7 +12,7 @@ His "OK." (11:45) to Claude's proposal after the first scoring: hold "it is two 
 
 Built from variant R (`variants/squint-r-two-views-at-the-turn.txt`), which three blind judges put first of four, with the judges' row fixes: the fundamentals named (his own, *The Next Hard Thing*: "differentiation, choosing your battles and being yourself"); 2.1 answers the competitor test; 3.4 says the two views are views on what to teach; 5.4 says which part the next model learns; "it actually is" became "what remains is"; 6.1 says what the choice is; 6.4 puts the method and the rules on the two sides (Claude's join, to check with him); "the easy one" became his "veers to the common and the conventional"; the yardstick and the rubric exchange are two rows; the 500 people row says what the customers showed; 8.1 is version D's return to the first answer with "the evidence" said as "what the customers show".
 
-Rows that are Claude's joins and not his sentences: 1.7 "Differentiation has a quick test", 2.1 "The first thing a competitor cannot claim", 3.4 "on what to teach", 5.4 first half, 6.1, 6.4, 6.7 "Raising the ceiling is", 7.4, 8.1 and 8.2 (both closes were Claude's in D and F).
+Rows that are Claude's joins and not his sentences: 1.7 "Differentiation has a quick test", 2.1 "The first thing a competitor cannot claim", 3.4 "on what to teach", 5.4 first half, 6.1, 6.4, 7.4, 8.1 and 8.2 (both closes were Claude's in D and F).
 
 The text under the squint is rewritten to these rows as version G.
 
@@ -71,7 +71,7 @@ BET: When the model learns every field, the first answer is the local knowledge,
 6.4 My method stands on the known side, and my rules, the choices, point at the not formed.
 6.5 Left alone the model veers to the common and the conventional, so you steer the model continuously until the model forms rather than just replicates.
 6.6 Steering has two instruments: checking the facts protects the floor, and steering toward what good means raises the ceiling.
-6.7 Raising the ceiling is the core activity: encoding my own taste, my own choices and my own will.
+6.7 The core activity is encoding my own taste, my own choices and my own will.
 6.8 The human input is the golden part, and the model multiplies the human input.
 6.9 I challenge the model and keep kicking for higher quality.
 6.10 The agent that scored this paper asked for my own failure on the page, and I had the rubric fixed and the paper scored again.

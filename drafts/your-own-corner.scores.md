@@ -289,3 +289,34 @@ Rows flagged in R: cannot be parsed alone 3.3, 5.5 ("it actually is"), 6.3 ("the
 
 Squint v2 = R with these fixes, 55 rows. Not scored again as rows; the text written under v2 (version G) is scored against version D next.
 
+## 2026-12-08, version G (the text under squint v2) against version D
+
+`drafts/your-own-corner.md` at this commit: 55 paragraphs, one per row of squint v2; 2,112 words, 304 of them Claude's joins, so 85.6% his by the count of marked joins (`variants/g1-joins-marked.md` shows the joins between ⟦ ⟧). Three blind Opus judges on rubric version 2, both texts in one context, order varied (G first, D first, G first), pictures described in brackets. Pack: `variants/text-judge-pack-g-vs-d.md`.
+
+| | Frame | Narrative | Point of view | Stance | Depth |
+|---|---|---|---|---|---|
+| Version G, median | 76 | 68 | 76 | 76 | 77 |
+| Version G, judges one by one | 76, 76, 76 | 68, 64, 72 | 80, 76, 76 | 76, 76, 77 | 77, 72, 77 |
+| Version D, median, same judges | 58 | 64 | 76 | 72 | 66 |
+| Version D, judges one by one | 58, 58, 60 | 64, 68, 64 | 76, 80, 74 | 70, 74, 72 | 66, 60, 67 |
+
+All three would publish G. G leads D by 18 on Frame, 11 on Depth, 4 on Narrative and Stance, level on Point of view.
+
+The scale moved. On 5 December version D scored 80/77/86/81/82 with other judges in another set. Today's Opus judges, reading D beside G, put D at 58/64/76/72/66. So today's numbers do not compare with the 5 December numbers, and the 85 to 90 bar on today's judges is about ten points above G on every dimension. Version F alone scored 72/66/76/70/72 this morning (one text per judge, no second text beside it).
+
+What the judges say G does (their words): "X has a lens the reader can carry away ('What you teach remains until the next model learns it. What you form remains as long as you keep choosing')"; "Y's central turn ('My more than 300 rules too?') is never fully resolved: its close goes back to 'encoding the local knowledge... to compound on', which the bitter lesson had just undercut. X resolves the same turn"; local knowledge "says something the opening could not have said, and each step needs the one before"; "The trade: X bought frame and depth with an explicit two-part scaffold. The cost is some early disclosure of the answer and a few consultancy-register lines."
+
+What the reader does not get yet, three of three judges on each:
+
+1. One of the 300 rules that is a choice. "Both rules quoted ('never refers to a classroom', 'no pep talk') only protect the floor, so the left/right distinction has no example from the author's own factory." The argument rests on "every one of them is a choice".
+2. A customer judgement that changed one of his choices. "The 500-trainee pattern shows learners discovering, not customers judging."
+3. What choosing looks like for the leader: "who should have decided in the stalled value-stream case, or what would have made the decision happen"; "what choosing where the model goes looks like at their level, as opposed to inside the author's training factory".
+
+Narrative is the lowest number (68). Named: picture 1 and the act title show the two-part answer early; "That depends on what you teach" answers "My more than 300 rules too?" at once (one judge); the close restates the bitter-lesson doubt after the loop has closed.
+
+Voice guard, the same lines from all three: "You do not disappear from this system. You move one level up: you design the loop and own the yardstick." / "Groundedness protects the floor. Steering raises the ceiling." / "Their answer is the evidence. The plan is still the hypothesis." / "That is the corner. A competitor could not claim it." Also once each: "Precision does not come from more prompting...", "That part is yours to define." These are his own Agents 101 slide lines; inside thinking-aloud text they read as "consultancy aphorisms". "Fix the output, then fix the rule" was not flagged and one judge credits it to Point of view ("described from the inside").
+
+Removal test: the rubric exchange "mostly fails" for two judges ("about challenging a rubric, not the model's output"), is "half earned" for one because the yardstick line follows from it.
+
+What version D has that G lacks (judges): a barer turn with no picture announcing two things; plainer prose without the slide lines; a final section headed with the open question; one judge would keep "Digital, agile, cloud" if it were argued.
+
