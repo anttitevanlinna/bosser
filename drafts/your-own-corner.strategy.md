@@ -91,7 +91,19 @@ His Agents 101 lines for it (student pages, `agents-102/curriculum/trainings/age
 - Choose where it goes: "Asking the agent "are you sure?" returns another fluent answer. A check has to touch the source." (Module 5) / "The judge... names its own limit: wrong sources, framing and strategic choices stay outside it." / "Groundedness protects the floor; steering raises the ceiling." / "You design the loop and own the yardstick." (Module 6)
 - Customers and moving on: "Access is a switch someone flips. Absorption happens in other people's weeks." (Module 7) / "Agents building agents is how you and your organisation learn faster." / "the one that matters in six months is one nobody in this room has thought of yet. What you take out of here is the ability to build it." (Module 8)
 
-Wording rules for a business reader (project memory, 2026-10-30): say "context", not "files"; no tool jargon such as "skill"; hint, do not teach. A fuller source map by row is expected in `drafts/your-own-corner.a101-techniques.md`.
+Wording rules for a business reader (project memory, 2026-10-30): say "context", not "files"; no tool jargon such as "skill"; hint, do not teach.
+
+Source map (2026-12-08, commit f20da2a): `drafts/your-own-corner.a101-techniques.md`, written on his Mac against his working copy of agents-102. It sorts lines by three jobs: A teach, B steer to form, C let the outside judge. Read it with these checks against the pushed agents-102 (e8b9854, 2 Dec), because the two copies differ in wording:
+
+- The map marks two lines "not in the curriculum, do not use". Both ARE in the pushed repo: "Asking the agent "are you sure?" returns another fluent answer. A check has to touch the source." (`trainings/agents-101/output-quality.md:62`) and "Their answer is the evidence. The plan is still the hypothesis." (`trainings/agents-101/personal-to-team.md:50`). They are his lines and can be used; his Mac copy may have reworded them since.
+- Pushed wording of lines the map quotes from the newer copy: "If the same miss comes back when you ask again, the agent lacks context: sharpen the memory, tighten a rule or rewrite the prompt." (`building-agent-systems.md:57`); "The vaguer the input, the more the output drifts back to statistical-default you." (`exercises/personal-site-with-guardrails-cb.md:89`); "Your judge catches claims with no evidence behind them. Newer models may fabricate less, so this judge will find less. No model release so far has told anyone what good means in your company. That part is yours to define." (`lectures/when-the-score-stops-moving.md:17`).
+- Same in both: "Groundedness protects the floor. Steering raises the ceiling." (`slides/steering-raises-the-ceiling.md:10`); "Test the switch, not the solution." (`exercises/test-the-sharing-plan.md:27`); "Most of what you know about your company sits in heads and corridors, and nobody has written it down." (`slides/only-what-someone-wrote-down.md:4`); "Generic AI becomes your AI when you build the memory it reads." (`lectures/compounding.md:44`).
+
+What the map adds to the proposal:
+
+- The hinge has a better line than "Your memory stays": "No model release so far has told anyone what good means in your company. That part is yours to define." It says the bitter lesson and the choice in one breath, so the tension with "what you teach, the next model learns" goes away.
+- The customers part gets its own technique: "Test the switch, not the solution." with "Their answer is the evidence. The plan is still the hypothesis."
+- Placement is open again. The map offers three: a new section after "Teach the model about your company"; merged into the bitter lesson section; spread across, one or two lines at the end of each section (least new text). His word was "intermix", his question was "Could be scene 3?". Claude's plan on his go: show two placements as squint rows only (scene 3 on its own before "You have to keep moving"; the same lines spread into sections 2, 3, 4 and 5) and let him pick by reading. Sent to him 2026-12-08 about 11:00.
 
 ## How his strategies and yarns work (read 2026-12-05)
 
