@@ -15,6 +15,9 @@ PAGE = ROOT / "docs/cases/training-factory/index.html"
 SQUINT = ROOT / "drafts/training-factory.squint.md"
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/home/user/artifact-tf/index.html")
 
+# Pictures shown under the squint for his pick, before they go into the text.
+PROTOS = [("proto-l.html", "Redraw of the graph picture for rows 2.4 to 3.6: catch is per type, and a second feedback finds the core. Not in the text yet.")]
+
 STYLE = """
 .squint { max-width: 760px; margin: 96px auto 0; padding: 28px 32px 30px; border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; background: rgba(255,255,255,0.03); }
 .squint .sq-kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #ff6b35; margin: 0 0 6px; }
@@ -26,6 +29,7 @@ STYLE = """
 .squint li { display: grid; grid-template-columns: 34px 1fr; gap: 0 8px; font-size: 15px; line-height: 1.45; padding: 3px 0; }
 .squint li .n { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; opacity: 0.55; padding-top: 3px; }
 .squint li .pic { font-size: 12.5px; opacity: 0.6; white-space: nowrap; }
+.proto-note { max-width: 760px; margin: 40px auto 12px; font-size: 14px; line-height: 1.5; opacity: 0.7; padding: 0 32px; }
 @media (max-width: 768px) { .squint { margin: 80px 16px 0; padding: 20px; } .squint li .pic { white-space: normal; } }
 """
 
@@ -86,7 +90,12 @@ def main():
     s = s.replace('href="../../', 'href="https://bosser.consulting/')
     marker = '<header class="case-hero">'
     assert s.count(marker) == 1
-    s = s.replace(marker, squint_html() + "\n        " + marker)
+    protos = ""
+    for name, note in PROTOS:
+        f = ROOT / "scripts/training-factory/figures" / name
+        if f.exists():
+            protos += '<p class="proto-note">' + html.escape(note, quote=False) + "</p>\n" + f.read_text()
+    s = s.replace(marker, squint_html() + "\n" + protos + "        " + marker)
     OUT.write_text(s)
     print(OUT, len(s))
 
