@@ -234,3 +234,5 @@ Antti's own words from the project thread, 2026-12-05. Unedited. The piece gets 
 **Antti, 2026-12-08 11:13, after the scores of squint v7 (72/63/64/58/64, Flow 64) and the judges' open points:** "No hint at this time, I think you might figure it out."
 
 **Antti, 2026-12-08 11:44, after squint v8 and its scores:** "I'm feeling now is a suitable time to write the full text based on what you select as optimal. The opus scoring and I will see what I see."
+
+**Antti, 2026-12-08 17:08, on edit pass four:** "one more change. I wanted 2 pictures fo the graph factory. one without the ckecks. Second with the checks. maybe section 2 needs to actually split to 2."
