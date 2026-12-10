@@ -270,3 +270,6 @@ In that pass he wrote a note into the file at claim 3.2: "NOTE to claude: missin
 **Antti, 2026-12-10 18:33:** "go read module 5 of agentic engineering 101. That is a prime example of outcomes from factory" 18:35: "how is that module different from usual agent coding module?"
 
 **Antti, 2026-12-10 18:39:** "It is not easy to make LLM to make opinionated and deep material. You will never get there with spot fixes. The LLM just gravitates back to gray and you give up. The unique creation remains for people to draw out."
+
+
+2026-12-10 (after publishing), Antti: Add note at end "(Written by Claude, resampling Antti's sentences. Steered by Antti")
