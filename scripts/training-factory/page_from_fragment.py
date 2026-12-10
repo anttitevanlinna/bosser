@@ -23,6 +23,7 @@ STYLE = """    <style>
     .paper-figure.small { max-width: 700px; margin: 8px auto 36px; }
     .paper-figure.small svg { min-width: 0; }
     .case-close { text-align: left; margin: 48px 0 0; }
+    .case-story a.cta-button, .case-story a.cta-button:hover { color: #ffffff; text-decoration: none; }
     </style>
 """
 head = head.replace("</head>", STYLE + "</head>", 1)
@@ -81,7 +82,7 @@ for tag, cls, text, marker in items[1:]:
         out.append(f"            <{tag}{cls}>{typo(text.strip())}</{tag}>")
 if opened:
     out.append("        </section>")
-out.append('        <section class="case-story case-close">\n            <a class="cta-button" href="mailto:antti@bosser.consulting?subject=Training%20factory">Talk to Antti</a>\n        </section>')
+out.append('        <section class="case-story case-close">\n            <a class="cta-button" href="../../#contact">Talk to Antti</a>\n        </section>')
 out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>The factory is one repository, <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.</p>\n        </aside>')
 path = sys.argv[1].replace(".fragment.html", ".html")
 open(path, "w").write(head + "\n".join(out) + "\n" + foot)
