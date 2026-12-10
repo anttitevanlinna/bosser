@@ -26,6 +26,7 @@ STYLE = """    <style>
     </style>
 """
 head = head.replace("</head>", STYLE + "</head>", 1)
+head = head.replace('I built a training factory to prove that AI can be controlled. How an agent system goes from strategy to correct details, and the work that still goes in. Antti Tevanlinna, Helsinki.', 'My training factory creates quality, insight and amplification. How I control the LLM enough and still have the LLM create with me. Antti Tevanlinna, Helsinki.')
 foot = shell[shell.index('    <footer class="cur-footer">'):]
 
 
