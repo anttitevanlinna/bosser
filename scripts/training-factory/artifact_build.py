@@ -13,7 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "docs/cases/training-factory/index.html"
 SQUINT = ROOT / "drafts/training-factory.squint.md"
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/home/user/artifact-tf/index.html")
+NO_SQUINT = "--no-squint" in sys.argv
+ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+OUT = Path(ARGS[0]) if ARGS else Path("/home/user/artifact-tf/index.html")
 
 # Pictures shown under the squint for his pick, before they go into the text.
 PROTOS = []
@@ -95,7 +97,7 @@ def main():
         f = ROOT / "scripts/training-factory/figures" / name
         if f.exists():
             protos += '<p class="proto-note">' + html.escape(note, quote=False) + "</p>\n" + f.read_text()
-    s = s.replace(marker, squint_html() + "\n" + protos + "        " + marker)
+    s = s.replace(marker, ("" if NO_SQUINT else squint_html()) + "\n" + protos + "        " + marker)
     OUT.write_text(s)
     print(OUT, len(s))
 
