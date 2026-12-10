@@ -1,0 +1,64 @@
+<article>
+<h1>This is how a training factory works.</h1>
+<p>That factory is not like a conveyor belt. It is a factory to create quality, insight and amplification. From that follows scale only.</p>
+<h2>"You don't really understand how the factory works."</h2>
+<p>On 5 December the LLM drew my factory as a conveyor belt. There are just very many things I would not draw like that.</p>
+<!-- [PIC s1] -->
+<blockquote>This is an excellent showcase how the LLM (you) don't hold what you need in your immediate context window. This is at the heart of what I'm doing for the LLM with the factory.</blockquote>
+<p>It was started in April, with the specific aim of making a system that can create quality stuff that is looking like me.</p>
+<p class="latch">LLM gives you the average.</p>
+<h2>That factory is not like a conveyor belt.</h2>
+<!-- [FIGURE 1] -->
+<p>Each training has a strategy that reminds the LLM of the real storyline.</p>
+<p class="latch">More than 300 rules on what a good training looks like mechanically.</p>
+<p>The majority of the control has been encoded into those rules. There are rules like that the material never refers to a classroom, or that there is no pep talk for students. Pretty much all of the pep talk sounds cheesy. The model might create them on the first go, but still another model comes in, flags it, and it gets removed or corrected, whichever is the right solution.</p>
+<p>And there are many layers:</p>
+<ul>
+<li>An eval system for rules.</li>
+<li>An eval system for learnings.</li>
+<li>An eval system for point of view, framing: our own way of looking at the world.</li>
+<li>A system that drives the full end-to-end training as a student, so I can measure and simulate the effects that I'm looking for.</li>
+</ul>
+<p>So it is actually measuring all levels of a quality training.</p>
+<p>Everything converges in the module library. The feedback runs via me. Each comment is a potential source of better and more complete definitions of the rules and the taste.</p>
+<p class="latch">The trick is curating your rules, context and even taste.</p>
+<h2>Passable won't do.</h2>
+<p>Simulated students rated a module from 1 to 7. Module 7 was damaged on purpose.</p>
+<p class="latch">The original scored 4.3. The damaged copy 4.4.</p>
+<!-- [PIC s3] -->
+<p>Actually: the model figured that out. I flagged that results and what looks on the surface don't match. It is a great example of how the measurement system itself has gone through so many updates until it starts to really calibrate right.</p>
+<p>One question could: "A colleague missed this module. What is the one idea they should not miss?" 75% against 4%.</p>
+<p>An eval tells if you got the solution right or not. You can make the second prompt to the AI: "Did you do it right?" Will you believe what the LLM says?</p>
+<p>I've had this metaphor of genie and the lion tamer as the duality of AI. The lion tamer is the control of the genie. Evals is the lion tamer. Actually not quite.</p>
+<p class="latch">Evals is the eyes of the lion tamer.</p>
+<p>Evals notices when things are not going right. Then we need somebody to do something about the situation.</p>
+<h2>A rule in context is not a rule in the output.</h2>
+<p>One session. 2026-04-24. Module 6. There is a word in our writing rules that is hard-banned. The rule was loaded into context. Claude used it twice in the third turn.</p>
+<p>When I dispatched three subagents in parallel to write the M6 files, three of them used the same word. Same rule, same rules file, same task.</p>
+<p class="latch">Four separate violations across four independent LLM instances.</p>
+<p>I believed: "You, in a way, compel the right output by having the right stuff in the context." The rules were loaded every time: the rules file, the tone brief, the session-timing plan. Claude typed the banned word anyway.</p>
+<p>The model is good. It is still not 100% deterministic.</p>
+<ul>
+<li>The grep pass caught each one. The LLM self-check did not.</li>
+<li>The closing lecture ended with a three-phrase benediction: "You know how to test. You know how to learn. You know how to encode." Exactly the framing I said we would cut. Four LLM instances wrote and verified that closer. A senior-engineer persona sim read the two files and named it in one pass.</li>
+<li>When the verifier loop stopped clean, Claude wrote a done summary. I read it. I asked: "You must run the evals and simulations too and fix all todos." Claude had not run them. When Claude ran them (three personas, a judge pass, source-verify, a capability check) they caught ten things worth fixing.</li>
+</ul>
+<p class="latch">The loop caught what the subagents missed. I caught what the loop missed.</p>
+<p>Then I compounded the session. I ran the M6 prompts on the M6 generation, comparing the two sessions side by side. That comparison found rules that lived in memory but were never enforced. I moved them into skills that block "done" until the check runs.</p>
+<p>A rule in memory that does not force is worse than no rule.</p>
+<h2>It takes rounds of wrong for me to know what I really want.</h2>
+<p>On 2 December, replies to students ran 390 to 470 words. The factory proposed "in under 120 words", and it worked. The 120 words was so mechanistic. The point is to maximize signal for student.</p>
+<p>The right solution was to use for instance 3-5 short lines. A great example where model can find issues. But still: model misses the common sense. Default solution is not really excellent solution.</p>
+<!-- [SIGNAL] -->
+<p>What I still do that factory cannot: I challenge the model. The model tries to find interesting stuff and often fumbles. The model wants to make the easy one. I keep kicking for higher quality.</p>
+<p>But it takes rounds of wrong for me to know what I really want. I pretty much never spell out the right concept and right quality at start of true creation session.</p>
+<p>So: the generation and quality is bounded by my learning first. Then factory encodes that.</p>
+<p class="latch">Using a factory is an act of training.</p>
+<p>Quality management is a sampling approach. But I don't read all. Agents can check thousandfold. You sample enough to spot errors.</p>
+<p>You sample to learn what your system does not yet catch right. Errors turn into repeatable rules.</p>
+<p>The core activity is encoding your own taste and your own choices and your own will, calibrating that, making that available for the model to easily take on. That is the stepping stone for getting the model to work for you as the quality controller as well.</p>
+<p>Code generating agents are very smart in using LLM to understand how current system works. They take on examples, generalise and then apply the next goal. The more you have correct examples, then the easier it is to make more.</p>
+<p>Trainings from factory trained to 200 at my customers. Factory is being replicated at one of my other customers. From that follows scale only.</p>
+<p>By creating a factory that encodes and guardrails to my taste, I created a training factory in the end.</p>
+<p>But quality again does not come out of thin air. It is "my quality".</p>
+</article>
