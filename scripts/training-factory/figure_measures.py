@@ -22,7 +22,7 @@ def bar(x, frac, col, value, l1, l2='', w=130):
 
 
 # left panel: the rating
-b += t(90, 84, 'Students rate the module, 1 to 7', SLAB, 27, INK, 'start')
+b += t(90, 84, 'Students rate a module, 1 to 7', SLAB, 27, INK, 'start')
 b += f'<path d="M90 {BASE} H530" stroke="{DIM}" stroke-width="2"/>'
 b += bar(140, 4.3 / 7, TEAL, '4.3', 'the real', 'module')
 b += bar(350, 4.4 / 7, RUST, '4.4', 'key parts', 'ripped out')
