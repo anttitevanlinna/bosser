@@ -275,3 +275,6 @@ In that pass he wrote a note into the file at claim 3.2: "NOTE to claude: missin
 2026-12-10 (after publishing), Antti: Add note at end "(Written by Claude, resampling Antti's sentences. Steered by Antti")
 
 2026-12-10 19:07, Antti: adding to linkedin too. make covers
+
+2026-12-10 19:29, Antti: final version with few edits and new name. will need new covers. (His full final text, pasted from the LinkedIn editor, is now the text of drafts/variants/v1.fragment.html.)
+2026-12-10 19:29, Antti: How my training factory works
