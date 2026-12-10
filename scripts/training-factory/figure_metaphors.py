@@ -46,18 +46,16 @@ b += t(856, Y + 6, '+', SLAB, 18, INK)
 for x, name, l1, l2 in ((340, 'QUALITY', 'rules and judges', 'dampen what is wrong'), (600, 'INSIGHT', 'research and stance', 'find the core'),
                         (860, 'AMPLIFICATION', 'my taste, every session,', 'makes the core louder')):
     b += mono(x, 212, name, 11.5, INK, ls=2.2)
-    b += t(x, 462, l1, size=10.5, fill=DIM) + t(x, 477, l2, size=10.5, fill=DIM)
 for x, s in ((192, 'THE MODEL’S DEFAULT'), (470, 'CORRECT, STILL GRAY'), (730, 'THE CORE'), (975, 'THE CORE, LOUDER')):
     b += mono(x, 168, s, 9.5, MUTE, ls=1.8, weight=400)
-b += t(192, 184, 'passable, gray, wordy', size=10.5, fill=MUTE)
-b += mono(48, 452, 'STRATEGY', 12.5, RED, ls=2.6, anchor='start') + t(48, 470, 'a thin signal:', size=10.5, fill=DIM, anchor='start') + t(48, 485, 'the real storyline', size=10.5, fill=DIM, anchor='start')
+b += mono(48, 452, 'STRATEGY', 12.5, RED, ls=2.6, anchor='start')
 b += path(f'M56 438 V342', RED, 1.4, arrow=False)
 for i, r in enumerate((24, 42, 60, 78)):
     b += f'<path d="{arc_d(1056, Y, r, -52, 52)}" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linecap="round" opacity="{0.95 - i * 0.2:.2f}"/>'
-b += mono(1094, 452, 'SCALE', 12.5, INK, ls=2.6) + t(1094, 470, '200 people trained', size=10.5, fill=DIM) + t(1094, 485, 'a second factory', size=10.5, fill=DIM)
-fg = frame(620, 'Figure 5. The factory drawn as a signal chain, left to right. Strategy enters on the left as a thin red signal, the real storyline, buried in the wide gray noise of the model’s default: passable, gray, wordy. A sieve named quality, rules and judges, dampens what is wrong: correct, still gray. A lens named insight, research and stance, finds the core. An amplifier named amplification, my taste written back every session, makes the core louder. On the right the loud signal is broadcast: scale, 200 people trained and a second factory.',
-           'DEFAULT IS NOT EXCELLENT', 'From a thin signal to a loud one', 'strategy is the signal · the model’s default is the noise · the factory is the three instruments between',
-           'Dampen what is wrong, find the core, amplify it. From that follows scale only.', 'FIGURE 3', b)
+b += mono(1094, 452, 'SCALE', 12.5, INK, ls=2.6)
+fg = frame(486, 'Figure 5. The factory drawn as a signal chain, left to right. Strategy enters on the left as a thin red signal, the real storyline, buried in the wide gray noise of the model’s default: passable, gray, wordy. A sieve named quality, rules and judges, dampens what is wrong: correct, still gray. A lens named insight, research and stance, finds the core. An amplifier named amplification, my taste written back every session, makes the core louder. On the right the loud signal is broadcast: scale, 200 people trained and a second factory.',
+           '', 'From a thin signal to a loud one', '',
+           '', 'FIGURE 3', '<g transform="translate(0,-34)">' + b + '</g>')
 
 # ---------------------------------------------------------------- Proto H: the loom and the red yarn
 b = ''
