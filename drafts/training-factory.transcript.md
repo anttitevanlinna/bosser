@@ -254,3 +254,19 @@ In that pass he wrote a note into the file at claim 3.2: "NOTE to claude: missin
 **Antti, 2026-12-08 19:03, on Claude's reading that point of view is "owning the doing":** "no. that is not "point of view". point of view is to select one (few) ways to really look at the world in my own way. Then describe from that viewpoint. you/we haven't really selected that. (some would call framing). Can you infer my point of view?"
 
 **Antti, 2026-12-08 19:05, on Claude's inference "you look at work with AI as training":** "no. the point of view is creation with quality. to control the LLM enough but still having the LLM create with you. Training the LLM is just a necessary part of that."
+
+## New thread, 2026-12-08 and 2026-12-10
+
+**Antti, 2026-12-08 19:10:** "it twice just was unable to get to the viewpoint / frame. The frame is creating and creativity but also control."
+
+**Antti, 2026-12-08 19:12:** "something like that. the paper is for online and a bit of showcase of how good I am. I wanted to really use my own words. The spine IMHO is there. But it is lacking the soul and frame / point of view I want to own. Then all is told fluently from that point of view"
+
+**Antti, 2026-12-10 18:13:** "kind of. I wanted about 5 pages. I also wanted enough pictures so it is not a wall of text. It is an explainer, but still showing point of view and stance. I also asked the LLM to construct even 90% with my original sentences. Either from dictation of from my articles on bosser site." 18:14: "Note: my sentences don't have to be exact. You can slide and dice"
+
+**Antti, 2026-12-10 18:29, on v1:** "ok. much better. I think you have to the story. You like it? read rubrik and tell me how you think this would score?"
+
+**Antti, 2026-12-10 18:32:** "amplification is quite OK as section. Scale section is bland and could actually be just 2 paragraphs. You have free hands for next round. Don't mess up too much as I'm worried it bends to worse. Add a bit more my own sentences somehow."
+
+**Antti, 2026-12-10 18:33:** "go read module 5 of agentic engineering 101. That is a prime example of outcomes from factory" 18:35: "how is that module different from usual agent coding module?"
+
+**Antti, 2026-12-10 18:39:** "It is not easy to make LLM to make opinionated and deep material. You will never get there with spot fixes. The LLM just gravitates back to gray and you give up. The unique creation remains for people to draw out."
