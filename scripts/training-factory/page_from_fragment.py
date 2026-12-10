@@ -83,7 +83,6 @@ for tag, cls, text, marker in items[1:]:
 if opened:
     out.append("        </section>")
 out.append('        <section class="case-story case-close">\n            <a class="cta-button" href="../../#contact">Talk to Antti</a>\n        </section>')
-out.append('        <aside class="case-source" style="margin-top:56px">\n            <p>The factory is one repository, <a href="https://github.com/anttitevanlinna/agents-102">open to read</a>.</p>\n        </aside>')
 path = sys.argv[1].replace(".fragment.html", ".html")
 open(path, "w").write(head + "\n".join(out) + "\n" + foot)
 print(path)
