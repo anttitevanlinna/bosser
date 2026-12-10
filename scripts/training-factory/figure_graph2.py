@@ -50,7 +50,6 @@ b += mono(AN[0], AN[1] - 22, 'ME', 10, INK, ls=2)
 b += t(AN[0], AN[1] + 30, 'I sample, I make the calls', size=10.5, fill=DIM, halo=True)
 b += mono(666, 150, 'WHAT WAS FOUND', 9.5, RUST, ls=1.6, anchor='start', halo=True)
 b += mono(428, 150, 'WRITTEN BACK', 9.5, RUST, ls=1.6, anchor='end', halo=True)
-b += t(428, 166, 'one improvement every session', size=10.5, fill=DIM, anchor='end', halo=True)
 # nodes
 b += f'<circle cx="{entry[0]}" cy="{entry[1]}" r="8" fill="{TEAL}"/>'
 b += f'<circle cx="{research[0]}" cy="{research[1]}" r="8" fill="{RUST}"/>' + mono(research[0] - 14, research[1] + 4, 'RESEARCH', 9, RUST, ls=1.4, anchor='end', halo=True)
@@ -72,7 +71,6 @@ b += f'<path d="M{judges[3][0]+2} {judges[3][1]+11} C{judges[3][0]+2} 514 666 {S
 b += f'<path d="M{SC[0]-14} {SC[1]} C556 {SC[1]} {parts[6][0]} 526 {parts[6][0]} {parts[6][1]+15}" fill="none" stroke="{RUST}" stroke-width="3.6" marker-end="url(#a-rust)"/>'
 b += loop_node(SC[0], SC[1], 13, RUST, 2.4)
 b += mono(SC[0], SC[1] + 34, 'LLM SELF-CORRECTION', 10, RUST, ls=2, halo=True)
-b += t(SC[0], SC[1] + 50, 'another model flags it, it gets removed or corrected', size=10.5, fill=DIM, halo=True)
 # what comes out, and only then scale
 b += f'<path d="M{exit_[0]+32} {CY} H944" stroke="{INK}" stroke-width="4.5" fill="none"/>'
 for i, s in enumerate(('QUALITY', 'INSIGHT', 'AMPLIFICATION')):
@@ -85,9 +83,9 @@ for y, s in ((240, 'Agentic Engineering 101'), (290, 'Agents 101'), (340, '200 p
         b += t(1034, y + 4, s, size=11, fill=INK, anchor='start')
 b += mono(992, 480, 'ONLY THEN', 9.5, MUTE, ls=2, weight=400)
 
-fk = frame(700, 'Figure 1. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 400, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through me, I sample and make the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: Agentic Engineering 101, Agents 101, 200 people trained, a second factory, and one arrow left open.',
-           'THE ANATOMY OF THE FACTORY', 'Strategy in. A graph of loops. Scale out.', 'the loop inside a node finds its own way · the control lives on the edges · two loops feed back, one of them through me',
-           'A factory to create quality, insight and amplification. From that follows scale only.', 'FIGURE 1', b)
+fk = frame(606, 'Figure 1. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 400, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through me, I sample and make the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: Agentic Engineering 101, Agents 101, 200 people trained, a second factory, and one arrow left open.',
+           '', 'Strategy in. A graph of loops. Scale out.', '',
+           '', 'FIGURE 1', '<g transform="translate(0,-30)">' + b + '</g>')
 out = '        ' + fk.replace('\n', '\n        ') + '\n'
 open(os.path.join(HERE, 'figures', 'proto-k.html'), 'w').write(out)
 open(os.path.join(HERE, 'figures', 'fig1.html'), 'w').write(out)
