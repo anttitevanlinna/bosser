@@ -15,6 +15,7 @@ shell = open(os.path.join(ROOT, "drafts/variants/tf-M.html")).read()
 head = shell[:shell.index("            <h1>")].replace(" — ", " | ")
 head = head.replace("Can AI be controlled? The training factory |", "This is how a training factory works |").replace("AI can be controlled: the training factory |", "This is how a training factory works |")
 STYLE = """    <style>
+    .case-story p.colophon { font-size: 0.95rem; font-style: italic; opacity: 0.7; margin-top: 36px; }
     .case-story p.latch { font-size: 1.5rem; line-height: 1.3; font-weight: 600; color: #fff; border-left: 3px solid #ff6b35; padding-left: 18px; margin: 30px 0; max-width: 680px; }
     .case-story blockquote { font-size: 1.25rem; line-height: 1.45; font-style: italic; color: #e6e6e6; border-left: 3px solid #555; padding-left: 18px; margin: 26px 0; max-width: 680px; }
     .case-story ul { margin: 0 0 24px 1.3em; padding: 0; max-width: 680px; list-style: disc; }
