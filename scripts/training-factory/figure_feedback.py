@@ -23,7 +23,7 @@ def build(checks):
     b += mono(48, 196, 'STRATEGY', 13, INK, ls=3, anchor='start')
     b += mono(1152, 196, 'SCALE', 13, INK, ls=3, anchor='end')
     for y, s in ((256, 'THE REAL STORYLINE'), (356, 'WHO “US” IS'), (456, 'THE STANCE ON THE FUTURE')):
-        b += mono(48, y - 10, s, 9.5, DIM, ls=1.6, weight=400, anchor='start')
+        b += mono(48, y + 18 if y > 400 else y - 10, s, 9.5, DIM, ls=1.6, weight=400, anchor='start')
         d = f'M48 {y} H104 C176 {y} 176 {CY} 228 {CY}' if y != CY else f'M48 {y} H228'
         b += path(d, TEAL, 2.0, arrow=False)
     entry = (236, CY); hub = (348, CY); research = (276, 244)
@@ -94,7 +94,7 @@ def build(checks):
     b += f'<circle cx="{entry[0]}" cy="{entry[1]}" r="8" fill="{TEAL}"/>'
     b += f'<circle cx="{research[0]}" cy="{research[1]}" r="8" fill="{RUST}"/>' + mono(research[0] - 14, research[1] + 4, 'RESEARCH', 9, RUST, ls=1.4, anchor='end', halo=True)
     b += f'<circle cx="{hub[0]}" cy="{hub[1]}" r="44" fill="{RIM}" stroke="{INK}" stroke-width="2.8"/>'
-    b += mono(hub[0], hub[1] - 10, 'RULES', 10, INK, ls=1.6) + mono(hub[0], hub[1] + 4, 'AND TASTE', 10, INK, ls=1.6) + t(hub[0], hub[1] + 22, '300+', SLAB, 13, INK)
+    b += mono(hub[0], hub[1] - 10, 'RULES', 10, INK, ls=1.6) + mono(hub[0], hub[1] + 4, 'AND TASTE', 10, INK, ls=1.6) + t(hub[0], hub[1] + 22, '400+', SLAB, 13, INK)
     b += t(hub[0], hub[1] + 62, 'written with, checked with' if checks else 'written with', size=10.5, fill=DIM, halo=True)
     for x, y in parts:
         b += loop_node(x, y, 10, DIM)
@@ -110,20 +110,20 @@ def build(checks):
     for i, s in enumerate(('QUALITY', 'INSIGHT', 'AMPLIFICATION')):
         b += mono(850, CY - 54 + i * 17, s, 10.5, RED, ls=2, anchor='start')
     b += t(850, CY + 22, 'what the graph creates', size=10.5, fill=MUTE, anchor='start')
-    for y, s in ((256, None), (306, '200 people trained'), (356, None), (406, 'a second factory'), (456, None)):
-        d = f'M950 {CY} C1000 {CY} 1000 {y} 1042 {y}' if y != CY else f'M950 {CY} H1042'
+    for y, s in ((256, 'Agentic Engineering 101'), (306, 'Agents 101'), (356, '200 people trained'), (406, 'a second factory'), (456, None)):
+        d = f'M950 {CY} C994 {CY} 994 {y} 1026 {y}' if y != CY else f'M950 {CY} H1026'
         b += path(d, DIM, 2.0)
         if s:
-            b += t(1052, y + 4, s, size=11, fill=INK, anchor='start')
+            b += t(1036, y + 4, s, size=11, fill=INK, anchor='start')
     b += mono(996, 496, 'ONLY THEN', 9.5, MUTE, ls=2, weight=400)
 
     if checks:
-        fl = frame(H, 'Figure 2, the same graph with the checks. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. One large shared node, rules and taste, more than 300, has an edge to every part: the parts are written with the rules and checked with the rules. Between the parts and the module library sit five loops, one per type of failure, each going back to the part that failed: a wrong word is caught by search and auto-fix, a broken rule by a judge per kind of text, a prompt that fails by a real agent session, a broken handover by a judge between modules, a lost learner by simulated students. What all of them miss comes back from the module library through me, I sample and make the calls, and becomes the next rule. A second feedback, drawn in the colour of strategy, reads what came out: what students say they got, scores on the story, my picks. It goes back to strategy and taste, to find the core. One thick line leaves the module library carrying quality, insight and amplification. Only then it fans out into scale: 200 people trained and a second factory.',
+        fl = frame(H, 'Figure 2, the same graph with the checks. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. One large shared node, rules and taste, more than 400, has an edge to every part: the parts are written with the rules and checked with the rules. Between the parts and the module library sit five loops, one per type of failure, each going back to the part that failed: a wrong word is caught by search and auto-fix, a broken rule by a judge per kind of text, a prompt that fails by a real agent session, a broken handover by a judge between modules, a lost learner by simulated students. What all of them miss comes back from the module library through me, I sample and make the calls, and becomes the next rule. A second feedback, drawn in the colour of strategy, reads what came out: what students say they got, scores on the story, my picks. It goes back to strategy and taste, to find the core. One thick line leaves the module library carrying quality, insight and amplification. Only then it fans out into scale: Agentic Engineering 101, Agents 101, 200 people trained, a second factory, and one arrow left open.',
                    'THE SAME FACTORY, WITH THE CHECKS', 'Catch is per type. Feedback finds the core.', 'each type of failure has its own loop back to the part that failed · what all of them miss comes back through me · a second feedback reads what came out',
                    'A factory to create quality, insight and amplification. From that follows scale only.', 'FIGURE 2', b)
         name = 'proto-l.html'
     else:
-        fl = frame(H, 'Figure 1, the factory without the checks. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. One large shared node, rules and taste, more than 300, has an edge to every part: the parts, lectures, exercises, slides and prompts, are written with the rules. Every part is a small loop of its own. Research feeds the rules and the parts. With no checks drawn, what the model writes goes straight into the module library. One thick line leaves the module library carrying quality, insight and amplification. Only then it fans out into scale: 200 people trained and a second factory.',
+        fl = frame(H, 'Figure 1, the factory without the checks. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. One large shared node, rules and taste, more than 400, has an edge to every part: the parts, lectures, exercises, slides and prompts, are written with the rules. Every part is a small loop of its own. Research feeds the rules and the parts. With no checks drawn, what the model writes goes straight into the module library. One thick line leaves the module library carrying quality, insight and amplification. Only then it fans out into scale: Agentic Engineering 101, Agents 101, 200 people trained, a second factory, and one arrow left open.',
                    'THE ANATOMY OF THE FACTORY', 'My taste, encoded and loaded.', 'strategy comes in · rules and taste sit in the middle, with an edge to every part · everything converges in the module library',
                    'Strategy in, my taste in the middle, the module library where everything converges.', 'FIGURE 1', b)
         name = 'graph-plain.html'

@@ -18,7 +18,7 @@ b += mono(48, 190, 'STRATEGY', 13, INK, ls=3, anchor='start')
 b += mono(1152, 190, 'SCALE', 13, INK, ls=3, anchor='end')
 # strategy: three lines become one
 for y, s in ((240, 'THE REAL STORYLINE'), (340, 'WHO “US” IS'), (440, 'THE STANCE ON THE FUTURE')):
-    b += mono(48, y - 10, s, 9.5, DIM, ls=1.6, weight=400, anchor='start')
+    b += mono(48, y + 18 if y > CY else y - 10, s, 9.5, DIM, ls=1.6, weight=400, anchor='start')
     d = f'M48 {y} H140 C214 {y} 214 {CY} 268 {CY}' if y != CY else f'M48 {y} H268'
     b += path(d, TEAL, 2.0, arrow=False)
 entry = (276, CY); hub = (388, CY); research = (316, 228)
@@ -55,7 +55,7 @@ b += t(428, 166, 'one improvement every session', size=10.5, fill=DIM, anchor='e
 b += f'<circle cx="{entry[0]}" cy="{entry[1]}" r="8" fill="{TEAL}"/>'
 b += f'<circle cx="{research[0]}" cy="{research[1]}" r="8" fill="{RUST}"/>' + mono(research[0] - 14, research[1] + 4, 'RESEARCH', 9, RUST, ls=1.4, anchor='end', halo=True)
 b += f'<circle cx="{hub[0]}" cy="{hub[1]}" r="44" fill="{RIM}" stroke="{INK}" stroke-width="2.8"/>'
-b += mono(hub[0], hub[1] - 10, 'RULES', 10, INK, ls=1.6) + mono(hub[0], hub[1] + 4, 'AND TASTE', 10, INK, ls=1.6) + t(hub[0], hub[1] + 22, '300+', SLAB, 13, INK)
+b += mono(hub[0], hub[1] - 10, 'RULES', 10, INK, ls=1.6) + mono(hub[0], hub[1] + 4, 'AND TASTE', 10, INK, ls=1.6) + t(hub[0], hub[1] + 22, '400+', SLAB, 13, INK)
 b += t(hub[0], hub[1] + 62, 'one node,', size=10.5, fill=DIM, halo=True) + t(hub[0], hub[1] + 76, 'an edge to every part', size=10.5, fill=DIM, halo=True)
 for x, y in parts:
     b += loop_node(x, y, 10, DIM)
@@ -78,14 +78,14 @@ b += f'<path d="M{exit_[0]+32} {CY} H944" stroke="{INK}" stroke-width="4.5" fill
 for i, s in enumerate(('QUALITY', 'INSIGHT', 'AMPLIFICATION')):
     b += mono(838, CY - 54 + i * 17, s, 10.5, RED, ls=2, anchor='start')
 b += t(838, CY + 22, 'what the graph creates', size=10.5, fill=MUTE, anchor='start')
-for y, s in ((240, None), (290, '200 people trained'), (340, None), (390, 'a second factory'), (440, None)):
-    d = f'M944 {CY} C996 {CY} 996 {y} 1040 {y}' if y != CY else f'M944 {CY} H1040'
+for y, s in ((240, 'Agentic Engineering 101'), (290, 'Agents 101'), (340, '200 people trained'), (390, 'a second factory'), (440, None)):
+    d = f'M944 {CY} C990 {CY} 990 {y} 1024 {y}' if y != CY else f'M944 {CY} H1024'
     b += path(d, DIM, 2.0)
     if s:
-        b += t(1050, y + 4, s, size=11, fill=INK, anchor='start')
+        b += t(1034, y + 4, s, size=11, fill=INK, anchor='start')
 b += mono(992, 480, 'ONLY THEN', 9.5, MUTE, ls=2, weight=400)
 
-fk = frame(700, 'Figure 1. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 300, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through me, I sample and make the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: 200 people trained and a second factory.',
+fk = frame(700, 'Figure 1. Read left to right. Three strategy lines, the real storyline, who us is and the stance on the future, become one and enter the factory. The factory is a graph: one large shared node, rules and taste, more than 400, has an edge to every part. Every part is a small loop of its own and is read by several judges. One bold arrow runs back from the judges, through me, I sample and make the calls, into rules and taste: what was found is written back, one improvement every session. A second, smaller bold arrow runs below, from the judges straight back to the parts: LLM self-correction, another model flags it and it gets removed or corrected. Everything converges in the module library. One thick line leaves it carrying what it creates: quality, insight and amplification. Only then it fans out into scale: Agentic Engineering 101, Agents 101, 200 people trained, a second factory, and one arrow left open.',
            'THE ANATOMY OF THE FACTORY', 'Strategy in. A graph of loops. Scale out.', 'the loop inside a node finds its own way · the control lives on the edges · two loops feed back, one of them through me',
            'A factory to create quality, insight and amplification. From that follows scale only.', 'FIGURE 1', b)
 out = '        ' + fk.replace('\n', '\n        ') + '\n'
