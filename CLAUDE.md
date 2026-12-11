@@ -74,6 +74,10 @@ node scripts/record-cover-video.js covers/cover.html covers/cover.webm
 # (Note: Video recording with Playwright works fine - LinkedIn publishing disabled)
 ```
 
+## Writing longer papers with Antti
+
+Before starting or continuing a longer piece in his name (case paper, white paper), read `drafts/WRITING-PAPERS.md`: point of view first, one version from his own sentences, small rounds after his yes, and how to finish for the site and LinkedIn.
+
 ## Article Creation Workflow
 
 ### Creating a New Article
