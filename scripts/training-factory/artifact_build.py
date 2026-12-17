@@ -88,7 +88,7 @@ def main():
     s = re.sub(r'<meta[^>]*(property="og:|name="twitter:|name="geo\.|name="ICBM")[^>]*>\s*', "", s)
     s = re.sub(r"<script[^>]*umami[^>]*>\s*</script>\s*", "", s)
     s = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", s, flags=re.S)
-    s = re.sub(r"<title>.*?</title>", "<title>This is how a training factory works (draft for reading)</title>", s, flags=re.S)
+    s = re.sub(r"<title>.*?</title>", "<title>How my training factory works (draft for reading)</title>", s, flags=re.S)
     s = s.replace('href="../../', 'href="https://bosser.consulting/')
     marker = '<header class="case-hero">'
     assert s.count(marker) == 1

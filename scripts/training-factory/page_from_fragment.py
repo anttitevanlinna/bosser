@@ -13,7 +13,7 @@ ROOT = "/home/user/bosser"
 FIGS = os.path.join(ROOT, "scripts/training-factory/figures")
 shell = open(os.path.join(ROOT, "drafts/variants/tf-M.html")).read()
 head = shell[:shell.index("            <h1>")].replace(" — ", " | ")
-head = head.replace("Can AI be controlled? The training factory |", "This is how a training factory works |").replace("AI can be controlled: the training factory |", "This is how a training factory works |")
+head = head.replace("Can AI be controlled? The training factory |", "How my training factory works |").replace("AI can be controlled: the training factory |", "How my training factory works |")
 STYLE = """    <style>
     .case-story p.colophon { font-size: 0.95rem; font-style: italic; opacity: 0.7; margin-top: 36px; }
     .case-story p.latch { font-size: 1.5rem; line-height: 1.3; font-weight: 600; color: #fff; border-left: 3px solid #ff6b35; padding-left: 18px; margin: 30px 0; max-width: 680px; }
