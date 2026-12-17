@@ -1,7 +1,25 @@
 {
-  "total_articles": 30,
-  "last_updated": "2026-10-28T18:35:02.526Z",
+  "total_articles": 31,
+  "last_updated": "2026-12-17T10:17:03.380Z",
   "articles": [
+    {
+      "title": "The End of Carefulness Driven Development",
+      "slug": "the-end-of-carefulness-driven-development",
+      "url": "Unknown URL",
+      "publish_date": "2026-12-17",
+      "content_length": 7411,
+      "processed_at": "2026-12-17T10:17:03.340Z",
+      "estimated_reading_time": "6 min",
+      "reading_minutes": 6,
+      "excerpt": "At a time when software creation was really a craft, the work was so much about the carefulness of the developer. I started my career early 2000s and it felt every developer had their style. This was the time of the software engineering…",
+      "status": "ready-for-review",
+      "tags": [
+        "ai",
+        "software",
+        "quality",
+        "leadership"
+      ]
+    },
     {
       "title": "Steering Without Reading All Text",
       "slug": "steering-without-reading-all-text",
